@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pro Bike Repair at Serenbe</title>
+<meta name="claude:search" content="A one-page website for a neighborhood bicycle repair shop and wheel builder. Visitors read about the mechanic, scroll through an animated hand-laced wheel, browse a full service price list, see finished bike builds and find hours, phone and directions. Dark workshop look with lime accents, vintage race photography and bold condensed type, like a custom bike shop or wheelbuilder site.">
+<meta name="description" content="Pro Bike Repair at Serenbe. For the ride of your life: hand-built wheels, pro service and custom bike builds by High End Glen. 9222 Selborne Lane, Chattahoochee Hills, GA. Call or text 770-693-7335.">
+<meta property="og:title" content="Pro Bike Repair at Serenbe · For the ride of your life">
+<meta property="og:description" content="Hand-built wheels, pro service and custom builds by High End Glen. 30+ years at the stand.">
+<meta property="og:image" content="https://d1q318atgmqphp.cloudfront.net/img/og-share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/badge.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;0,900;1,800;1,900&family=Barlow:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a tattooed old-school wrench who loves bikes; cheeky, warm, proud of the craft.
+   IDEA: the shop's truing stand; the page builds a wheel the way Glen does, by hand.
+   PICTURE: Glen's own photos plus one live SVG wheel (32 spokes, 3-cross) that spins, laces and trues.
+   COLOUR and TYPE: workshop ink, shop-rag paper, PBR star lime, badge sage; Barlow Condensed italic like the PBR logo, Yellowtail for the surf/tattoo signature.
+   LAYOUT: full-bleed bands, ink then paper, hero alone, wheel section pinned, bikes ride sideways. */
+:root{--ink:#121210;--coal:#1c1c19;--paper:#f1ebdf;--paper2:#e4dccb;--sage:#a3ae7f;--lime:#cfe03f;--red:#d8432f;--muted:#8d887c;--line:rgba(241,235,223,.14);--max:1240px;--pad:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;background:var(--ink);color:var(--paper);font:400 17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;line-height:.92;margin:0;letter-spacing:-.005em;text-wrap:balance}
+.script{font-family:Yellowtail,cursive;font-weight:400;color:var(--lime);font-size:clamp(26px,3vw,38px);line-height:1;display:block;transform:rotate(-4deg);transform-origin:left;margin-bottom:.35em}
+.wrap{max-width:var(--max);margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:.6em;min-height:52px;padding:0 26px;border-radius:999px;font:800 italic 19px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.02em;text-decoration:none;transition:transform .25s,background .25s,color .25s;will-change:transform}
+.btn-lime{background:var(--lime);color:var(--ink)}.btn-lime:hover{background:var(--paper)}
+.btn-ghost{border:2px solid currentColor}.btn-ghost:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.has-trail{position:relative;isolation:isolate}
+.trail{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;overflow:hidden;color:var(--paper);--bike:var(--lime)}
+.trail.lt{color:var(--ink);--bike:#5f6b33}
+.trail .ta{fill:none;stroke:currentColor;stroke-opacity:.2;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.trail .tb{fill:none;stroke:currentColor;stroke-opacity:.12;stroke-width:1.4;stroke-dasharray:12 10;stroke-linecap:round}
+.trail .tc{fill:none;stroke:currentColor;stroke-opacity:.2;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.trail.lt .ta{stroke-opacity:.18}.trail .tr{opacity:.92}
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<style>
+.hd{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,backdrop-filter .35s,padding .35s;padding:18px var(--pad)}
+.hd::before{content:"";position:absolute;inset:0 0 -40px;background:linear-gradient(rgba(18,18,16,.75),transparent);z-index:-1;transition:opacity .35s;pointer-events:none}.hd.solid::before{opacity:0}
+.hd.solid{background:rgba(18,18,16,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding-block:10px}
+.hd .wrap{display:flex;align-items:center;gap:24px}
+.hd .brand img{height:72px;width:auto;transition:height .35s}.hd.solid .brand img{height:54px}
+.nav{display:flex;gap:26px;margin-left:auto;align-items:center}
+.nav a{font:800 italic 18px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;text-decoration:none;position:relative;padding:6px 0}
+.nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--lime);transform:scaleX(0);transform-origin:right;transition:transform .3s}
+.nav a:not(.btn):hover::after{transform:scaleX(1);transform-origin:left}
+.nav .btn{min-height:44px;padding:0 20px;font-size:17px}
+.burger{display:none;margin-left:auto;width:48px;height:48px;border:0;background:none;color:var(--paper);cursor:pointer;position:relative}
+.burger span{position:absolute;left:12px;right:12px;height:2px;background:currentColor;transition:transform .3s,opacity .3s}
+.burger span:nth-child(1){top:17px}.burger span:nth-child(2){top:23px}.burger span:nth-child(3){top:29px}
+.menu-open .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}.menu-open .burger span:nth-child(2){opacity:0}.menu-open .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.progress{position:absolute;left:0;bottom:0;height:2px;background:var(--lime);width:100%;transform:scaleX(0);transform-origin:left}
+@media (max-width:900px){
+  .burger{display:block}
+  .hd.solid{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(18,18,16,.96)}
+  .nav{position:fixed;inset:0;height:100svh;background:var(--ink);flex-direction:column;justify-content:center;gap:22px;transform:translateY(-105%);visibility:hidden;transition:transform .5s cubic-bezier(.7,0,.2,1),visibility 0s .5s;z-index:-1}
+  .nav a{font-size:44px}.nav .btn{font-size:22px;min-height:56px;margin-top:10px}
+  .menu-open .nav{transform:none;visibility:visible;transition:transform .5s cubic-bezier(.7,0,.2,1)}
+  .menu-open .hd{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .hd .brand img{height:48px}
+}
+</style>
+<header class="hd" id="hd">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Pro Bike Repair at Serenbe, home"><img src="img/pbr-logo-light.svg" alt="PBR Serenbe Pro Bike Repair Racing" width="786" height="753"></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#glen">Glen</a><a href="#wheels">Wheels</a><a href="#service">Service</a><a href="#builds">Builds</a><a href="#visit">Visit</a>
+      <a class="btn btn-lime" href="tel:+17706937335">Call / text Glen</a>
+    </nav>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<main id="top">
+<!-- ============ HERO ============ -->
+<style>
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);overflow:hidden;isolation:isolate}
+.hero-copy{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;padding:140px var(--pad) 70px;padding-right:clamp(20px,3vw,48px)}
+.hero h1{font-size:clamp(58px,8.6vw,148px);line-height:.86}
+.hero h1 .l{display:block;overflow:hidden;padding:.02em .08em .04em 0;margin-bottom:-.06em}
+.hero h1 .l>span{display:inline-block}
+.hero h1 em{font-style:inherit;color:var(--lime)}
+.hero p.lede{font-size:clamp(17px,1.4vw,20px);max-width:33em;color:#d9d3c6;margin:28px 0 32px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:38px;font-weight:600;font-size:15px;color:#cfc9bb}
+.status i{width:10px;height:10px;border-radius:50%;background:var(--muted);box-shadow:0 0 0 0 rgba(207,224,63,.6)}
+.status.open i{background:var(--lime);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(207,224,63,0)}100%{box-shadow:0 0 0 0 rgba(207,224,63,0)}}
+.hero-pic{position:relative;overflow:hidden}
+.hero-pic video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero-pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0,rgba(18,18,16,.2) 30%,transparent 60%),linear-gradient(0deg,rgba(18,18,16,.65),transparent 35%)}
+.hero-tag{position:absolute;z-index:3;right:var(--pad);bottom:66px;text-align:right;font:800 italic 15px/1.3 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#e9e3d6}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;grid-template-rows:auto 46svh;min-height:0}
+  .hero-copy{padding:120px var(--pad) 40px}
+  .hero-pic::after{background:linear-gradient(180deg,var(--ink) 0,transparent 40%),linear-gradient(0deg,rgba(18,18,16,.5),transparent 40%)}
+  .hero-tag{bottom:58px}
+}
+</style>
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="hero-copy">
+    <span class="script">Your bike wants me to touch it</span>
+    <h1 id="heroTitle"><span class="l"><span>For the ride</span></span><span class="l"><span>of your</span></span><span class="l"><span>life.</span></span></h1>
+    <p class="lede">Hand-built wheels, pro service and full custom builds from a 30-year wrench who treats your bike like his own. Tucked into Serenbe, surrounded by gravel, trails and tarmac.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-lime" href="tel:+17706937335">Call or text 770-693-7335</a>
+      <a class="btn btn-ghost" href="#build">Build your wheelset</a>
+    </div>
+    <div class="status" id="status"><i></i><span id="statusText">Tue to Sun · 9222 Selborne Lane, Serenbe</span></div>
+  </div>
+  <div class="hero-pic"><video id="heroVid" autoplay muted loop playsinline preload="auto" poster="img/glen-loop-poster.webp" aria-label="Glen cutting spokes on the spoke machine, lacing a wheel and truing it in the PBR shop"><source src="img/glen-loop.mp4" type="video/mp4"></video></div>
+  <div class="hero-tag">Serenbe · Chattahoochee Hills, GA</div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<style>
+.mq{background:var(--lime);color:var(--ink);overflow:hidden;transform:rotate(-1.6deg) scale(1.04);margin:-46px 0 -46px;position:relative;z-index:4;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.mq-track{display:flex;width:max-content;will-change:transform}
+.mq-item{display:flex;align-items:center;gap:28px;padding:16px 14px;font:900 italic clamp(26px,3.4vw,44px)/1 "Barlow Condensed",sans-serif;text-transform:uppercase;white-space:nowrap}
+.mq-item svg{width:.8em;height:.8em;flex:none}
+</style>
+<div class="mq" aria-label="Hand-built wheels, pro service, custom builds, gravel, trails and tarmac. Bring a six-pack for clubhouse entry.">
+  <div class="mq-track" id="mq1"></div>
+</div>
+
+<!-- ============ GLEN ============ -->
+<style>
+.glen{background:var(--paper);color:var(--ink);padding:clamp(110px,12vw,170px) var(--pad) clamp(80px,9vw,130px);position:relative;overflow:hidden}
+.glen .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);align-items:center}
+.glen h2{font-size:clamp(46px,6vw,92px)}
+.glen .script{color:#5f6b33}
+.glen p{max-width:34em}
+.glen .big{font-size:clamp(19px,1.6vw,22px);font-weight:500;margin:26px 0 18px}
+.quote{margin:30px 0 0;padding:22px 0 0;border-top:2px solid var(--ink);font:800 italic clamp(22px,2.2vw,30px)/1.12 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.quote cite{display:block;margin-top:10px;font:600 15px/1.4 Barlow,sans-serif;text-transform:none;font-style:normal;color:#5d584d}
+.collage{position:relative;aspect-ratio:4/5}
+.collage figure{margin:0;position:absolute;overflow:hidden;box-shadow:0 30px 60px rgba(18,18,16,.28)}
+.collage figure img{width:100%;height:100%;object-fit:cover}
+.c1{left:0;top:0;width:62%;height:78%}
+.c2{right:0;bottom:0;width:52%;height:52%;border:8px solid var(--paper)}
+.c3{right:4%;top:6%;width:30%;height:34%;border:6px solid var(--paper)}
+@media (max-width:900px){.glen .wrap{grid-template-columns:1fr}.collage{max-width:560px;width:100%;margin-inline:auto}}
+</style>
+<section class="glen" id="glen" aria-labelledby="glenTitle">
+  <div class="wrap">
+    <div class="collage">
+      <figure class="c1 rv"><img src="img/ig02.webp" alt="Glen's tattooed arms at the truing stand, flip-flops on, working a wheel" loading="lazy"></figure>
+      <figure class="c3 rv"><img src="img/ig01.webp" alt="Glen standing in the PBR shop surrounded by bikes" loading="lazy"></figure>
+      <figure class="c2 rv"><img src="img/ig12.webp" alt="Glen racing in a PBR kit with a riding buddy" loading="lazy"></figure>
+    </div>
+    <div>
+      <span class="script">Meet the owner</span>
+      <h2 id="glenTitle">High End Glen</h2>
+      <p class="big">Glen Slater has spent more than 30 years with his hands in bikes. Motorcyclist, beach lover, gravel grinder and a perfectionist who won't hand your bike back until it's right.</p>
+      <p>Every repair gets the same craftsmanship and the same love he puts into his own rides. He'll dial in your fit, your form, your bike and you. Expert advice, fast professional sales and service, and an exceptional, badass experience.</p>
+      <blockquote class="quote">“The only limitations are your imagination and your budget.”<cite>Glen, on custom bikes, “almost world famous” wheels and top-shelf parts</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHEELS (pinned build) ============ -->
+<style>
+.wheels{position:relative;background:var(--ink);padding:0 var(--pad)}
+.wh-grid{max-width:var(--max);margin:0 auto;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,80px);align-items:center;padding-block:clamp(80px,9vw,120px)}
+.wh-fig{position:relative;aspect-ratio:1;max-height:78svh;width:100%;margin-inline:auto;perspective:900px}
+.wh-fig svg{width:100%;height:100%;overflow:visible}
+#buildWheel path,#cfgWheel path{fill:none;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
+#buildWheel .w-ghost{stroke:var(--paper);stroke-opacity:.09;stroke-width:1}
+#buildWheel .w-ax,#cfgWheel .w-ax{stroke:var(--sage);stroke-opacity:.5;stroke-width:1;stroke-dasharray:5 6}
+#buildWheel .w-tire,#cfgWheel .w-tire{stroke:var(--paper);stroke-opacity:.22;stroke-width:1}
+#buildWheel .w-rim,#cfgWheel .w-rim{stroke:var(--paper);stroke-opacity:.92;stroke-width:1.3}
+#buildWheel .w-rib,#cfgWheel .w-rib{stroke:var(--paper);stroke-opacity:.3;stroke-width:.8}
+#buildWheel .w-weave,#cfgWheel .w-weave{stroke:var(--lime);stroke-opacity:.3;stroke-width:.7}
+#buildWheel .w-sp,#cfgWheel .w-sp{stroke:var(--paper);stroke-opacity:.78;stroke-width:1}
+#buildWheel .w-hub,#cfgWheel .w-hub{stroke:var(--lime);stroke-width:1.3}
+#buildWheel .w-nip,#cfgWheel .w-nip{stroke:var(--lime);stroke-width:2.6}
+#buildWheel .w-lead{stroke:var(--lime);stroke-width:1}
+#buildWheel .w-dot{fill:var(--lime)}
+#buildWheel text{fill:var(--paper);font-family:"Barlow Condensed",sans-serif;font-weight:800;font-style:italic;font-size:8px;letter-spacing:.04em}
+@media (max-width:600px){#buildWheel .w-lab{display:none}}
+.wh-count{position:absolute;left:50%;bottom:-6px;translate:-50% 0;text-align:center;white-space:nowrap}
+.wh-count b{display:block;font:900 italic clamp(40px,4.6vw,64px)/.9 "Barlow Condensed",sans-serif;color:var(--lime)}
+.wh-count>span{font-size:14px;font-weight:600;color:var(--muted)}
+.wheels h2{font-size:clamp(48px,6.2vw,96px)}
+.wheels .intro{color:#d6d0c3;margin:22px 0 30px;max-width:34em}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:4px;counter-reset:s}
+.step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 16px;padding:16px 0;border-top:1px solid var(--line);opacity:.38;transition:opacity .4s}
+.step.on{opacity:1}
+.step::before{counter-increment:s;content:counter(s);grid-row:span 2;font:900 italic 44px/1 "Barlow Condensed",sans-serif;color:var(--lime)}
+.step h3{font-size:26px;line-height:1}
+.step p{margin:0;font-size:16px;color:#cfc9bb}
+.tirequote{margin-top:26px;font:800 italic 22px/1.15 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--lime)}
+@media (max-width:900px){.wh-grid{grid-template-columns:1fr;min-height:0}.wh-fig{max-width:460px}.step{opacity:1}}
+</style>
+<section class="wheels" id="wheels" aria-labelledby="whTitle">
+  <div class="wh-grid">
+    <div class="wh-fig" id="whFig">
+      <svg id="buildWheel" viewBox="-140 -140 280 280" role="img" aria-label="Wireframe concept model of a 24-spoke carbon wheel being laced and trued"></svg>
+      <div class="wh-count"><b><span id="whCount">4,000</span>+</b><span>wheelsets in 25 years</span></div>
+    </div>
+    <div>
+      <h2 id="whTitle">Let's talk wheels.</h2>
+      <p class="intro">Rarely does a bike come with a wheelset that can't be improved dramatically. Lighter and faster, sure, but also a smoother, more comfortable ride. Titanium spokes are Glen's specialty: half the weight of stainless in 14g, and they run at lower tension for a softer ride. Few builders use them. Glen loves them.</p>
+      <ol class="steps" id="steps">
+        <li class="step on"><h3>Consult</h3><p>Visit the showroom or call. Glen reads you, your riding and your style.</p></li>
+        <li class="step"><h3>Spec it</h3><p>Pick the hub, spokes, nipples, rims, lace pattern and colors.</p></li>
+        <li class="step"><h3>Cut and thread</h3><p>Every spoke is hand cut and threaded to precise length on the shop's Phil Wood spoke machine.</p></li>
+        <li class="step"><h3>Lace, true, dish</h3><p>Trued laterally and radially, then dished dead center to your bike.</p></li>
+      </ol>
+      <p class="tirequote">“Don't skimp on tires. Nothing above the tires matters if the tires are sh*tty.”</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ CONFIGURATOR ============ -->
+<style>
+.cfg{background:var(--coal);padding:clamp(90px,10vw,140px) var(--pad);border-top:1px solid var(--line)}
+.cfg-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,5vw,80px);align-items:start}
+.cfg-fig{position:sticky;top:96px;aspect-ratio:1;max-height:78svh;width:100%;cursor:grab;touch-action:pan-y}
+.cfg-fig:active{cursor:grabbing}
+.cfg-fig svg{width:100%;height:100%;overflow:visible}
+.cfg-hint{position:absolute;left:0;right:0;bottom:-4px;text-align:center;margin:0;font-size:14px;color:var(--muted)}
+.cfg h2{font-size:clamp(46px,5.6vw,86px)}
+.cfg-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;margin-bottom:clamp(30px,4vw,50px)}
+.cfg-head p{color:#d6d0c3;margin:0;max-width:30em}
+.cfg fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:16px 0 18px}
+.cfg legend{float:left;width:100%;padding:0 0 10px;font:800 italic 20px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.cfg legend span{font:500 15px Barlow,sans-serif;text-transform:none;color:var(--lime);margin-left:8px;letter-spacing:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;clear:both}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid rgba(241,235,223,.28);border-radius:999px;font-weight:600;font-size:15px;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+.chips label:hover{border-color:var(--paper)}
+.chips input:checked+label{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.chips input:focus-visible+label{outline:3px solid var(--lime);outline-offset:2px}
+.sw label{padding:0;width:44px;justify-content:center;border-width:2px}
+.sw label i{width:26px;height:26px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+.sw input:checked+label{background:transparent;border-color:var(--lime)}
+.cfg-sum{margin:6px 0 22px;padding:16px 18px;border:1px dashed rgba(207,224,63,.5);font-size:16px;line-height:1.5}
+.cfg-sum b{font:800 italic 18px "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--lime);display:block;margin-bottom:4px}
+.cfg-ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.cfg-ctas button{cursor:pointer;background:none;color:var(--paper)}
+.cfg-note{font-size:14px;color:var(--muted);margin:14px 0 0}
+.wb{margin-top:clamp(70px,8vw,110px)}
+.wb h3{font-size:clamp(30px,3.2vw,44px);margin-bottom:22px}
+.wb-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.wb figure{margin:0}
+.wb .ph{aspect-ratio:3/4;overflow:hidden;background:var(--ink)}
+.wb img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.wb figure:hover img{transform:scale(1.05)}
+.wb figcaption{padding-top:10px;font-size:15px;color:#cfc9bb}
+.wb figcaption b{display:block;font:800 italic 19px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--paper)}
+@media (max-width:900px){.cfg-grid{grid-template-columns:1fr;gap:10px}.cfg-fig{position:sticky;top:68px;z-index:3;height:min(300px,42svh);aspect-ratio:auto;max-height:none;background:linear-gradient(var(--coal) 93%,rgba(28,28,25,0));margin-inline:-6px}.cfg-hint{bottom:6px}.wb-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="cfg" id="build" aria-labelledby="cfgTitle">
+  <div class="wrap">
+    <div class="cfg-head"><h2 id="cfgTitle">Build your wheelset</h2><p>Pick your rim, lacing and colors and watch the wheel change. When it looks right, text the spec straight to Glen.</p></div>
+    <div class="cfg-grid">
+      <div class="cfg-fig" id="cfgFig">
+        <svg id="cfgWheel" viewBox="-140 -140 280 280" role="img" aria-label="Your wheel, drawn as a wireframe that updates as you pick parts and colors"></svg>
+        <p class="cfg-hint" aria-hidden="true">Drag to turn it</p>
+      </div>
+      <form class="cfg-ui" id="cfgForm" onsubmit="return false">
+        <div id="cfgFields"></div>
+        <div class="cfg-sum" aria-live="polite"><b>Your spec</b><span id="cfgSum"></span></div>
+        <div class="cfg-ctas">
+          <a class="btn btn-lime" id="cfgSms" href="sms:+17706937335">Text this build to Glen</a>
+          <button type="button" class="btn btn-ghost" id="cfgCopy">Copy spec</button>
+        </div>
+        <p class="cfg-note">Or text 770-693-7335. Wheel build is $120 on Glen's service menu; parts depend on your spec.</p>
+      </form>
+    </div>
+    <div class="wb">
+      <h3>Fresh off the stand</h3>
+      <div class="wb-row">
+        <figure><div class="ph"><img src="img/hub-purple.webp" alt="Purple anodized hub with a disc rotor on a freshly laced wheel" loading="lazy"></div><figcaption><b>Purple hub build</b>Anodized purple hub, disc brake</figcaption></figure>
+        <figure><div class="ph"><img src="img/wheel-silver.webp" alt="Glen holding a finished wheel with a polished silver hub and tan-wall tire" loading="lazy"></div><figcaption><b>Polished silver</b>Silver hub and spokes, tan-wall tire</figcaption></figure>
+        <figure><div class="ph"><img src="img/hub-silver.webp" alt="Close-up of a silver hub on a finished wheel in Glen's hand" loading="lazy"></div><figcaption><b>Done and dished</b>Checked by hand before it leaves</figcaption></figure>
+        <figure><div class="ph"><img src="img/ig05.webp" alt="A wheel clamped in the truing stand with a dial gauge" loading="lazy"></div><figcaption><b>In the truing stand</b>Lateral, radial, dish</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICE MENU ============ -->
+<style>
+.service{background:var(--paper);color:var(--ink);padding:clamp(90px,10vw,150px) var(--pad)}
+.sv-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px 40px;margin-bottom:clamp(36px,4vw,56px)}
+.service h2{font-size:clamp(48px,6.2vw,96px)}
+.service .script{color:#5f6b33}
+.sv-head p{max-width:30em;margin:12px 0 0;color:#4a463d}
+.search{position:relative;flex:0 1 340px}
+.search input{width:100%;min-height:52px;border:2px solid var(--ink);border-radius:999px;background:transparent;font:500 16px Barlow,sans-serif;padding:0 20px 0 48px;color:var(--ink)}
+.search svg{position:absolute;left:18px;top:50%;translate:0 -50%;width:18px;height:18px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:22px}
+.card{background:#f8f4ec;border:2px solid var(--ink);padding:24px 24px 18px;position:relative;box-shadow:6px 6px 0 var(--ink);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
+.card h3{font-size:30px;margin-bottom:12px}
+.row{display:flex;align-items:baseline;gap:8px;padding:7px 0;font-size:16px}
+.row .n{flex:0 1 auto}
+.row .d{flex:1 1 20px;border-bottom:2px dotted rgba(18,18,16,.35);transform:translateY(-4px);min-width:16px}
+.row .p{font:800 19px/1 "Barlow Condensed",sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+.row.hide{display:none}.card.hide{display:none}
+.empty{display:none;padding:30px 0;font-weight:600}
+.sv-note{margin-top:26px;font-size:15px;color:#4a463d}
+</style>
+<section class="service" id="service" aria-labelledby="svTitle">
+  <div class="wrap">
+    <div class="sv-head">
+      <div><h2 id="svTitle">The service menu</h2><p>Straight from Glen's board. If it isn't listed, call or text and ask.</p></div>
+      <label class="search"><span class="sr">Find a service</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg><input id="svSearch" type="search" placeholder="Find a service: bleed, tubeless, true…" autocomplete="off"></label>
+    </div>
+    <div class="menu" id="menu"></div>
+    <p class="empty" id="svEmpty">Nothing by that name on the board. Call or text Glen at 770-693-7335 and ask.</p>
+    <p class="sv-note">Prices from Glen's current menu.</p>
+  </div>
+</section>
+
+<!-- ============ BUILDS (horizontal ride) ============ -->
+<style>
+.builds{background:var(--ink);position:relative;overflow:hidden}
+.bd-pin{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:clamp(80px,8vw,110px) 0 clamp(50px,5vw,70px)}
+.bd-head{padding:0 var(--pad);max-width:calc(var(--max) + 2*var(--pad));margin:0 auto 34px;width:100%;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+.builds h2{font-size:clamp(48px,6.2vw,96px)}
+.bd-head p{margin:0;max-width:26em;color:#cfc9bb}
+.bd-ctrl{display:none;gap:10px}
+.bd-ctrl button{width:48px;height:48px;border-radius:50%;border:2px solid var(--paper);background:none;color:var(--paper);font-size:22px;cursor:pointer}
+.track{display:flex;gap:22px;padding:0 var(--pad);width:max-content;will-change:transform}
+.bike{margin:0;flex:none;width:clamp(260px,26vw,380px);position:relative}
+.bike .ph{overflow:hidden;aspect-ratio:3/4;background:var(--coal)}
+.bike img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.bike:hover img{transform:scale(1.06)}
+.bike figcaption{padding-top:12px;font:800 italic 21px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.bike.tall{width:clamp(300px,32vw,470px)}.bike.tall .ph{aspect-ratio:4/5}
+.bike.sq .ph{aspect-ratio:1}
+@media (max-width:900px){
+  .track{overflow-x:auto;scroll-snap-type:x mandatory;width:auto;scrollbar-width:none;padding-bottom:6px}
+  .track::-webkit-scrollbar{display:none}
+  .bike{scroll-snap-align:start;scroll-margin-left:var(--pad);width:76vw}.bike.tall{width:84vw}
+  .bd-ctrl{display:flex}
+}
+</style>
+<section class="builds" id="builds" aria-labelledby="bdTitle">
+  <div class="bd-pin" id="bdPin">
+    <div class="bd-head">
+      <div><h2 id="bdTitle">Bikes that got the touch</h2></div>
+      <p>Custom builds, fresh builds and race days from the shop.</p>
+      <div class="bd-ctrl"><button id="bdPrev" aria-label="Previous bike">←</button><button id="bdNext" aria-label="Next bike">→</button></div>
+    </div>
+    <div class="track" id="track"></div>
+  </div>
+</section>
+
+<!-- ============ HERITAGE ============ -->
+<style>
+.heritage{position:relative;min-height:100svh;display:grid;align-items:center;overflow:hidden;padding:120px var(--pad);isolation:isolate}
+.heritage .bg{position:absolute;inset:-8% 0;z-index:-2}
+.heritage .bg img{width:100%;height:100%;object-fit:cover;filter:sepia(.55) contrast(1.15) brightness(.55)}
+.heritage::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 30% 50%,rgba(18,18,16,.2),rgba(18,18,16,.85) 75%);}
+.grain{position:absolute;inset:-50%;z-index:-1;opacity:.16;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(6) infinite;pointer-events:none}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-6%,4%)}40%{transform:translate(4%,-8%)}60%{transform:translate(-8%,2%)}80%{transform:translate(6%,6%)}100%{transform:translate(0,0)}}
+.her-grid{max-width:var(--max);margin:0 auto;width:100%;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(30px,5vw,80px);align-items:center}
+.heritage h2{font-size:clamp(60px,9.4vw,160px);line-height:.84}
+.heritage p{max-width:32em;color:#ddd6c7;font-size:clamp(17px,1.4vw,19px);margin:26px 0 0}
+.reel{display:block;text-decoration:none;position:relative;justify-self:end;width:min(100%,300px)}
+.reel .ph{aspect-ratio:9/16;overflow:hidden;border:6px solid var(--paper);transform:rotate(3deg);box-shadow:0 30px 60px rgba(0,0,0,.5);transition:transform .4s}
+.reel:hover .ph{transform:rotate(0) scale(1.02)}
+.reel img{width:100%;height:100%;object-fit:cover}
+.reel small{display:block;margin-top:16px;text-align:center;font:800 italic 20px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.smokers{margin-top:30px;width:min(100%,360px);border:5px solid var(--paper);transform:rotate(-2deg);box-shadow:0 20px 40px rgba(0,0,0,.45)}
+@media (max-width:900px){.her-grid{grid-template-columns:1fr}.reel{justify-self:start;width:min(70%,260px)}}
+</style>
+<section class="heritage" aria-labelledby="herTitle">
+  <div class="bg" id="herBg"><img src="img/vintage-mountains.webp" alt="" loading="lazy"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="her-grid">
+    <div>
+      <h2 id="herTitle">Old school<br>on purpose.</h2>
+      <p>Glen learned on steel and still works the old way: by hand, by feel, and not done until it's right. Off the clock you'll find him on his motorcycle or at the beach.</p>
+      <img class="smokers" src="img/vintage-smokers.webp" alt="Vintage photo of early Tour de France racers riding together" loading="lazy">
+    </div>
+    <a class="reel" href="https://www.instagram.com/pbrbikes/" target="_blank" rel="noopener">
+      <div class="ph"><img src="img/reel-cover.webp" alt="A full custom Trancecycle with copper bars and a brass bell rolling through Serenbe" loading="lazy"></div>
+            <small>Full custom. Because we can.<br><span style="color:var(--lime)">Watch it on Instagram →</span></small>
+    </a>
+  </div>
+</section>
+
+<!-- ============ BRANDS ============ -->
+<style>
+.brands{background:var(--coal);padding:clamp(60px,7vw,90px) 0;border-block:1px solid var(--line);overflow:hidden}
+.brands h2{font-size:clamp(30px,3.4vw,46px);text-align:center;padding:0 var(--pad);margin-bottom:38px}
+.brands h2 span{color:var(--lime)}
+.logos{display:flex;width:max-content;align-items:center}
+.logos img{height:clamp(30px,3.4vw,46px);width:auto;margin:0 clamp(28px,3.4vw,54px);opacity:.82;transition:opacity .3s}
+.logos img:hover{opacity:1}
+</style>
+<section class="brands" aria-labelledby="brTitle">
+  <h2 id="brTitle">Factory-authorized dealer</h2>
+  <div class="logos" id="logos"></div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<style>
+.visit{background:var(--paper);color:var(--ink);padding:clamp(90px,10vw,150px) var(--pad)}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);align-items:center}
+.visit h2{font-size:clamp(48px,6.2vw,96px)}
+.visit .script{color:#5f6b33}
+.store{position:relative}
+.store .ph{aspect-ratio:1;overflow:hidden;box-shadow:0 30px 60px rgba(18,18,16,.25)}
+.store .ph img{width:100%;height:100%;object-fit:cover}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 30px;margin:30px 0 34px}
+.info h3{font-size:22px;margin-bottom:8px}
+.info p{margin:0;font-size:16px}
+.info a{font-weight:600;text-decoration-thickness:2px;text-underline-offset:3px}
+.hours{list-style:none;margin:0;padding:0;font-size:16px}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:3px 0}
+.hours li span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.hours li.today{font-weight:700}
+.hours li.today span:first-child::after{content:" · today";color:#5f6b33;font-weight:600}
+.vis-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.visit .btn-ghost:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.visit .btn-lime{background:var(--ink);color:var(--paper)}.visit .btn-lime:hover{background:var(--lime);color:var(--ink)}
+@media (max-width:900px){.visit .wrap{grid-template-columns:1fr}.store{max-width:560px}}
+@media (max-width:520px){.info{grid-template-columns:1fr}}
+.vx{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:clamp(24px,4vw,60px);align-items:center;margin-top:clamp(60px,7vw,100px)}
+.map{position:relative;aspect-ratio:16/8;border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink);background:var(--paper2);overflow:hidden}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.05) sepia(.18)}
+.map-fb{position:absolute;inset:0;display:grid;place-items:center;margin:0;font-weight:600;text-align:center;padding:20px}
+.review h3{font-size:clamp(30px,3vw,40px);margin-bottom:10px}
+.review p{margin:0 0 20px;color:#4a463d}
+@media (max-width:900px){.vx{grid-template-columns:1fr}.map{aspect-ratio:4/3}}
+</style>
+<section class="visit" id="visit" aria-labelledby="viTitle">
+  <div class="wrap">
+    <div class="store rv-wrap">
+      <div class="ph rv"><img src="img/ig11.webp" alt="The Pro Bike Repair at Serenbe storefront on Selborne Lane with bikes out front" loading="lazy"></div>
+    </div>
+    <div>
+      <span class="script">Come get the PBR experience</span>
+      <h2 id="viTitle">Swing by the shop</h2>
+      <div class="info">
+        <div><h3>Find us</h3><p>9222 Selborne Lane<br>Serenbe, Chattahoochee Hills, GA 30268</p></div>
+        <div><h3>Call or text</h3><p><a href="tel:+17706937335">770-693-7335</a><br><a href="mailto:probikeserenbe@gmail.com">probikeserenbe@gmail.com</a></p></div>
+        <div><h3>Hours</h3><ul class="hours" id="hours"></ul></div>
+        <div><h3>Follow the grease</h3><p><a href="https://www.instagram.com/pbrbikes/" target="_blank" rel="noopener">Instagram @pbrbikes</a><br><a href="https://www.instagram.com/highendglen/" target="_blank" rel="noopener">Glen @highendglen</a><br><a href="https://www.facebook.com/profile.php?id=61583062062130" target="_blank" rel="noopener">Facebook</a></p></div>
+      </div>
+      <div class="vis-ctas">
+        <a class="btn btn-lime" href="https://www.google.com/maps/search/?api=1&amp;query=9222+Selborne+Lane+Palmetto+GA+30268" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn btn-ghost" href="sms:+17706937335">Text Glen</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap vx">
+    <div class="map"><p class="map-fb">Map didn't load? <a href="https://www.google.com/maps/search/?api=1&amp;query=9222+Selborne+Lane+Palmetto+GA+30268" target="_blank" rel="noopener">Open it in Google Maps</a></p><iframe title="Map to Pro Bike Repair at Serenbe, 9222 Selborne Lane" src="https://maps.google.com/maps?q=9222%20Selborne%20Lane%2C%20Palmetto%2C%20GA%2030268&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <div class="review"><h3>Been to PBR?</h3><p>If Glen dialed in your bike, tell people. A quick review helps a small shop more than you'd think.</p><a class="btn btn-ghost" href="https://www.facebook.com/profile.php?id=61583062062130&amp;sk=reviews" target="_blank" rel="noopener">Review PBR on Facebook</a></div>
+  </div>
+</section>
+</main>
+
+<!-- ============ MOBILE CALL BAR ============ -->
+<style>
+.mbar{display:none}
+@media (max-width:900px){
+  .mbar{display:grid;grid-template-columns:1.2fr 1fr 1fr;position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:45;background:rgba(18,18,16,.96);border:1px solid var(--line);border-radius:999px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.45);transform:translateY(140%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+  .mbar.show{transform:none}
+  .menu-open .mbar{transform:translateY(140%)}
+  .mbar a{display:grid;place-items:center;min-height:54px;font:800 italic 17px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;text-decoration:none;color:var(--paper);border-left:1px solid var(--line)}
+  .mbar a:first-child{background:var(--lime);color:var(--ink);border:0}
+  .ft{padding-bottom:110px}
+}
+</style>
+<nav class="mbar" id="mbar" aria-label="Quick contact"><a href="tel:+17706937335">Call Glen</a><a href="sms:+17706937335">Text</a><a href="https://www.google.com/maps/search/?api=1&amp;query=9222+Selborne+Lane+Palmetto+GA+30268" target="_blank" rel="noopener">Directions</a></nav>
+
+<!-- ============ FOOTER ============ -->
+<style>
+.ft{background:var(--ink);padding:clamp(60px,7vw,90px) var(--pad) 30px;overflow:hidden}
+.ft-big span{display:inline-block;will-change:transform}
+.ft-big{font:900 italic clamp(64px,13vw,220px)/.8 "Barlow Condensed",sans-serif;text-transform:uppercase;white-space:nowrap;color:transparent;-webkit-text-stroke:2px rgba(241,235,223,.22);margin:0 0 40px}
+.ft-row{max-width:var(--max);margin:0 auto;display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:26px;font-size:14px;color:var(--muted)}
+.ft-row img{height:72px;width:auto}.ft-row img+img{height:60px;margin-left:-24px}
+.ft-row a{color:var(--paper)}
+</style>
+<footer class="ft">
+  <p class="ft-big" aria-hidden="true"><span id="ftBig">Ride like you stole it ✺ Ride like you stole it ✺</span></p>
+  <div class="ft-row">
+    <img src="img/pbr-logo-light.svg" alt="PBR Serenbe Pro Bike Repair Racing" loading="lazy" width="786" height="753"><img src="img/badge.png" alt="Your bike wants me to touch it badge" loading="lazy" width="200" height="200">
+    <span>© <span id="yr">2026</span> Pro Bike Repair at Serenbe · 9222 Selborne Lane, Chattahoochee Hills, GA · <a href="tel:+17706937335">770-693-7335</a></span>
+    <span>Photos courtesy of Pro Bike Repair. Site by Twisted Tolerance Labs.</span>
+  </div>
+</footer>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="trailA"/><path id="trailB"/><path id="trailC"/>
+    <filter id="sketch" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".06" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.2"/></filter>
+    <g id="rider" filter="url(#sketch)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="var(--bike)" stroke-width="2.2">
+        <g id="rWr"><circle cx="-20" cy="-11.5" r="11.5"/><path id="rWrS" d="M-20 -21L-20 -2M-29.5 -11.5L-10.5 -11.5" stroke-width="1"/></g>
+        <g id="rWf"><circle cx="21" cy="-11.5" r="11.5"/><path id="rWfS" d="M21 -21L21 -2M11.5 -11.5L30.5 -11.5" stroke-width="1"/></g>
+        <path d="M-20 -11.5L-2 -12L-8 -29L-20 -11.5M-8 -29L13 -30L-2 -12M13 -30L21 -11.5M13 -30L12 -35L17 -36M-11 -30L-5 -30"/>
+      </g>
+      <g stroke="currentColor" stroke-width="2.6">
+        <path id="rLegB" stroke-opacity=".55"/><path id="rCrank" stroke="var(--bike)" stroke-width="2"/><path id="rLegA"/>
+        <path d="M-5 -37L7 -50"/><path d="M7 -50L14 -42L16 -36"/>
+        <circle cx="13" cy="-56" r="5.2"/><path d="M7.5 -57.5Q13 -66 19.5 -58.5L22 -58" stroke-width="2.2"/>
+      </g>
+    </g>
+    <symbol id="sprocket" viewBox="-50 -50 100 100"><path id="sprPath" fill="currentColor" fill-rule="evenodd"/></symbol>
+  </defs>
+</svg>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hasG=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
+const NS='http://www.w3.org/2000/svg';
+
+/* ---------- sprocket path (cursor + marquee) ---------- */
+(()=>{let d='';const T=18,ro=46,ri=38;for(let i=0;i<T;i++){const a=i/T*Math.PI*2,w=Math.PI/T*.55;const p=[[ri,a-w*1.4],[ro,a-w*.7],[ro,a+w*.7],[ri,a+w*1.4]];p.forEach(([r,t],k)=>d+=(i===0&&k===0?'M':'L')+(r*Math.cos(t)).toFixed(2)+' '+(r*Math.sin(t)).toFixed(2));}
+d+='Z M 0 -24 A 24 24 0 1 0 0.01 -24 Z';$('#sprPath').setAttribute('d',d);})();
+
+
+/* ---------- wheel model: 3D wireframe, reused by the build section and the configurator ---------- */
+function makeWheel(svg,opt={}){
+  const PI=Math.PI,cos=Math.cos,sin=Math.sin,SEG=96;
+  const P=Object.assign({N:24,cross:2,deep:true},opt.P||{});
+  const COL=Object.assign({},opt.colors||{});
+  const R=100,w=8,wi=4.5,FZ=17,FR=15,HR=9;let Rin,Rm,G;
+  const circ=(r,z)=>Array.from({length:SEG+1},(_,i)=>{const a=i/SEG*2*PI;return[r*cos(a),r*sin(a),z]});
+  const pol=(r,a,z)=>[r*cos(a),r*sin(a),z];
+  function build(){
+    Rin=P.deep?78:91;Rm=(R+Rin)/2;
+    G={ax:[[[-132,0,0],[132,0,0]],[[0,-132,0],[0,132,0]],[[0,0,-70],[0,0,70]]],
+      tire:[circ(108,0),circ(104.5,6.5),circ(104.5,-6.5)],
+      rim:[circ(R,w),circ(R,-w),circ(Rm,w*.9),circ(Rm,-w*.9),circ(Rin,wi),circ(Rin,-wi)],
+      ribs:[],weave:[],hub:[circ(FR,FZ),circ(FR,-FZ),circ(HR,FZ+7),circ(HR,-FZ-7),circ(HR*.7,0)],spokes:[],nips:[]};
+    for(let i=0;i<36;i++){const a=i/36*2*PI;G.ribs.push([pol(R,a,w),pol(Rm,a,w*.9),pol(Rin,a,wi),pol(Rin,a,-wi),pol(Rm,a,-w*.9),pol(R,a,-w)]);}
+    if(P.deep){const zf=r=>wi+(w-wi)*(r-Rin)/(R-Rin),D=2*PI/80;
+      for(let i=0;i<80;i++){const a=i*D;G.weave.push([pol(Rin,a,zf(Rin)),pol(Rm,a+D*.75,zf(Rm)),pol(R,a+D*1.5,zf(R))]);G.weave.push([pol(Rin,a+D*1.5,zf(Rin)),pol(Rm,a+D*.75,zf(Rm)),pol(R,a,zf(R))]);}}
+    for(let i=0;i<8;i++){const a=i/8*2*PI;G.hub.push([pol(HR,a,FZ+7),pol(HR,a,-FZ-7)]);}
+    const N=P.N;
+    for(let k=0;k<N;k++){const a=k/N*2*PI-PI/2,side=k%2,dir=(Math.floor(k/2)%2)?1:-1,ha=a+dir*P.cross*720/N*PI/180;
+      const s0=pol(FR,ha,side?FZ:-FZ),e=pol(Rin,a,0);G.spokes.push([s0,e]);
+      const L=Math.hypot(e[0]-s0[0],e[1]-s0[1],e[2]-s0[2]);G.nips.push([e,e.map((v,i)=>v+(s0[i]-v)*5/L)]);}
+  }
+  build();
+  const S={ax:1,rim:1,weave:1,hub:1,lab:1,sp:P.N,tire:1,yaw:.32,pitch:.16,spin:0};
+  const mk=(cls,tag='path',parent=svg)=>{const e=document.createElementNS(NS,tag);if(cls)e.setAttribute('class',cls);parent.appendChild(e);return e};
+  const el={};
+  if(opt.ghost)el.ghost=mk('w-ghost');
+  Object.assign(el,{ax:mk('w-ax'),tire:mk('w-tire'),weave:mk('w-weave'),ribs:mk('w-rib'),rim:mk('w-rim'),sp:mk('w-sp'),nip:mk('w-nip'),hub:mk('w-hub')});
+  let labs=[],lg=null;
+  if(opt.labels){
+    const LABS=[
+      {t:'CARBON DEEP-SECTION RIM',x:136,y:-124,a:'end',p:()=>pol(R,-PI*.28,w)},
+      {t:'24H · 2-CROSS LACING',x:-136,y:-124,a:'start',p:()=>{const[s0,e]=G.spokes[19];return s0.map((v,i)=>(v+e[i])/2)}},
+      {t:'TI SPOKES · 14G',x:-136,y:130,a:'start',p:()=>{const[s0,e]=G.spokes[8];return s0.map((v,i)=>(v*.35+e[i]*.65))}},
+      {t:'HUB DISHED TO CENTER',x:136,y:130,a:'end',p:()=>[0,0,0]}];
+    lg=mk('w-lab','g');labs=LABS.map(L=>{const g=mk('','g',lg),ld=mk('w-lead','path',g),dot=mk('w-dot','circle',g),tx=mk('','text',g);
+      dot.setAttribute('r','2.2');tx.setAttribute('x',L.x);tx.setAttribute('y',L.y);tx.setAttribute('text-anchor',L.a);tx.textContent=L.t;return{L,ld,dot}});
+  }
+  function proj(p,still){const sp0=still?0:S.spin+(S.free||0),cs=cos(sp0),ss=sin(sp0),cy=cos(S.yaw),sy=sin(S.yaw),cp=cos(S.pitch),sp=sin(S.pitch);
+    const x=p[0]*cs-p[1]*ss,y=p[0]*ss+p[1]*cs,z=p[2];
+    const x2=x*cy+z*sy,z2=-x*sy+z*cy,y3=y*cp-z2*sp,z3=y*sp+z2*cp,f=560/(560-z3);
+    return[x2*f,y3*f];}
+  const f2=v=>v.toFixed(1);
+  function line(pts,frac){if(frac<=0)return'';const n=pts.length-1,t=Math.min(1,frac)*n,m=Math.floor(t);
+    let d='M'+proj(pts[0]).map(f2).join(' ');for(let i=1;i<=m;i++)d+='L'+proj(pts[i]).map(f2).join(' ');
+    if(m<n&&t>m){const a=pts[m],b=pts[m+1],u=t-m;d+='L'+proj(a.map((v,i)=>v+(b[i]-v)*u)).map(f2).join(' ');}return d;}
+  const many=(arr,frac)=>{const n=arr.length*Math.min(1,Math.max(0,frac));let d='';for(let i=0;i<arr.length;i++){if(i<Math.floor(n))d+=line(arr[i],1);else if(i<n)d+=line(arr[i],n-i);else break;}return d;};
+  function paint(){const m={rim:['rim','ribs'],hub:['hub'],spoke:['sp'],nip:['nip']};
+    for(const k in m)m[k].forEach(n=>{el[n].style.stroke=COL[k]||''});}
+  function render(){
+    if(el.ghost)el.ghost.setAttribute('d',G.rim.slice(0,2).concat(G.rim.slice(4)).map(c=>line(c,1)).join('')+many(G.spokes,1)+many(G.hub.slice(0,2),1));
+    el.ax.setAttribute('d',many(G.ax,S.ax));
+    el.tire.setAttribute('d',G.tire.map(c=>line(c,S.tire)).join(''));
+    el.rim.setAttribute('d',G.rim.map(c=>line(c,S.rim)).join(''));
+    el.ribs.setAttribute('d',many(G.ribs,S.rim));
+    el.weave.setAttribute('d',many(G.weave,S.weave));
+    el.hub.setAttribute('d',many(G.hub,S.hub));
+    el.sp.setAttribute('d',many(G.spokes,S.sp/P.N));
+    el.nip.setAttribute('d',many(G.nips,S.sp/P.N));
+    if(lg){lg.style.opacity=S.lab;
+      labs.forEach(({L,ld,dot})=>{const [ax,ay]=proj(L.p(),true);const lx=L.a==='end'?L.x-4:L.x+4,ly=L.y+(L.y<0?6:-12);
+        ld.setAttribute('d',`M${f2(lx)} ${f2(ly)}L${f2(ax)} ${f2(ay)}`);dot.setAttribute('cx',f2(ax));dot.setAttribute('cy',f2(ay));});}
+  }
+  paint();render();
+  return{S,P,get N(){return P.N},render,rebuild(){build();S.sp=P.N;render()},setColors(c){Object.assign(COL,c);paint()}};
+}
+const B3=makeWheel($('#buildWheel'),{labels:true,ghost:true});
+
+/* ---------- configurator ---------- */
+const CFG={
+  rim:{label:'Rim',type:'chips',opts:[['carbon','Carbon deep-section'],['alloy','Alloy']]},
+  count:{label:'Spoke count',type:'chips',opts:[['24','24'],['28','28'],['32','32']]},
+  lace:{label:'Lacing',type:'chips',opts:[['2','2-cross'],['3','3-cross'],['0','Radial']]},
+  spoke:{label:'Spokes',type:'chips',opts:[['ti','Titanium'],['blk','Black stainless'],['sil','Silver stainless']]},
+  hub:{label:'Hub color',type:'sw',opts:[['Black','#5d5d57'],['Silver','#d3d6d8'],['Purple','#8b5cf6'],['Red','#e0503a'],['Blue','#3d8be8'],['Gold','#d9ad3c'],['Lime','#cfe03f']]},
+  nip:{label:'Nipple color',type:'sw',opts:[['Black','#5d5d57'],['Silver','#d3d6d8'],['Purple','#8b5cf6'],['Red','#e0503a'],['Blue','#3d8be8'],['Gold','#d9ad3c'],['Lime','#cfe03f']]}
+};
+const pick={rim:'carbon',count:'24',lace:'2',spoke:'ti',hub:'Purple',nip:'Lime'};
+const SPK={ti:'#b9b4a6',blk:'#6b6b64',sil:'#ecebe6'};
+$('#cfgFields').innerHTML=Object.entries(CFG).map(([k,f])=>`<fieldset><legend>${f.label}<span id="cv-${k}"></span></legend><div class="chips ${f.type==='sw'?'sw':''}">${f.opts.map(([v,l],i)=>{const id=`c-${k}-${i}`;return`<input type="radio" name="${k}" id="${id}" value="${v}" ${pick[k]===v?'checked':''}><label for="${id}" ${f.type==='sw'?`title="${v}" style="--c:${l}"`:''}>${f.type==='sw'?`<i></i><span class="sr">${v}</span>`:l}</label>`}).join('')}</div></fieldset>`).join('');
+const CW=makeWheel($('#cfgWheel'),{P:{N:24,cross:2,deep:true}});
+CW.S.yaw=.55;CW.S.pitch=.22;
+const nameOf=(k,v)=>{const o=CFG[k].opts.find(o=>o[0]===v);return CFG[k].type==='sw'?v:o[1]};
+function specText(){return `${nameOf('rim',pick.rim)} rims, ${pick.count} spokes, ${nameOf('lace',pick.lace)}, ${nameOf('spoke',pick.spoke)} spokes, ${pick.hub.toLowerCase()} hubs, ${pick.nip.toLowerCase()} nipples`;}
+function applyCfg(geo){
+  if(geo){CW.P.deep=pick.rim==='carbon';CW.P.N=+pick.count;CW.P.cross=+pick.lace;CW.rebuild();}
+  CW.setColors({rim:pick.rim==='carbon'?'#a19f95':'#e4e2dc',hub:CFG.hub.opts.find(o=>o[0]===pick.hub)[1],spoke:SPK[pick.spoke],nip:CFG.nip.opts.find(o=>o[0]===pick.nip)[1]});
+  CW.render();
+  Object.keys(CFG).forEach(k=>$('#cv-'+k).textContent=nameOf(k,pick[k]));
+  const t=specText();$('#cfgSum').textContent=t[0].toUpperCase()+t.slice(1)+'.';
+  $('#cfgSms').href='sms:+17706937335?&body='+encodeURIComponent(`Hi Glen, I'd like a wheelset built: ${t}. (From touchmybike.com)`);
+}
+$('#cfgForm').addEventListener('change',e=>{const k=e.target.name;if(!k)return;pick[k]=e.target.value;applyCfg(['rim','count','lace'].includes(k));
+  if(hasG&&!reduce&&['rim','count','lace'].includes(k)){CW.S.sp=0;gsap.to(CW.S,{sp:CW.N,duration:.9,ease:'power2.out',onUpdate:CW.render});}});
+applyCfg(true);
+$('#cfgCopy').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('Wheelset spec: '+specText()+'.');b.textContent='Copied';}catch(err){b.textContent='Copy blocked here';}setTimeout(()=>b.textContent='Copy spec',1800);});
+/* drag to turn */
+(()=>{const fig=$('#cfgFig');let drag=null;
+  fig.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,yaw:CW.S.yaw,pitch:CW.S.pitch};fig.setPointerCapture(e.pointerId)});
+  fig.addEventListener('pointermove',e=>{if(!drag)return;CW.S.yaw=drag.yaw+(e.clientX-drag.x)/180;CW.S.pitch=Math.max(-1,Math.min(1,drag.pitch-(e.clientY-drag.y)/220));CW.render()});
+  const end=()=>drag=null;fig.addEventListener('pointerup',end);fig.addEventListener('pointercancel',end);
+  let vis=false;new IntersectionObserver(es=>vis=es[0].isIntersecting).observe(fig);
+  if(!reduce){let last=performance.now();const tick=now=>{const dt=Math.min(50,now-last);last=now;if(vis&&!drag){CW.S.spin+=dt*.0006;CW.render();}requestAnimationFrame(tick)};requestAnimationFrame(tick);}
+})();
+/* hero video: still frame for reduced motion */
+if(reduce){const v=$('#heroVid');v.removeAttribute('autoplay');v.pause();}
+
+/* ---------- marquees content ---------- */
+const spr='<svg viewBox="-50 -50 100 100"><use href="#sprocket"/></svg>';
+const words=['Hand-built wheels','Pro service','Custom builds','Gravel · trails · tarmac','Bring a 6-pack for clubhouse entry'];
+const mqHTML=words.map(w=>`<span class="mq-item">${w}${spr}</span>`).join('');
+$('#mq1').innerHTML=mqHTML+mqHTML;
+const brands=['surly','sram','enve','salsa','chrisking','zipp','scott','maxxis','i9','shimano','continental','hope'];
+const names={surly:'Surly',sram:'SRAM',enve:'ENVE',salsa:'Salsa',chrisking:'Chris King',zipp:'Zipp',scott:'Scott',maxxis:'Maxxis',i9:'Industry Nine',shimano:'Shimano',continental:'Continental',hope:'Hope'};
+const lg=brands.map(b=>`<img src="img/brands/${b}.png" alt="${names[b]}" loading="lazy">`).join('');
+$('#logos').innerHTML=lg+lg.replace(/alt="[^"]*"/g,'alt="" aria-hidden="true"');
+
+/* ---------- service menu ---------- */
+const MENU=[
+ ['Builds',[['Bike build from bare frame','$350'],['Bike build from box','$150'],['Wheel build','$120'],['Insurance quote','$50']]],
+ ['Brakes',[['Brake adjustment (each)','$35'],['Brake disc bleed (each)','$40'],['Disc brake bleed, fluid included (each)','$45'],['Hydraulic brake install (each)','$85'],['Brake pad install, hydro disc','$30'],['Brake pad install, rim','$20']]],
+ ['Drivetrain',[['Bottom bracket install','$60'],['Chain install','$30'],['Crankset install','$40'],['Derailleur adjustment (each)','$40'],['Derailleur install (each)','$45'],['Rear derailleur hanger adjustment','$30'],['Drivetrain clean','$75'],['Internal cable/housing replace (each)','$40']]],
+ ['Wheels & tires',[['Wheel true, minor','$35'],['Wheel true, major','$60'],['Wheel install','$50–70'],['Spoke replacement','$50'],['Hub overhaul, front / rear','$30 / $40'],['Tube/tire install','$15'],['Tube replacement (each)','$12'],['Tubeless setup (each)','$65'],['Tubeless conversion (each)','$30'],['Tubeless reseal (each)','$25']]],
+ ['Cockpit & installs',[['Fork install','$60'],['Handlebar install','$40'],['Handlebar tape install','$30'],['Dropper post install','$80'],['Rack install','$20']]]
+];
+$('#menu').innerHTML=MENU.map(([g,rows])=>`<article class="card"><h3>${g}</h3>${rows.map(([n,p])=>`<div class="row"><span class="n">${n}</span><span class="d"></span><span class="p">${p}</span></div>`).join('')}</article>`).join('');
+$('#svSearch').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();let any=0;
+  $$('#menu .card').forEach(card=>{let vis=0;const gm=card.querySelector('h3').textContent.toLowerCase().includes(q);
+    card.querySelectorAll('.row').forEach(r=>{const m=!q||gm||r.textContent.toLowerCase().includes(q);r.classList.toggle('hide',!m);vis+=m});
+    card.classList.toggle('hide',!vis);any+=vis;});
+  $('#svEmpty').style.display=any?'none':'block';if(hasG)ScrollTrigger.refresh();});
+
+/* ---------- builds ---------- */
+const BIKES=[
+ ['surly-orange','Surly Karate Monkey','','tall','Coral Surly Karate Monkey frame with a suspension fork in the shop'],
+ ['bianchi','Bianchi aero road','','', 'Celeste green Bianchi aero road bike parked in Serenbe'],
+ ['polka-frame','Polka-dot custom paint','','sq','Black frame with hot pink polka dots and a bunny head badge'],
+ ['bike-surly-green','Surly gravel build, purple hubs','','tall','Lime green Surly gravel bike with purple hubs and tan-wall tires on the grass in Serenbe'],
+ ['crank-sram','SRAM crank with power meter','','', 'Close-up of a SRAM chainring with a Quarq power meter'],
+ ['ig03','Up on the stand','','', 'A mountain bike up on the work stand in the PBR shop'],
+ ['race-finish','Race day in PBR kit','','', 'Glen and friends in PBR kits celebrating at a race finish'],
+ ['ig05','Truing a wheel','','', 'A wheel in the truing stand with a dial gauge'],
+ ['race-crew','Race crew in the pines','','sq','Four riders with race numbers on their mountain bikes in the pines']
+];
+$('#track').innerHTML=BIKES.map(([f,t,s,c,alt])=>`<figure class="bike ${c}"><div class="ph"><img src="img/${f}.webp" alt="${alt}" loading="lazy"></div><figcaption>${t}</figcaption></figure>`).join('');
+const trk=$('#track');
+const step=d=>{const b=trk.querySelector('.bike');trk.scrollBy({left:d*(b.offsetWidth+22),behavior:reduce?'auto':'smooth'})};
+$('#bdPrev').onclick=()=>step(-1);$('#bdNext').onclick=()=>step(1);
+trk.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});trk.tabIndex=0;
+
+/* ---------- hours + live status (shop time, America/New_York) ---------- */
+const HRS=[['Sunday',12,16],['Monday',null,null],['Tuesday',10,17],['Wednesday',10,17],['Thursday',10,17],['Friday',10,17],['Saturday',10,16]];
+const fmt=h=>{const ap=h>=12?'pm':'am';const x=h%12||12;return x+ap};
+const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(parts.find(p=>p.type==='weekday').value);
+const hr=+parts.find(p=>p.type==='hour').value%24+(+parts.find(p=>p.type==='minute').value)/60;
+const order=[2,3,4,5,6,0,1];
+$('#hours').innerHTML=order.map(i=>{const[n,o,c]=HRS[i];return`<li class="${i===wd?'today':''}"><span>${n}</span><span>${o==null?'Closed':fmt(o)+' – '+fmt(c)}</span></li>`}).join('');
+(()=>{const[,o,c]=HRS[wd];const st=$('#status'),tx=$('#statusText');
+  if(o!=null&&hr>=o&&hr<c){st.classList.add('open');tx.textContent=`Open now · until ${fmt(c)} today`;}
+  else{let d=wd,n=0;if(o!=null&&hr<o){tx.textContent=`Closed now · opens ${fmt(o)} today`;return}
+    do{d=(d+1)%7;n++}while(HRS[d][1]==null&&n<8);tx.textContent=`Closed now · opens ${n===1?'tomorrow':HRS[d][0]} at ${fmt(HRS[d][1])}`;}})();
+$('#yr').textContent=new Date().getFullYear();
+
+/* ---------- header, menu ---------- */
+const hd=$('#hd');
+const burger=$('#burger');burger.onclick=()=>{const o=document.body.classList.toggle('menu-open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Close menu':'Open menu')};
+$$('#nav a').forEach(a=>a.addEventListener('click',()=>{document.body.classList.remove('menu-open');burger.setAttribute('aria-expanded','false')}));
+const mbar=$('#mbar');
+const onScroll=()=>{hd.classList.toggle('solid',scrollY>40);mbar.classList.toggle('show',scrollY>innerHeight*.6);const h=document.documentElement.scrollHeight-innerHeight;$('#progress').style.transform=`scaleX(${h>0?scrollY/h:0})`};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* ---------- no GSAP or reduced motion: show everything still ---------- */
+if(hasG&&!reduce){
+gsap.registerPlugin(ScrollTrigger);
+
+
+/* scroll velocity shared */
+let vel=0;ScrollTrigger.create({onUpdate:s=>{vel=s.getVelocity()}});
+
+/* hero entrance */
+gsap.timeline({defaults:{ease:'power3.out'}})
+ .from('.hero h1 .l>span',{yPercent:110,rotate:4,duration:1,stagger:.1,ease:'power4.out'})
+ .from('.hero .script,.hero .lede,.hero-ctas,.status',{y:24,opacity:0,duration:.7,stagger:.08},'-=.7')
+ .from('.hero-pic video',{scale:1.2,duration:1.6},'<-.6');
+
+gsap.to('.hero-pic video',{yPercent:12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+gsap.to('.hero-copy',{yPercent:-10,opacity:.2,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+
+/* marquees driven by scroll velocity */
+function loop(el,base,dirSign=1){let x=0,dir=dirSign;const w=()=>el.scrollWidth/2;
+  gsap.ticker.add((t,dt)=>{const v=vel/1000;if(Math.abs(v)>.2)dir=Math.sign(v)*dirSign;x-=(base+Math.min(Math.abs(v),6)*base*1.6)*dir*dt/16;const W=w();if(W){x%=W;if(x>0)x-=W;}el.style.transform=`translate3d(${x}px,0,0)`;});}
+loop($('#mq1'),1.6);loop($('#logos'),.7,-1);loop($('#ftBig'),1.2,-1);
+const mqItems=$$('.mq-item');ScrollTrigger.create({onUpdate:s=>gsap.to(mqItems,{skewX:gsap.utils.clamp(-10,10,s.getVelocity()/-220),duration:.35,overwrite:true})});
+
+/* photo reveals */
+$$('.rv').forEach(f=>{gsap.from(f,{clipPath:'inset(100% 0 0 0)',duration:1.2,ease:'power4.out',scrollTrigger:{trigger:f,start:'top 85%'}});
+  gsap.from(f.querySelector('img'),{scale:1.3,duration:1.6,ease:'power3.out',scrollTrigger:{trigger:f,start:'top 85%'}});});
+gsap.to('.c2',{yPercent:-14,ease:'none',scrollTrigger:{trigger:'.collage',start:'top bottom',end:'bottom top',scrub:true}});
+gsap.to('.c3',{yPercent:18,ease:'none',scrollTrigger:{trigger:'.collage',start:'top bottom',end:'bottom top',scrub:true}});
+
+/* section titles: masked rise */
+$$('.glen h2,.service h2,.builds h2,.visit h2,.wheels h2,.heritage h2,.brands h2').forEach(h=>{gsap.from(h,{y:60,opacity:0,skewY:4,duration:1,ease:'power4.out',scrollTrigger:{trigger:h,start:'top 88%'}})});
+$$('.script').forEach(s=>gsap.from(s,{opacity:0,x:-30,rotate:-12,duration:.9,ease:'power3.out',scrollTrigger:{trigger:s,start:'top 90%'}}));
+
+/* counters */
+
+/* service cards cascade */
+gsap.from('#menu .card',{y:60,opacity:0,rotate:()=>gsap.utils.random(-3,3),duration:.8,stagger:.08,ease:'power3.out',scrollTrigger:{trigger:'#menu',start:'top 85%'}});
+
+/* heritage parallax */
+gsap.fromTo('#herBg',{yPercent:-8,scale:1.15},{yPercent:8,scale:1,ease:'none',scrollTrigger:{trigger:'.heritage',start:'top bottom',end:'bottom top',scrub:true}});
+gsap.from('.reel',{y:120,rotate:12,opacity:0,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:'.reel',start:'top 90%'}});
+gsap.from('.smokers',{y:60,rotate:-10,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.smokers',start:'top 92%'}});
+
+/* ---------- THE BUILD: carbon wheel wireframe assembles on scroll ---------- */
+const stepsEl=$$('.step'),cnt=$('#whCount'),S=B3.S;
+const mm=gsap.matchMedia();
+mm.add({desk:'(min-width: 901px)',mob:'(max-width: 900px)'},ctx=>{
+  const {desk}=ctx.conditions;
+  Object.assign(S,{ax:0,rim:0,weave:0,hub:0,lab:0,sp:0,tire:0,yaw:.95,pitch:.42,spin:0});B3.render();
+  cnt.textContent='0';stepsEl.forEach((e,i)=>e.classList.toggle('on',desk?i===0:true));
+  let t1=.2,t2=.35,t3=.7;
+  const tl=gsap.timeline({defaults:{ease:'none'},onUpdate:B3.render,scrollTrigger:{trigger:desk?'#wheels':'#whFig',start:desk?'top top':'top 80%',end:desk?'+=2800':'bottom 25%',scrub:desk?1:.6,pin:desk?'.wh-grid':false,anticipatePin:1,
+    onUpdate:s=>{const p=s.progress;const idx=p<t1?0:p<t2?1:p<t3?2:3;stepsEl.forEach((e,i)=>e.classList.toggle('on',desk?i===idx:true));cnt.textContent=Math.round(p*4000).toLocaleString('en-US');}}});
+  tl.to(S,{ax:1,duration:.6})
+    .to(S,{rim:1,duration:1.4},'-=.2')
+    .to(S,{weave:1,duration:1},'-=.7')
+    .to(S,{yaw:.75,pitch:.34,duration:2.3},0)
+    .addLabel('spec')
+    .to(S,{hub:1,duration:.7})
+    .to(S,{lab:1,duration:.7},'-=.2')
+    .addLabel('cut')
+    .to(S,{sp:B3.N,duration:3})
+    .to(S,{yaw:.55,pitch:.26,duration:3},'<')
+    .to(S,{tire:1,duration:.8},'-=.4')
+    .addLabel('true')
+    .to(S,{yaw:.32,pitch:.16,duration:1.6,ease:'power2.inOut'})
+    .addLabel('lock')
+    .to(S,{spin:Math.PI*3,duration:1.8,ease:'power1.in'});
+  const D=tl.duration();t1=tl.labels.spec/D;t2=tl.labels.cut/D;t3=tl.labels.true/D;
+  let vis=false;const io=new IntersectionObserver(es=>vis=es[0].isIntersecting);io.observe($('#buildWheel'));
+  const spinOn=(t,dt)=>{if(vis&&tl.progress()>.995){S.free=(S.free||0)+dt*.0011;B3.render();}};gsap.ticker.add(spinOn);
+  return()=>{gsap.ticker.remove(spinOn);io.disconnect();Object.assign(S,{ax:1,rim:1,weave:1,hub:1,lab:1,sp:B3.N,tire:1,yaw:.32,pitch:.16,spin:0});};
+});
+
+/* ---------- builds: horizontal ride on desktop ---------- */
+mm.add('(min-width: 901px)',()=>{
+  const getX=()=>-(trk.scrollWidth-innerWidth);
+  gsap.to(trk,{x:getX,ease:'none',scrollTrigger:{trigger:'#builds',start:'top top',end:()=>'+='+(trk.scrollWidth-innerWidth),scrub:.7,pin:'#bdPin',invalidateOnRefresh:true,anticipatePin:1}});
+  $$('.bike').forEach((b,i)=>gsap.from(b,{y:i%2?80:-40,ease:'none',scrollTrigger:{trigger:'#builds',start:'top bottom',end:'top top',scrub:true}}));
+});
+mm.add('(max-width: 900px)',()=>{gsap.from('.bike',{x:80,opacity:0,stagger:.08,duration:.8,ease:'power3.out',scrollTrigger:{trigger:'#track',start:'top 85%'}});});
+
+addEventListener('load',()=>ScrollTrigger.refresh());
+}
+
+/* ---------- the course: a Line Rider style freeride line down the page. Kickers, drops, berms with air 180s ---------- */
+{
+  const secs=[...document.querySelectorAll('.glen')];
+  const light=new Set(['glen','service','visit']);
+  const slices=secs.map(sec=>{sec.classList.add('has-trail');const sv=document.createElementNS(NS,'svg');
+    sv.setAttribute('class','trail'+([...sec.classList].some(c=>light.has(c))?' lt':''));sv.setAttribute('aria-hidden','true');sv.setAttribute('preserveAspectRatio','none');
+    sv.innerHTML='<use href="#trailC" class="tc"/><use href="#trailA" class="ta"/><use href="#trailB" class="tb"/><use href="#rider" class="tr"/>';sec.prepend(sv);return{sec,sv,use:sv.querySelector('.tr')}});
+  const pA=$('#trailA'),pB=$('#trailB'),pC=$('#trailC'),legA=$('#rLegA'),legB=$('#rLegB'),crank=$('#rCrank'),wr=$('#rWrS'),wf=$('#rWfS');
+  let T=[],cur=0,sc=1,last=-1,dr=null;   /* T: samples {x,y,air,rot,L,G,ym} */
+  function build(){
+    const W=document.documentElement.clientWidth,H=document.documentElement.scrollHeight,mob=W<700;sc=mob?1.1:1.6;
+    const D=mob?500:860,R=mob?30:46,m=mob?10:24,xL=m+R,xR=W-m-R,K=mob?.75:1;
+    const pts=[],deco=[];let seg=[];   /* seg: current ground run, flushed into pts */
+    const push=(x,y,air,f,rot)=>pts.push({x,y,air,f,rot});
+    const spline=(P,f)=>{for(let k=0;k<P.length-1;k++){const p0=P[Math.max(0,k-1)],p1=P[k],p2=P[k+1],p3=P[Math.min(P.length-1,k+2)];
+      const n=Math.max(2,Math.ceil(Math.hypot(p2[0]-p1[0],p2[1]-p1[1])/4));
+      for(let j=0;j<n;j++){const t=j/n,t2=t*t,t3=t2*t,c=(a,b,c2,d)=>.5*(2*b+(-a+c2)*t+(2*a-5*b+4*c2-d)*t2+(-a+3*b-3*c2+d)*t3);push(c(p0[0],p1[0],p2[0],p3[0]),c(p0[1],p1[1],p2[1],p3[1]),0,f);}}};
+    const bez=(a,c,b,f,rotFix)=>{const n=Math.max(8,Math.ceil((Math.hypot(c[0]-a[0],c[1]-a[1])+Math.hypot(b[0]-c[0],b[1]-c[1]))/4));
+      for(let j=0;j<=n;j++){const t=j/n,u=1-t;push(u*u*a[0]+2*u*t*c[0]+t*t*b[0],u*u*a[1]+2*u*t*c[1]+t*t*b[1],1,typeof f==='function'?f(t):f,typeof rotFix==='function'?rotFix(t):rotFix);}};
+    const arc=(cx,cy,r,a0,a1,f)=>{const n=Math.max(6,Math.ceil(Math.abs(a1-a0)*r/4));for(let j=0;j<=n;j++){const a=a0+(a1-a0)*j/n;push(cx+r*Math.cos(a),cy+r*Math.sin(a),0,f);}};
+    const hb=document.querySelector('.hero').getBoundingClientRect();
+    const gb=document.querySelector('.glen').getBoundingClientRect().bottom+scrollY;
+    let y=hb.bottom+scrollY+90,d=1,run=0;const runs=[];
+    while(gb-y>260){runs.push(pts.length);
+      const rem=gb-y,isLast=rem<D+300;
+      const x0=d>0?xL:xR,x1=d>0?xR:xL,len=x1-x0,drop=isLast?Math.max(140,rem-(mob?300:260)):D*.5,X=t=>x0+len*t,B=t=>y+drop*t;
+      /* rollers into a kicker */
+      const lip=[X(.3),B(.3)-30*K],land=[X(.47),B(.47)-16*K];
+      spline([[X(0),B(0)],[X(.09),B(.09)-7*K],[X(.16),B(.16)],[X(.23),B(.23)-4],[X(.285),B(.285)-22*K],lip],d);
+      deco.push(['ramp',lip,[X(.245),B(.245)],B(.3)]);deco.push(['flag',lip]);
+      bez(lip,[X(.385),Math.min(lip[1],land[1])-(mob?80:120)],land,d);
+      if(isLast){
+        const lp=mob?.66:.8,lip2=[X(lp),B(lp)-38*K];
+        spline(mob?[land,[X(.55),B(.55)],[X(.61),B(.61)-4],lip2]:[land,[X(.53),B(.53)],[X(.61),B(.61)-15*K],[X(.67),B(.67)],[X(.74),B(.74)-6],lip2],d);
+        deco.push(['ramp',land,[X(.52),B(.52)],B(.47)]);deco.push(['ramp',lip2,[X(lp-.065),B(lp-.065)],B(lp)]);deco.push(['flag',lip2]);
+        const far=d>0?W+(mob?150:220):(mob?-150:-220),base=d>0?-28:28,turn=d>0?-360:360,ez=t=>{const v=Math.min(1,t/(mob?.55:.62));return v*v*(3-2*v)};
+        bez(lip2,[lip2[0]+(far-lip2[0])*.45,lip2[1]-(mob?170:230)],[far,lip2[1]+(mob?40:60)],d,t=>base+turn*ez(t));
+        break;}
+      /* landing, roller, step-down drop */
+      const edge=[X(.76),B(.76)-6],dl=[X(.85),B(.85)+40*K];
+      spline([land,[X(.53),B(.53)],[X(.61),B(.61)-15*K],[X(.67),B(.67)],[X(.72),B(.72)-4],edge],d);
+      deco.push(['ramp',land,[X(.52),B(.52)],B(.47)]);
+      bez(edge,[X(.8),edge[1]-14],dl,d);
+      /* runout into the berm */
+      const yq=B(1)+40*K;
+      spline([dl,[X(.92),B(.92)+40*K],[x1,yq]],d);
+
+      /* berm wall: quarter arc up to vertical */
+      const cx=x1,cy=yq-R;arc(cx,cy,R,Math.PI/2,d>0?0:Math.PI,d);
+      deco.push(['berm',cx,cy,R,d]);
+      const lipX=x1+d*R,lipY=cy-12;push(lipX,lipY,0,d);
+      /* air 180: straight up, spin, drop to the landing transition */
+      const yq2=y+D-R,h=mob?70:100;
+      bez([lipX,lipY],[lipX-d*8,lipY-2*h],[lipX,yq2],t=>d*Math.cos(Math.PI*t),d>0?-90:90);
+      arc(lipX-d*R,yq2,R,d>0?0:Math.PI,Math.PI/2,-d);
+      deco.push(['berm2',lipX-d*R,yq2,R,-d]);
+      y+=D;d*=-1;run++;
+    }
+    /* rotation per sample: tangent, facing, unwrap, smooth */
+    const n=pts.length;const rot=new Float32Array(n);
+    for(let k=0;k<n;k++){const a=pts[Math.max(0,k-3)],b=pts[Math.min(n-1,k+3)];let ang=Math.atan2(b.y-a.y,b.x-a.x)*180/Math.PI;
+      if(pts[k].rot!==undefined)ang=pts[k].rot;else if(pts[k].f<0)ang=ang-180;rot[k]=ang;}
+    for(let k=1;k<n;k++){while(rot[k]-rot[k-1]>180)rot[k]-=360;while(rot[k]-rot[k-1]<-180)rot[k]+=360;}
+    const rs=new Float32Array(n);for(let k=0;k<n;k++){let s=0,c=0;for(let q=-10;q<=10;q++){const z=k+q;if(z>=0&&z<n){s+=rot[z];c++}}rs[k]=s/c;}
+    T=pts;let L=0,Gd=0;
+    for(let k=0;k<n;k++){const p=T[k];if(k){const dl=Math.hypot(p.x-T[k-1].x,p.y-T[k-1].y);L+=dl;if(!p.air)Gd+=dl;}p.L=L;p.G=Gd;p.r=rs[k];}
+    runs.push(n-1);
+    for(let r=0;r<runs.length-1;r++){const a0=runs[r],a1=runs[r+1],ya=T[a0].y,yb=Math.max(T[a1].y,ya+1),la=T[a0].L,lb=Math.max(T[a1].L,la+1);
+      for(let k=a0;k<=a1;k++)T[k].ym=ya+(T[k].L-la)/(lb-la)*(yb-ya);}
+    /* drawn line: ground only, with a hand-drawn wobble; second sketch line under it */
+    let a='',b='',pen=false;
+    for(let k=0;k<n;k+=2){const p=T[k];if(p.air){pen=false;continue}
+      const q=T[Math.min(n-1,k+1)],o=T[Math.max(0,k-1)],dx=q.x-o.x,dy=q.y-o.y,mm=Math.hypot(dx,dy)||1,nx=-dy/mm,ny=dx/mm,s0=p.L,
+      w1=Math.sin(s0*.045)*.8+Math.sin(s0*.17+1.3)*.45,w2=4.5+Math.sin(s0*.031+2)*1.3;
+      a+=(pen?'L':'M')+(p.x+nx*w1).toFixed(1)+' '+(p.y+ny*w1).toFixed(1);b+=(pen?'L':'M')+(p.x+nx*w2).toFixed(1)+' '+(p.y+ny*w2).toFixed(1);pen=true;}
+    /* course furniture: ramp struts, flags, berm banking hatches */
+    let c='';const f1=v=>v.toFixed(1);
+    deco.forEach(o=>{
+      if(o[0]==='ramp'){const [,top,foot,base]=o;for(let k=0;k<=3;k++){const t=k/3,x=foot[0]+(top[0]-foot[0])*t,yy=foot[1]+(top[1]-foot[1])*t;if(base-yy>6)c+=`M${f1(x)} ${f1(yy+2)}L${f1(x+(k%2?2:-2))} ${f1(base+4)}`;}
+        c+=`M${f1(foot[0])} ${f1(base+4)}L${f1(top[0])} ${f1(base+4)}`;}
+      if(o[0]==='flag'){const [,p]=o;c+=`M${f1(p[0])} ${f1(p[1])}L${f1(p[0])} ${f1(p[1]-34)}L${f1(p[0]+14)} ${f1(p[1]-29)}L${f1(p[0])} ${f1(p[1]-24)}`;}
+      if(o[0]==='berm'||o[0]==='berm2'){const [,cx,cy,r,dd]=o;const a0=o[0]==='berm'?(dd>0?0:Math.PI):(dd>0?Math.PI:0),a1=Math.PI/2;
+        for(let k=1;k<6;k++){const t=k/6,an=a0+(a1-a0)*t,x=cx+r*Math.cos(an),yy=cy+r*Math.sin(an),ox=cx+(r+9)*Math.cos(an),oy=cy+(r+9)*Math.sin(an);c+=`M${f1(x)} ${f1(yy)}L${f1(ox)} ${f1(oy)}`;}}
+    });
+    pA.setAttribute('d',a);pB.setAttribute('d',b);pC.setAttribute('d',c);
+    slices.forEach(o=>{const r=o.sec.getBoundingClientRect(),top=r.top+scrollY;o.sv.setAttribute('viewBox',`0 ${top.toFixed(0)} ${W} ${Math.max(1,r.height).toFixed(0)}`);});
+    cur=target();pt=null;last=-1;dr=null;place(true);
+  }
+  function target(){if(!T.length)return 0;const ty=scrollY+innerHeight*.6;let lo=0,hi=T.length-1;
+    if(ty<=T[0].ym)return 0;if(ty>=T[hi].ym)return hi;
+    while(hi-lo>1){const mid=(lo+hi)>>1;if(T[mid].ym<ty)lo=mid;else hi=mid;}return lo+(ty-T[lo].ym)/Math.max(1e-3,T[hi].ym-T[lo].ym);}
+  function knee(h,p){const dx=p[0]-h[0],dy=p[1]-h[1],dd=Math.min(25.5,Math.hypot(dx,dy)),Lg=13,a=dd/2,hh=Math.sqrt(Math.max(0,Lg*Lg-a*a)),mm=Math.hypot(dx,dy)||1,ux=dx/mm,uy=dy/mm;
+    let kx=h[0]+ux*a-uy*hh,ky=h[1]+uy*a+ux*hh;if(kx<h[0]+ux*a){kx=h[0]+ux*a+uy*hh;ky=h[1]+uy*a-ux*hh;}return[kx,ky];}
+  function place(snap){if(!T.length)return;const i=Math.max(0,Math.min(T.length-2,Math.floor(cur))),u=Math.min(1,Math.max(0,cur-i)),p=T[i],q=T[i+1];
+    const x=p.x+(q.x-p.x)*u,y=p.y+(q.y-p.y)*u,rt0=p.r+(q.r-p.r)*u;if(dr===null||reduce||snap)dr=rt0;else{let dd=rt0-dr;while(dd>180)dd-=360;while(dd<-180)dd+=360;dr+=dd*.22;}const r=dr,f=p.f+(q.f-p.f)*u,fl=Math.abs(f)<.08?(f<0?-.08:.08):f;
+    const tf=`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r.toFixed(1)}) scale(${(fl*sc).toFixed(3)} ${sc})`;
+    slices.forEach(o=>o.use.setAttribute('transform',tf));
+    const g=p.G+(q.G-p.G)*u,th=reduce?.6:g/9,cr=5,bb=[-2,-12],hip=[-5,-37];
+    const pa=[bb[0]+Math.cos(th)*cr,bb[1]+Math.sin(th)*cr],pb=[bb[0]-Math.cos(th)*cr,bb[1]-Math.sin(th)*cr],ka=knee(hip,pa),kb=knee(hip,pb);
+    legA.setAttribute('d',`M${hip}L${ka[0].toFixed(1)} ${ka[1].toFixed(1)}L${pa[0].toFixed(1)} ${pa[1].toFixed(1)}`);
+    legB.setAttribute('d',`M${hip}L${kb[0].toFixed(1)} ${kb[1].toFixed(1)}L${pb[0].toFixed(1)} ${pb[1].toFixed(1)}`);
+    crank.setAttribute('d',`M${pa[0].toFixed(1)} ${pa[1].toFixed(1)}L${pb[0].toFixed(1)} ${pb[1].toFixed(1)}`);
+    const wa=reduce?0:(p.L+(q.L-p.L)*u)/11.5*180/Math.PI;wr.setAttribute('transform',`rotate(${wa.toFixed(0)} -20 -11.5)`);wf.setAttribute('transform',`rotate(${wa.toFixed(0)} 21 -11.5)`);
+  }
+  let pt=null;
+  function tick(){const t=target();if(reduce||pt===null)cur=t;else{const ff=Math.max(-60,Math.min(60,t-pt));cur+=ff;cur+=(t-cur)*.16;}pt=t;if(Math.abs(cur-last)>.02||dr!==null){place();last=cur;}requestAnimationFrame(tick);}
+  let rt;const rebuild=()=>{clearTimeout(rt);rt=setTimeout(build,120)};
+  addEventListener('resize',rebuild);
+  if(hasG)ScrollTrigger.addEventListener('refresh',rebuild);
+  if(document.fonts)document.fonts.ready.then(rebuild);
+  addEventListener('load',rebuild);
+  build();requestAnimationFrame(tick);
+}
+}
+</script>
+</body>
+</html>

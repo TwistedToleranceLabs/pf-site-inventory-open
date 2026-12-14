@@ -1,0 +1,1840 @@
+<!doctype html>
+<html lang="en" data-mode="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tree Removal &amp; Trimming in Senoia &amp; Coweta County | Big Dawg</title>
+<meta name="description" content="Big Dawg Tree Service does tree removal and trimming in Senoia, Newnan, Sharpsburg, Peachtree City and all of Coweta County, GA. Free on-site estimates and 24/7 storm calls. Call or text (678) 673-7839.">
+<!-- PREVIEW BUILD: keep noindex until launch -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1E4B2E">
+<meta name="format-detection" content="telephone=no">
+<!-- REPLACE https://example.com/ with the real domain once Big Dawg has one (canonical, og:url, og:image, JSON-LD) -->
+<link rel="canonical" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Big Dawg Tree Service">
+<meta property="og:title" content="Big tree? Big Dawg. Tree removal &amp; trimming in Coweta County, GA">
+<meta property="og:description" content="Tree removal and trimming in Senoia, Newnan and all of Coweta County. Free on-site estimates. Storm calls 24/7. Call or text (678) 673-7839.">
+<meta property="og:url" content="https://example.com/">
+<meta property="og:image" content="https://example.com/assets/img/logo-full-800.png">
+<meta property="og:image:alt" content="Big Dawg Tree Service bulldog logo">
+<meta property="og:locale" content="en_US">
+<link rel="icon" type="image/png" href="assets/img/logo-full-240.png">
+<link rel="apple-touch-icon" href="assets/img/logo-full-240.png">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="assets/fonts/alfa-slab-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* ===== Critical CSS (above the fold). The rest lives in css/site.css ===== */
+@font-face{font-family:"Alfa Slab One";src:url(assets/fonts/alfa-slab-one-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url(assets/fonts/barlow-condensed-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Barlow Condensed";src:url(assets/fonts/barlow-condensed-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Barlow";src:url(assets/fonts/barlow-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Barlow";src:url(assets/fonts/barlow-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{
+  --bone:#F5EEDF;--cream:#FBF7EE;--paper:#EDE3CC;--sky:#FBF1D9;
+  --ink:#1E211B;--ink-2:#3D4137;
+  --forest:#1E4B2E;--forest-2:#2C6B3F;--moss:#6E9F4F;--leaf:#A8C981;
+  --gold:#F2B32B;--gold-2:#E09A12;--gold-soft:#F9DE94;
+  --bark:#8A5A2B;--wood:#F3D79E;--rust:#B23B22;
+  --fd:"Alfa Slab One","Rockwell","Roboto Slab",Georgia,serif;
+  --fc:"Barlow Condensed","Arial Narrow","Helvetica Neue",Arial,sans-serif;
+  --fb:"Barlow",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --line:2.5px solid var(--ink);--hard:4px 4px 0 var(--ink);
+  --r:22px;--header-h:64px;--bar-h:64px;
+  --safe-b:env(safe-area-inset-bottom,0px);
+  --focus:#1747C9;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:calc(var(--header-h) + 12px)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bone);color:var(--ink);font:400 1.0625rem/1.55 var(--fb);overflow-x:hidden;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .15 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  padding-bottom:calc(var(--bar-h) + var(--safe-b))}
+@supports (overflow:clip){body{overflow-x:clip}}
+img,video,svg{display:block;max-width:100%}
+img,video{height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--gold);color:var(--ink);padding:12px 16px;border:var(--line);border-radius:12px;font:700 1rem var(--fc);text-decoration:none}
+.skip:focus{top:12px}
+.wrap{width:min(1200px,100% - 32px);margin-inline:auto}
+.ic{width:1.25em;height:1.25em;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+html:not(.js) .js-only{display:none!important}
+.js .no-js-only{display:none!important}
+html:not([data-mode=storm]) .mode-storm{display:none!important}
+[data-mode=storm] .mode-normal{display:none!important}
+.eyebrow{display:inline-flex;align-items:center;gap:.5em;margin:0 0 .9rem;font:700 .95rem/1.1 var(--fc);letter-spacing:.09em;text-transform:uppercase;color:var(--forest)}
+.eyebrow .ic{width:1.05em;height:1.05em}
+/* buttons */
+.btn{--bg:var(--cream);--fg:var(--ink);display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:52px;padding:.72em 1.3em;border:var(--line);border-radius:999px;background:var(--bg);color:var(--fg);font:700 1.14rem/1.05 var(--fc);letter-spacing:.04em;text-transform:uppercase;text-decoration:none;box-shadow:var(--hard);cursor:pointer;transition:transform .16s cubic-bezier(.3,.7,.4,1.4),box-shadow .16s;-webkit-tap-highlight-color:transparent;touch-action:manipulation;text-align:center}
+.btn:hover{transform:translate(-1px,-2px);box-shadow:5px 6px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn--gold{--bg:var(--gold)}
+.btn--forest{--bg:var(--forest);--fg:#FFF8E8}
+.btn--rust{--bg:var(--rust);--fg:#fff}
+.btn--cream{--bg:var(--cream)}
+.btn--xl{min-height:58px;font-size:1.28rem;padding-inline:1.4em}
+.btn--sm{min-height:46px;font-size:1.02rem;padding:.55em 1em;box-shadow:3px 3px 0 var(--ink)}
+/* storm strip */
+.storm-strip{position:relative;z-index:61;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 8px 4px 12px;background:var(--ink);color:#FFF8E8;font:600 .95rem/1.2 var(--fc);letter-spacing:.02em}
+.storm-strip::before{content:"";position:absolute;inset:auto 0 0 0;height:4px;background:repeating-linear-gradient(-45deg,var(--gold) 0 10px,var(--ink) 10px 20px)}
+.storm-link{display:flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;color:inherit;flex:1 1 auto}
+.storm-link b{color:var(--gold);font-weight:700}
+.storm-link .ic{color:var(--gold);width:1.2em;height:1.2em}
+.storm-link u{text-underline-offset:3px}
+.storm-toggle{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 6px;border:0;background:none;cursor:pointer;font:700 .9rem var(--fc);text-transform:uppercase;letter-spacing:.06em;color:#FFF8E8;flex:none}
+.storm-toggle .sw{position:relative;width:40px;height:24px;border-radius:99px;background:#4A4E44;border:2px solid #FFF8E8;transition:background .2s}
+.storm-toggle .sw::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#FFF8E8;transition:transform .25s cubic-bezier(.3,.7,.4,1.4)}
+.storm-toggle[aria-pressed=true] .sw{background:var(--rust)}
+.storm-toggle[aria-pressed=true] .sw::after{transform:translateX(16px)}
+@media (max-width:429px){.st-m{display:none}.storm-strip{font-size:.92rem}}
+/* header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(245,238,223,.95);background:color-mix(in srgb,var(--bone) 92%,transparent);-webkit-backdrop-filter:saturate(1.2) blur(10px);backdrop-filter:saturate(1.2) blur(10px);border-bottom:2px solid transparent;transition:border-color .2s,box-shadow .2s}
+.site-header.is-scrolled{border-bottom-color:var(--ink);box-shadow:0 4px 0 rgba(30,33,27,.06)}
+.header-in{display:flex;align-items:center;gap:10px;height:var(--header-h)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;min-height:44px}
+.brand-badge{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--forest);border:var(--line);box-shadow:3px 3px 0 var(--ink);overflow:hidden;flex:none;transform:rotate(-6deg)}
+.brand-badge img{width:44px;height:auto;margin-top:2px}
+.brand-name{display:flex;flex-direction:column;line-height:.95}
+.brand-name b{font:400 1.32rem/1 var(--fd);color:var(--forest)}
+.brand-name span{font:700 .78rem/1.2 var(--fc);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
+.nav{display:none}
+.head-call{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--gold);border:var(--line);box-shadow:3px 3px 0 var(--ink);color:var(--ink);text-decoration:none}
+.head-call .ic{width:22px;height:22px}
+.head-call span{display:none}
+.head-quote{display:none}
+.ringmenu{position:relative}
+.ringmenu>summary{list-style:none;display:flex;align-items:center;gap:6px;min-width:48px;height:48px;padding:0 4px;cursor:pointer;border-radius:999px;-webkit-tap-highlight-color:transparent}
+.ringmenu>summary::-webkit-details-marker{display:none}
+.ring{width:44px;height:44px;flex:none}
+.ring .rg{fill:none;stroke:#B57B3E;stroke-width:1.1}
+.ready .ring .rg{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.1s cubic-bezier(.3,.6,.2,1),stroke .4s,stroke-width .4s}
+.ready .ring .rg.on{stroke-dashoffset:0}
+.ring .rg.now{stroke:var(--rust);stroke-width:1.7}
+.ring-txt{display:none;font:700 .85rem/1 var(--fc);letter-spacing:.06em;text-transform:uppercase}
+.ringmenu-panel{position:absolute;right:-56px;top:calc(100% + 10px);width:min(300px,calc(100vw - 24px));background:var(--cream);border:var(--line);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:10px}
+.ringmenu-panel p{margin:4px 8px 8px;font:700 .9rem var(--fc);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.ringmenu-panel ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.ringmenu-panel a{display:flex;align-items:center;gap:12px;min-height:44px;padding:4px 10px;border-radius:12px;text-decoration:none;font:600 1.05rem var(--fb)}
+.ringmenu-panel a:hover,.ringmenu-panel a.now{background:var(--gold-soft)}
+.ringmenu-panel i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:2px solid var(--ink);font:700 .9rem var(--fc);font-style:normal;background:var(--wood)}
+/* hero */
+.hero{position:relative;padding:18px 0 56px;overflow:clip}
+.hero-in{display:grid;gap:30px}
+.hero-h1{margin:0;font-weight:400}
+.h1-a,.h1-b{display:block;font:400 clamp(2.6rem,15vw,5rem)/.9 var(--fd);letter-spacing:-.01em;color:var(--forest)}
+.h1-b{position:relative;width:max-content;max-width:100%;color:var(--ink)}
+.h1-b::after{content:"";position:absolute;z-index:-1;left:-.08em;right:-.1em;bottom:.04em;height:.36em;background:var(--gold);border-radius:.2em .5em .3em .6em;transform:rotate(-1.5deg)}
+.h1-c{display:block;margin-top:14px;font:700 clamp(1.15rem,4.9vw,1.6rem)/1.2 var(--fc);letter-spacing:.01em;color:var(--ink);max-width:28ch}
+.hero-lede{margin:12px 0 0;max-width:46ch;color:var(--ink-2);font-size:1.05rem}
+.hero-cta{position:relative;margin-top:96px;max-width:480px}
+.cta-card{position:relative;z-index:2;display:grid;gap:12px;padding:16px;background:var(--cream);border:var(--line);border-radius:26px;box-shadow:6px 6px 0 var(--ink)}
+.cta-card .btn{width:100%}
+.hero-dawg{position:absolute;z-index:3;right:10px;bottom:calc(100% - 24px);width:112px}
+.proof-chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.proof-chips li{display:inline-flex;align-items:center;gap:6px;padding:6px 12px 6px 8px;border:2px solid var(--ink);border-radius:999px;background:var(--cream);font:700 .98rem/1.1 var(--fc);letter-spacing:.02em}
+.proof-chips .ic{color:var(--forest);width:1.1em;height:1.1em}
+.proof-chips li:nth-child(2){transform:rotate(-1.5deg);background:var(--gold-soft)}
+/* dog (shared) */
+.dawg{position:relative;aspect-ratio:546/600;-webkit-tap-highlight-color:transparent}
+.dawg-flip{position:absolute;inset:0}
+.dawg.flip .dawg-flip{transform:scaleX(-1)}
+.dawg img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;-webkit-user-select:none;user-select:none}
+.dawg .head{transform-origin:52% 44%}
+.dawg-btn{position:absolute;inset:4% 10% 8% 10%;border:0;background:none;padding:0;cursor:pointer;border-radius:40%}
+.woof{position:absolute;pointer-events:none;width:150px;aspect-ratio:200/140;display:grid;place-items:center;transform-origin:0% 100%}
+.woof svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.woof .burst{fill:#fff;stroke:var(--ink);stroke-width:4;stroke-linejoin:round}
+.woof-txt{position:relative;font:400 1.75rem/1 var(--fd);color:var(--rust);letter-spacing:.02em;-webkit-text-stroke:1.5px var(--ink);display:flex}
+.woof-l{display:inline-block}
+.woof small{display:block}
+.js .woof{opacity:0;transform:scale(.2) rotate(-12deg)}
+.js .woof.show{opacity:1;transform:none;transition:opacity .2s,transform .35s cubic-bezier(.2,1.6,.4,1)}
+.hero-dawg .woof{left:-102px;bottom:34%;width:112px}
+.hero-dawg .woof .woof-txt{font-size:1.3rem}
+/* hero media */
+.hero-media{position:relative;justify-self:center;width:min(100%,460px);margin:0}
+.blob{position:relative;aspect-ratio:4/5;border:3px solid var(--ink);border-radius:48% 52% 44% 56%/42% 46% 54% 58%;overflow:hidden;background:var(--forest) center/cover no-repeat;box-shadow:10px 10px 0 var(--forest);isolation:isolate}
+.blob video,.blob img{width:100%;height:100%;object-fit:cover}
+.hero-blob{background-image:url(assets/video/hero-montage-poster.webp)}
+.spin{position:absolute;right:-6px;top:-14px;width:118px;height:118px;z-index:3}
+.spin-txt{width:100%;height:100%}
+.spin-core{position:absolute;inset:22%;display:grid;place-items:center;border-radius:50%;background:var(--forest);border:var(--line);color:var(--gold)}
+.spin-core .ic{width:46%;height:46%}
+.media-cap{margin:18px 0 0;text-align:center;font:600 .98rem/1.3 var(--fc);letter-spacing:.03em;color:var(--ink-2)}
+/* bottom action bar */
+.actionbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:grid;grid-template-columns:1fr 1fr 1.5fr;gap:8px;padding:8px 10px calc(8px + var(--safe-b));background:var(--cream);border-top:var(--line);box-shadow:0 -6px 18px rgba(30,33,27,.08);transition:transform .3s}
+.actionbar a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:50px;border:var(--line);border-radius:16px;text-decoration:none;font:700 1.08rem/1 var(--fc);letter-spacing:.05em;text-transform:uppercase;box-shadow:3px 3px 0 var(--ink);-webkit-tap-highlight-color:transparent}
+.actionbar a:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.ab-call{background:var(--forest);color:#FFF8E8}
+.ab-text{background:var(--cream)}
+.ab-quote{background:var(--gold)}
+[data-mode=storm] .ab-text{background:var(--rust);color:#fff}
+.actionbar.is-hidden{transform:translateY(110%)}
+@media (min-width:600px){
+  .hero-cta{margin-top:128px}
+  .hero-dawg{width:150px}
+  .hero-dawg .woof{left:-140px;width:140px}
+  .hero-dawg .woof .woof-txt{font-size:1.6rem}
+}
+@media (min-width:900px){
+  :root{--header-h:76px;--bar-h:0px}
+  .actionbar{display:none}
+  .storm-strip{justify-content:center;gap:28px}
+  .storm-link{flex:0 1 auto}
+  .brand-badge{width:60px;height:60px}.brand-badge img{width:52px}
+  .brand-name b{font-size:1.5rem}
+  .head-call{width:auto;height:48px;padding:0 16px;gap:8px;display:inline-flex;align-items:center;border-radius:999px;font:700 1.05rem var(--fc);letter-spacing:.04em}
+  .head-call span{display:inline}
+  .head-quote{display:inline-flex}
+  .ringmenu-panel{right:0}
+  .hero{padding:44px 0 90px}
+  .h1-a,.h1-b{font-size:clamp(3.8rem,7vw,6.4rem)}
+  .hero-in{grid-template-columns:1.08fr .92fr;align-items:center;gap:48px}
+  .hero-media{width:min(100%,470px);justify-self:end}
+  .blob{aspect-ratio:9/13}
+  .spin{width:150px;height:150px;right:-30px;top:-20px}
+}
+@media (min-width:1200px){
+  .nav{display:flex;gap:2px;margin-right:4px}
+  .nav a{display:flex;align-items:center;min-height:44px;padding:0 10px;border-radius:999px;text-decoration:none;font:700 1.02rem var(--fc);letter-spacing:.05em;text-transform:uppercase}
+  .nav a:hover{background:var(--gold-soft)}
+}
+@media (min-width:1320px){.ring-txt{display:inline}}
+@media (prefers-reduced-motion:no-preference){
+  .hero-blob{animation:blobby 14s ease-in-out infinite alternate}
+  .spin-txt{animation:spin 22s linear infinite}
+  .hero-h1 .h1-a,.hero-h1 .h1-b{animation:stickIn .8s cubic-bezier(.2,1.4,.4,1) both}
+  .hero-h1 .h1-b{animation-delay:.12s}
+  .hero-h1 .h1-c,.hero-lede{animation:fadeUp .7s .25s cubic-bezier(.2,.8,.2,1) both}
+  .hero-dawg .dawg{animation:peekUp .9s .55s cubic-bezier(.2,1.3,.4,1) both}
+}
+@keyframes blobby{0%{border-radius:48% 52% 44% 56%/42% 46% 54% 58%}50%{border-radius:56% 44% 52% 48%/50% 40% 60% 50%}100%{border-radius:44% 56% 58% 42%/46% 54% 46% 54%}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes stickIn{from{transform:translateY(34px) rotate(-4deg) scale(.92)}60%{transform:translateY(-4px) rotate(1deg) scale(1.02)}to{transform:none}}
+@keyframes fadeUp{from{transform:translateY(16px)}to{transform:none}}
+@keyframes peekUp{from{transform:translateY(60%) rotate(8deg);opacity:0}60%{opacity:1}to{transform:none;opacity:1}}
+/* guide (peeking dog) */
+.guide{position:fixed;right:0;bottom:calc(var(--bar-h) + var(--safe-b) + 10px);z-index:65;pointer-events:none;width:100px;height:100px}
+.guide-dog{position:absolute;right:0;bottom:0;width:100px;padding:0;border:0;background:none;cursor:default;pointer-events:none;transform:translateX(120%) rotate(20deg);transition:transform .55s cubic-bezier(.2,1.3,.4,1);-webkit-tap-highlight-color:transparent}
+.guide-dog img{width:100%;height:auto;filter:drop-shadow(3px 3px 0 var(--ink))}
+.guide.on .guide-dog{transform:translateX(26%) rotate(-10deg)}
+.guide-bubble{position:absolute;right:86px;bottom:56px;width:max-content;max-width:min(250px,62vw);padding:10px 14px;background:#fff;border:var(--line);border-radius:18px 18px 4px 18px;box-shadow:3px 3px 0 var(--ink);font:700 1.02rem/1.2 var(--fc);letter-spacing:.01em;opacity:0;transform:scale(.4) translateY(10px);transform-origin:100% 100%;transition:opacity .2s,transform .35s cubic-bezier(.2,1.4,.4,1)}
+.guide.on .guide-bubble{opacity:1;transform:none;transition-delay:.25s}
+.guide.left{right:auto;left:0}
+.guide.left .guide-dog{right:auto;left:0;transform:translateX(-120%) rotate(-20deg)}
+.guide.left.on .guide-dog{transform:translateX(-26%) rotate(10deg)}
+.guide.left .guide-dog img{transform:scaleX(-1);filter:drop-shadow(-3px 3px 0 var(--ink))}
+.guide.left .guide-bubble{right:auto;left:86px;border-radius:18px 18px 18px 4px;transform-origin:0 100%}
+@media (prefers-reduced-motion:reduce){.guide-dog,.guide-bubble{transition:opacity .2s!important}.guide-dog{opacity:0}.guide.on .guide-dog{opacity:1}}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:90;overflow:hidden}
+.p{position:absolute;left:0;top:0;will-change:transform,opacity}
+</style>
+<style id="sitecss">/* =========================================================
+   Big Dawg Tree Service · Concept V2 "The Good Dawg"
+   Below-the-fold styles (critical styles are inline in index.html)
+   ========================================================= */
+
+/* ---------- shared section bits ---------- */
+.sec{position:relative;padding:clamp(76px,12vw,140px) 0}
+h2{margin:0;font:400 clamp(2.15rem,8.6vw,4.1rem)/1.02 var(--fd);letter-spacing:-.005em;color:var(--forest);text-wrap:balance}
+h3,h4{text-wrap:balance}
+.sec-head{max-width:780px;margin-bottom:clamp(28px,5vw,52px)}
+.sec-lede{margin:16px 0 0;max-width:56ch;font-size:1.12rem;color:var(--ink-2)}
+.hl{background:linear-gradient(transparent 60%,var(--gold) 60% 92%,transparent 92%);padding:0 .06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sec-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:40px}
+.sec-cta--center{justify-content:center;margin-top:56px}
+.eyebrow--gold{color:var(--gold)}
+.eyebrow--ink{color:var(--ink)}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:2px solid var(--ink);font:600 1rem/1.3 var(--fb)}
+.chip--paper{background:var(--gold-soft)}
+.chip--line{border-style:dashed;background:transparent}
+.edge{position:absolute;left:0;width:100%;height:40px;fill:var(--forest);pointer-events:none;z-index:1}
+.edge--top{top:-39px}
+.edge--bottom{bottom:-39px}
+.on-dark :focus-visible,.reel :focus-visible,.footer :focus-visible{outline-color:var(--gold)}
+
+/* ---------- hero extras ---------- */
+.hero-in{position:relative;z-index:1}
+.hero-leaves{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0;display:none}
+.hero-leaves i{position:absolute;top:-40px;width:16px;height:16px;background:var(--moss);border:2px solid var(--ink);border-radius:0 100% 0 100%;animation:leafFall 15s linear infinite}
+.hero-leaves i:nth-child(1){left:6%;animation-duration:13s;animation-delay:-2s}
+.hero-leaves i:nth-child(2){left:34%;animation-duration:17s;animation-delay:-9s;background:var(--gold)}
+.hero-leaves i:nth-child(3){left:58%;animation-duration:15s;animation-delay:-4s;width:12px;height:12px}
+.hero-leaves i:nth-child(4){left:80%;animation-duration:19s;animation-delay:-12s;background:var(--leaf)}
+.hero-leaves i:nth-child(5){left:94%;animation-duration:14s;animation-delay:-6s;width:12px;height:12px}
+@media (prefers-reduced-motion:no-preference){
+  .hero-leaves{display:block}
+  .hero-dawg .head{animation:headTilt 7s 2s ease-in-out infinite}
+  @supports (animation-timeline:scroll()){
+    .hero-media .blob{animation:blobby 14s ease-in-out infinite alternate,heroPar linear both;animation-timeline:auto,scroll(root);animation-range:normal,0 100vh}
+  }
+}
+@keyframes leafFall{0%{transform:translate(0,-40px) rotate(0)}25%{transform:translate(30px,25vh) rotate(90deg)}50%{transform:translate(-22px,50vh) rotate(200deg)}75%{transform:translate(26px,75vh) rotate(290deg)}100%{transform:translate(-10px,110vh) rotate(420deg)}}
+@keyframes headTilt{0%,78%,100%{transform:none}84%{transform:rotate(-9deg)}90%{transform:rotate(5deg)}95%{transform:rotate(-2deg)}}
+@keyframes heroPar{to{translate:0 -50px}}
+
+/* ---------- fact counters ---------- */
+.facts{position:relative;padding:10px 0 20px;overflow:clip}
+.fact-list{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fact{display:flex;flex-direction:column;gap:4px;padding:16px 14px 14px;background:var(--cream);border:var(--line);border-radius:22px;box-shadow:5px 5px 0 var(--ink)}
+.fact:nth-child(1){transform:rotate(-1.5deg)}
+.fact:nth-child(2){transform:rotate(1.2deg);background:var(--gold-soft)}
+.fact:nth-child(3){transform:rotate(.8deg)}
+.fact:nth-child(4){transform:rotate(-1deg)}
+.fact-num{font:400 clamp(2.3rem,10vw,3.4rem)/1 var(--fd);color:var(--forest);font-variant-numeric:tabular-nums;white-space:nowrap}
+.fact-num small{font:700 .38em/1 var(--fc);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);vertical-align:middle}
+.fact-lbl{font:600 1rem/1.2 var(--fc);letter-spacing:.02em;color:var(--ink-2)}
+.fact--stamp .fact-num{align-self:flex-start;color:var(--rust);padding:2px 10px;border:4px double var(--rust);border-radius:10px;transform:rotate(-6deg);font-size:clamp(1.9rem,8vw,2.7rem)}
+.ready .fact--stamp .fact-num{opacity:0;transform:scale(1.8) rotate(-16deg)}
+.ready .fact--stamp.in .fact-num{opacity:1;transform:rotate(-6deg);transition:opacity .2s,transform .45s cubic-bezier(.2,1.5,.4,1)}
+@media (prefers-reduced-motion:reduce){.ready .fact--stamp .fact-num{opacity:1;transform:rotate(-6deg)}}
+@media (min-width:760px){.fact-list{grid-template-columns:repeat(4,1fr);gap:18px}.fact{padding:20px 18px}}
+
+/* ---------- services ---------- */
+.svc-lead{display:grid;gap:24px}
+.svc{display:flex;flex-direction:column;background:var(--cream);border:var(--line);border-radius:28px;box-shadow:6px 6px 0 var(--ink);overflow:hidden;transition:transform .25s cubic-bezier(.3,.7,.4,1.3),box-shadow .25s}
+.svc:hover{transform:translate(-2px,-3px) rotate(-.4deg);box-shadow:8px 9px 0 var(--ink)}
+.svc-img{position:relative;aspect-ratio:4/3;overflow:hidden;border-bottom:var(--line);background:var(--paper)}
+.svc-img picture,.svc-img img{display:block;width:100%;height:100%}
+.svc-img img{object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.svc:hover .svc-img img{transform:scale(1.05)}
+.svc-tag{position:absolute;left:14px;top:14px;padding:6px 12px;background:var(--gold);border:2px solid var(--ink);border-radius:999px;font:700 .92rem/1 var(--fc);letter-spacing:.08em;text-transform:uppercase;transform:rotate(-4deg);box-shadow:2px 2px 0 var(--ink)}
+.svc-tag--alt{background:var(--cream);transform:rotate(3deg)}
+.svc-body{display:grid;gap:12px;justify-items:start;padding:20px 20px 24px}
+.svc h3{display:flex;align-items:center;gap:10px;margin:0;font:400 clamp(1.65rem,6.4vw,2.3rem)/1.05 var(--fd);color:var(--forest)}
+.svc h3 .ic{width:1em;height:1em;color:var(--gold-2);stroke-width:2.6}
+.svc p{margin:0;color:var(--ink-2)}
+.svc-sub{margin:52px 0 16px;font:700 1.15rem/1 var(--fc);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);display:flex;align-items:center;gap:12px}
+.svc-sub::after{content:"";flex:1;border-top:3px dashed rgba(30,33,27,.35)}
+.svc-more{display:grid;gap:14px}
+.svc--mini{flex-direction:row;border-radius:22px;box-shadow:4px 4px 0 var(--ink)}
+.svc--mini .svc-img{flex:none;width:34%;aspect-ratio:auto;border-bottom:0;border-right:var(--line)}
+.svc--mini .svc-body{gap:6px;padding:14px 14px 10px}
+.svc h4{display:flex;align-items:flex-start;flex-wrap:wrap;gap:6px 8px;margin:0;font:700 1.25rem/1.1 var(--fc);letter-spacing:.01em}
+.svc h4 .ic{color:var(--forest);margin-top:-1px}
+.svc h4 em{font-style:normal;padding:1px 8px;border-radius:999px;background:var(--gold);border:2px solid var(--ink);font-size:.85rem;line-height:1.3}
+.svc--mini p{font-size:1rem;line-height:1.4}
+.mini-link{display:inline-flex;align-items:center;gap:4px;min-height:44px;font:700 1.05rem/1 var(--fc);letter-spacing:.06em;text-transform:uppercase;color:var(--forest);text-decoration:underline 2px;text-underline-offset:5px}
+.mini-link .ic{width:1em;height:1em;transition:transform .2s}
+.mini-link:hover .ic{transform:translateX(4px)}
+.svc-foot{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}
+@media (min-width:700px){.svc-more{grid-template-columns:repeat(3,1fr)}.svc--mini{flex-direction:column}.svc--mini .svc-img{width:100%;aspect-ratio:16/10;border-right:0;border-bottom:var(--line)}}
+@media (min-width:900px){.svc-lead{grid-template-columns:1fr 1fr;gap:28px}.svc--lead:nth-child(2){margin-top:46px}}
+
+/* ---------- how it works ---------- */
+.how{background:var(--cream);background-image:radial-gradient(rgba(30,33,27,.09) 1.2px,transparent 1.4px);background-size:18px 18px;border-block:var(--line)}
+.steps{position:relative;list-style:none;margin:0;padding:0;display:grid;gap:26px}
+.steps::before{content:"";position:absolute;left:43px;top:40px;bottom:60px;border-left:4px dashed rgba(30,33,27,.35)}
+.step{position:relative;display:grid;grid-template-columns:88px 1fr;column-gap:18px;align-items:start}
+.step-badge{grid-row:1/span 3;position:relative;z-index:1;display:grid;place-items:center;width:88px;height:88px;border-radius:50%;border:var(--line);box-shadow:4px 4px 0 var(--ink);background:var(--gold);overflow:hidden}
+.step-badge--icon .ic{width:42px;height:42px}
+.step-badge--photo picture,.step-badge--photo img{width:100%;height:100%;object-fit:cover}
+.step-badge--free{background:var(--cream);color:var(--rust);font:400 1.3rem/1 var(--fd);border:5px double var(--rust);box-shadow:4px 4px 0 var(--ink);transform:rotate(-10deg)}
+.step-n{font:700 .9rem/1 var(--fc);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-top:12px}
+.step h3{margin:4px 0 6px;font:400 1.55rem/1.1 var(--fd);color:var(--forest)}
+.step p{margin:0;color:var(--ink-2)}
+.step p a{font-weight:600;color:var(--forest)}
+.step:not(:last-child)::after{content:"";position:absolute;left:30px;bottom:-26px;width:28px;height:28px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cg fill='%231E4B2E'%3E%3Cellipse cx='12' cy='16.2' rx='5.2' ry='4.3'/%3E%3Cellipse cx='5.2' cy='10.2' rx='2.3' ry='2.9'/%3E%3Cellipse cx='9.4' cy='6.4' rx='2.3' ry='3'/%3E%3Cellipse cx='14.6' cy='6.4' rx='2.3' ry='3'/%3E%3Cellipse cx='18.8' cy='10.2' rx='2.3' ry='2.9'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat;transform:rotate(170deg);z-index:2}
+.step:nth-child(2n)::after{transform:rotate(190deg) translateX(-8px)}
+@media (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:view()){
+    .step:not(:last-child)::after{animation:pawStamp linear both;animation-timeline:view();animation-range:entry 70% cover 55%}
+  }
+}
+@keyframes pawStamp{from{opacity:0;scale:2.2}to{opacity:1;scale:1}}
+@media (min-width:900px){
+  .steps{grid-template-columns:repeat(4,1fr);gap:30px}
+  .steps::before{left:10%;right:10%;top:44px;bottom:auto;border-left:0;border-top:4px dashed rgba(30,33,27,.35)}
+  .step{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .step-badge{grid-row:auto;width:96px;height:96px}
+  .step:not(:last-child)::after{left:auto;right:-30px;bottom:auto;top:30px;transform:rotate(90deg)}
+  .step:nth-child(2n)::after{transform:rotate(100deg) translateY(-6px)}
+}
+
+/* ---------- TIMBER scene ---------- */
+.timber{position:relative;background:var(--bone)}
+.timber-stage{padding:64px 0}
+.timber-grid{display:grid;gap:12px}
+.timber-copy{display:contents}
+.timber-copy .eyebrow{margin:0}
+.timber h2{font-size:clamp(2.2rem,10vw,4.6rem);color:var(--ink)}
+.timber h2 span{display:inline-block;margin-left:.15em;font:700 .42em/1 var(--fc);letter-spacing:.06em;text-transform:uppercase;color:var(--forest);background:var(--gold-soft);padding:.3em .5em;border:2px solid var(--ink);border-radius:999px;transform:rotate(-4deg);vertical-align:middle}
+.timber-hint{display:none;margin:0;font:600 1.05rem/1.3 var(--fc);letter-spacing:.02em;color:var(--ink-2)}
+.ready .timber.is-scrub .scrub-only{display:block}
+.ready .timber:not(.is-scrub) .no-scrub{display:block}
+.timber-ctrls{order:2;display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.scene-col{order:1;--dw:118px;position:relative;min-height:0;display:flex;flex-direction:column;padding-bottom:calc(var(--dw) * .6)}
+.scene-card{position:relative;flex:1 1 auto;min-height:0;aspect-ratio:640/520;background:var(--sky);border:var(--line);border-radius:26px;box-shadow:7px 7px 0 var(--ink);overflow:hidden}
+.timber.is-scrub .scene-card{aspect-ratio:auto}
+.scene-svg{position:absolute;inset:0;width:100%;height:100%}
+.timber-word{position:absolute;z-index:2;top:4%;left:0;right:0;display:flex;justify-content:center;font:400 clamp(2.6rem,12.5vw,6.4rem)/1 var(--fd);letter-spacing:.01em;color:var(--gold);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:5px 5px 0 var(--ink);transform:rotate(-5deg);pointer-events:none}
+.timber-word span{display:inline-block}
+.ready .timber-word span{opacity:0}
+.scene-card.is-end .timber-word span,.scene-card.hit .timber-word span{opacity:1}
+.scene-end{position:absolute;z-index:2;left:50%;top:calc(4% + clamp(2.6rem,12.5vw,6.4rem) + 12px);margin:0;padding:6px 14px;transform:translateX(-50%) rotate(2deg);white-space:nowrap;background:var(--cream);border:2px solid var(--ink);border-radius:999px;font:700 clamp(.9rem,3.4vw,1.1rem)/1.1 var(--fc);letter-spacing:.03em;box-shadow:3px 3px 0 var(--ink)}
+.ready .scene-end{opacity:0;transition:opacity .35s}
+.scene-card.is-end .scene-end,.scene-card.done .scene-end{opacity:1}
+.t-dawg-wrap{position:absolute;z-index:3;left:8px;bottom:0;width:var(--dw)}
+.t-dawg-wrap .woof--big{left:80%;bottom:48%;width:clamp(150px,42vw,220px);transform-origin:0 100%}
+.t-dawg-wrap .woof--big .woof-txt{font-size:clamp(1.9rem,8.4vw,3rem)}
+.t-dawg-wrap .woof--echo{left:calc(80% + clamp(150px,42vw,220px) - 30px);bottom:110%;width:90px}
+.t-dawg-wrap .woof--echo .woof-txt{font-size:1.1rem;color:var(--forest);-webkit-text-stroke:1px var(--ink)}
+.woof-waves{position:absolute;left:78%;bottom:58%;width:30px;fill:none;stroke:var(--ink);stroke-width:5;stroke-linecap:round;opacity:0;overflow:visible}
+/* SVG parts */
+.scene-svg .t-tree{transform-box:view-box;transform-origin:301px 418.5px}
+.scene-svg .t-wedge{transform-box:fill-box;transform-origin:50% 50%}
+.scene-svg .t-saw{transform-box:view-box;transform-origin:0 0}
+.scene-svg .t-sawR{transform:translate(720px,409px)}
+.scene-svg .t-sawL{transform:translate(-160px,416px)}
+.scene-svg .t-backcut{stroke-dasharray:1;stroke-dashoffset:1}
+.scene-svg .t-stumptop{opacity:0}
+.scene-svg .t-dust{transform-box:fill-box;transform-origin:50% 100%;transform:scale(0)}
+.scene-svg .t-creak{opacity:0}
+.scene-svg .t-paw,.scene-svg .t-x,.scene-svg .t-bird{transform-box:fill-box;transform-origin:50% 50%}
+.scene-svg .t-wing{transform-box:fill-box;transform-origin:50% 100%}
+.is-end .scene-svg .t-tree{transform:rotate(90deg)}
+.is-end .scene-svg .t-wedge{transform:translate(20px,8px) rotate(80deg)}
+.is-end .scene-svg .t-backcut{stroke-dashoffset:0}
+.is-end .scene-svg .t-stumptop{opacity:1}
+.is-end .scene-svg .t-dust{transform:none}
+.is-end .scene-svg .t-birds{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+  .scene-svg .t-rays{transform-box:view-box;transform-origin:540px 100px;animation:spin 40s linear infinite}
+  .scene-svg .t-cloud1{animation:drift 16s ease-in-out infinite alternate}
+  .scene-svg .t-cloud2{animation:drift 21s ease-in-out infinite alternate-reverse}
+  .scene-card.cutting .t-chain{animation:chain .12s linear infinite}
+  .scene-card.birds-off .t-wing{animation:flap .12s ease-in-out infinite alternate}
+}
+@keyframes drift{to{transform:translateX(40px)}}
+@keyframes chain{to{stroke-dashoffset:-12}}
+@keyframes flap{to{transform:scaleY(-1)}}
+/* scrub mode (JS + motion OK) */
+.timber.is-scrub{height:290svh}
+.timber.is-scrub .timber-stage{position:sticky;top:var(--header-h);height:calc(100svh - var(--header-h));padding:12px 0 calc(var(--bar-h) + var(--safe-b) + 10px);overflow:hidden}
+.timber.is-scrub .timber-grid{height:100%;display:flex;flex-direction:column;gap:6px}
+.timber.is-scrub .scene-col{flex:1 1 auto}
+.timber.is-scrub .timber-copy .eyebrow{display:none}
+@media (min-width:600px){.scene-col{--dw:160px}.timber.is-scrub .timber-copy .eyebrow{display:inline-flex}}
+@media (min-width:900px){
+  .scene-col{--dw:200px}
+  .timber-grid{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:44px;align-items:center}
+  .timber-copy{display:block}
+  .timber-copy .eyebrow{margin-bottom:.9rem}
+  .timber-hint{margin-top:16px;font-size:1.2rem}
+  .timber-ctrls{margin-top:26px}
+  .timber.is-scrub .timber-grid{display:grid}
+  .timber.is-scrub .scene-col{flex:none;height:min(78vh,700px)}
+  .timber.is-scrub .timber-stage{padding:20px 0}
+  .timber.is-scrub .timber-stage>.wrap{align-self:center}
+  .timber.is-scrub .timber-stage{display:flex}
+}
+@media (max-height:620px) and (max-width:899px){.timber.is-scrub .timber-hint{display:none!important}}
+
+/* ---------- video reel ---------- */
+.reel{background:var(--forest);color:#FFF8E8;margin-block:40px}
+.reel h2{color:#FFF8E8}
+.reel .sec-lede{color:#DCE6D5}
+.reel-grid{display:grid;gap:34px;position:relative;z-index:2}
+.reel-now{margin-top:22px;padding:14px 18px;border:2px dashed rgba(255,248,232,.55);border-radius:18px}
+.reel-now p{margin:0}
+.reel-count{font:700 .95rem/1 var(--fc);letter-spacing:.12em;color:var(--gold)}
+.reel-title{margin-top:6px!important;font:400 1.45rem/1.1 var(--fd)}
+.reel-lines{margin-top:6px!important;color:#DCE6D5;font-size:1rem}
+.reel-ctrls{display:flex;align-items:center;gap:6px;margin-top:18px}
+.round-btn{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:2.5px solid var(--ink);background:var(--gold);color:var(--ink);box-shadow:3px 3px 0 var(--ink);cursor:pointer;transition:transform .15s}
+.round-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.reel-dots{display:flex}
+.reel-dots button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;cursor:pointer}
+.reel-dots button::before{content:"";width:12px;height:12px;border-radius:99px;background:rgba(255,248,232,.45);border:2px solid var(--ink);transition:width .3s,background .3s}
+.reel-dots button[aria-current=true]::before{width:28px;background:var(--gold)}
+.deck-wrap{display:grid;justify-items:center;gap:14px}
+.deck{display:flex;gap:16px;width:100%;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 18px}
+.phone{flex:0 0 min(70vw,280px);scroll-snap-align:center;position:relative;padding:9px;background:#111;border:2.5px solid #000;border-radius:38px;box-shadow:8px 8px 0 rgba(0,0,0,.35)}
+.phone::before{content:"";position:absolute;z-index:3;top:17px;left:50%;width:64px;height:16px;margin-left:-32px;border-radius:12px;background:#000}
+.phone-screen{position:relative;aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:#000}
+.phone-screen video{width:100%;height:100%;object-fit:cover}
+.phone-play{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+.phone-play .ic{width:66px;height:66px;padding:17px;border-radius:50%;background:var(--gold);color:var(--ink);border:2.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink);transition:opacity .25s,transform .25s cubic-bezier(.3,1.4,.5,1)}
+.phone-play .ic-pause{display:none}
+.phone.is-playing .ic-play{opacity:0;transform:scale(.5)}
+.phone-cap{margin:12px 6px 4px;color:#DCE6D5;font-size:.95rem;line-height:1.35}
+.phone-cap b{display:block;color:#FFF8E8;font:700 1.1rem/1.2 var(--fc);letter-spacing:.02em}
+.deck-hint{margin:0;font:700 .95rem var(--fc);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,248,232,.7)}
+.ready .deck{display:block;position:relative;width:min(66vw,290px);aspect-ratio:9/16.9;overflow:visible;padding:0;margin:16px 0 26px}
+.ready .phone{position:absolute;inset:0;touch-action:pan-y;cursor:grab;transition:transform .55s cubic-bezier(.2,.9,.25,1.12),opacity .4s;-webkit-user-select:none;user-select:none}
+.ready .phone-cap{display:none}
+.ready .phone::after{content:"";position:absolute;inset:9px;border-radius:30px;background:#0b1a10;opacity:0;transition:opacity .4s;pointer-events:none}
+.ready .phone[data-pos="0"]{z-index:4;transform:rotate(-2deg)}
+.ready .phone[data-pos="1"]{z-index:3;transform:translate(18px,-16px) rotate(5deg) scale(.94)}
+.ready .phone[data-pos="2"]{z-index:2;transform:translate(-20px,-26px) rotate(-7deg) scale(.88)}
+.ready .phone[data-pos="3"]{z-index:1;transform:translate(24px,-34px) rotate(9deg) scale(.82)}
+.ready .phone:not([data-pos="0"])::after{opacity:.45}
+.ready .phone.is-drag{transition:none;cursor:grabbing}
+.ready .phone.fly-l{z-index:6!important;transform:translate(-135%,30px) rotate(-24deg)!important}
+.ready .phone.fly-r{z-index:6!important;transform:translate(135%,30px) rotate(24deg)!important}
+.ready .phone.no-anim{transition:none!important}
+@media (min-width:900px){
+  .reel-grid{grid-template-columns:1fr 1fr;align-items:center;gap:60px}
+  .ready .deck{width:min(30vw,320px)}
+}
+
+/* ---------- proof: before/after + wall ---------- */
+.ba-row{display:grid;gap:30px;align-items:center}
+.ba-fig{margin:0;display:grid;gap:14px;justify-items:start}
+.ba{position:relative;width:100%;aspect-ratio:4/5;border:var(--line);border-radius:28px;overflow:hidden;box-shadow:8px 8px 0 var(--ink);background:var(--paper);touch-action:pan-y;-webkit-user-select:none;user-select:none;cursor:ew-resize}
+.ba-layer{position:absolute;inset:0}
+.ba-layer picture,.ba-layer img{width:100%;height:100%}
+.ba-layer img{object-fit:cover;object-position:50% 70%;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
+.ba-after{clip-path:inset(0 0 0 var(--pos))}
+.ba-tag{position:absolute;top:14px;z-index:2;padding:6px 12px;border:2px solid var(--ink);border-radius:999px;background:var(--cream);font:700 .95rem/1 var(--fc);letter-spacing:.1em;text-transform:uppercase;box-shadow:2px 2px 0 var(--ink)}
+.ba-tag--b{left:14px;transform:rotate(-3deg)}
+.ba-tag--a{right:14px;background:var(--gold);transform:rotate(3deg)}
+.ba-handle{position:absolute;z-index:3;top:0;bottom:0;left:0;width:100%;pointer-events:none;transform:translate3d(var(--pos),0,0);will-change:transform;outline:none}
+.ba-after{will-change:clip-path}
+.ba.is-drag{cursor:grabbing}
+.ba-handle::before{content:"";position:absolute;top:0;bottom:0;left:-3px;width:6px;background:var(--cream);border-inline:2px solid var(--ink)}
+.ba-handle .ic{position:absolute;top:50%;left:0;width:58px;height:58px;padding:12px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--gold);border:var(--line);box-shadow:3px 3px 0 var(--ink);color:var(--ink)}
+.ba-handle:focus-visible .ic{outline:3px solid var(--focus);outline-offset:3px}
+.ba-fig figcaption{font-size:.98rem;color:var(--ink-2);max-width:60ch}
+.ba-fig figcaption b{color:var(--ink)}
+.ba-side{display:grid;gap:14px;justify-items:start;padding:22px;background:var(--cream);border:var(--line);border-radius:24px;box-shadow:5px 5px 0 var(--ink);transform:rotate(1deg)}
+.ba-side p{margin:0;color:var(--ink-2)}
+.big-note{font:400 clamp(1.5rem,5.6vw,2.1rem)/1.1 var(--fd)!important;color:var(--forest)!important}
+@media (min-width:900px){.ba-row{grid-template-columns:1.15fr .85fr;gap:56px}.ba{aspect-ratio:1/1}}
+.wall{list-style:none;margin:64px 0 0;padding:0;columns:2;column-gap:14px}
+.pol{--rot:-1.5deg;break-inside:avoid;position:relative;margin:0 0 18px;padding:8px 8px 10px;background:#fff;border:2px solid var(--ink);border-radius:6px;box-shadow:4px 4px 0 rgba(30,33,27,.9);transform:rotate(var(--rot))}
+.pol:nth-child(2n){--rot:1.4deg}
+.pol:nth-child(3n){--rot:-.6deg}
+.pol:nth-child(5n){--rot:2deg}
+.pol::before{content:"";position:absolute;z-index:1;top:-10px;left:50%;width:64px;height:20px;margin-left:-32px;background:rgba(242,179,43,.72);border:1px solid rgba(30,33,27,.25);transform:rotate(-4deg)}
+.pol picture,.pol img{width:100%;height:auto;border-radius:3px}
+.pol span{display:block;margin-top:8px;text-align:center;font:600 .95rem/1.2 var(--fc);letter-spacing:.02em;color:var(--ink-2)}
+@media (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:view()){
+    .pol{animation:polIn linear both;animation-timeline:view();animation-range:entry 0% entry 80%}
+  }
+}
+@keyframes polIn{from{opacity:0;transform:translateY(60px) rotate(calc(var(--rot) * -4)) scale(.94)}to{opacity:1;transform:rotate(var(--rot))}}
+@media (min-width:760px){.wall{columns:3;column-gap:20px}}
+@media (min-width:1100px){.wall{columns:4}}
+
+/* ---------- why ---------- */
+.why{background:var(--cream);border-block:var(--line)}
+.why-grid{display:grid;gap:44px;align-items:center}
+.limb{position:relative;margin:0 0 34px}
+.limb-branch{width:100%;height:80px;overflow:visible}
+.limb-wood{fill:none;stroke:var(--bark);stroke-width:15;stroke-linecap:round;filter:drop-shadow(2px 3px 0 var(--ink))}
+.limb-twig{fill:none;stroke:var(--bark);stroke-width:5;stroke-linecap:round}
+.limb-leaves{fill:var(--moss);stroke:var(--ink);stroke-width:2}
+.sign{position:relative;margin:-22px auto 0;width:min(94%,580px);padding:26px 22px 20px;background:var(--wood);background-image:repeating-linear-gradient(176deg,rgba(138,90,43,.0) 0 14px,rgba(138,90,43,.12) 14px 16px);border:var(--line);border-radius:14px;box-shadow:6px 6px 0 var(--ink);transform-origin:50% -60px}
+.sign::before,.sign::after{content:"";position:absolute;top:-52px;width:4px;height:54px;background:var(--ink);border-radius:2px}
+.sign::before{left:16%}
+.sign::after{right:16%}
+.sign blockquote{margin:0}
+.sign p{margin:0;font:400 clamp(1.3rem,5.2vw,1.95rem)/1.22 var(--fd);color:var(--ink)}
+.sign figcaption{margin-top:14px;font:700 .95rem/1.2 var(--fc);letter-spacing:.1em;text-transform:uppercase;color:#5E3A1A}
+.limb-note{margin:16px 0 0;text-align:center;font:600 1rem/1.3 var(--fc);letter-spacing:.02em;color:var(--ink-2)}
+@media (prefers-reduced-motion:no-preference){
+  .sign{animation:swing 4.8s ease-in-out infinite alternate}
+  @supports (animation-timeline:view()){
+    .limb-branch{animation:limbGrow linear both;animation-timeline:view();animation-range:entry 10% cover 40%;transform-origin:0 50%}
+  }
+}
+@keyframes swing{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+@keyframes limbGrow{from{transform:scaleX(.2);opacity:.2}to{transform:none;opacity:1}}
+.badges{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.badge{display:grid;align-content:start;gap:2px;padding:14px 14px 12px;background:#fff;border:var(--line);border-radius:18px;box-shadow:4px 4px 0 var(--ink)}
+.badge .ic{width:30px;height:30px;margin-bottom:6px;color:var(--forest)}
+.badge b{font:400 1.22rem/1.1 var(--fd);color:var(--forest)}
+.badge span{font:600 .98rem/1.2 var(--fc);color:var(--ink-2)}
+.traits{margin:24px 0 0;font:700 1.05rem/1.2 var(--fc);letter-spacing:.03em;text-transform:uppercase}
+.traits span{display:inline-block;margin:6px 4px 0 0;padding:5px 11px;background:var(--gold-soft);border:2px solid var(--ink);border-radius:999px;font-size:.95rem;text-transform:none;transform:rotate(-2deg)}
+.traits span:nth-child(2n){transform:rotate(2deg);background:#fff}
+.why-media{margin:0;justify-self:center;width:min(100%,380px)}
+.blob--why{aspect-ratio:9/14;background-image:url(assets/video/loop-pine-pull-poster.webp);box-shadow:10px 10px 0 var(--gold)}
+@media (min-width:600px){.badges{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:900px){.why-grid{grid-template-columns:1.3fr .7fr;gap:60px}}
+@media (prefers-reduced-motion:no-preference){.blob--why,.blob--quote{animation:blobby 16s ease-in-out infinite alternate-reverse}}
+
+/* ---------- area map ---------- */
+.area-grid{display:grid;gap:26px}
+.map-card{margin:0;padding:10px;background:var(--cream);border:var(--line);border-radius:28px;box-shadow:8px 8px 0 var(--ink);transform:rotate(-.6deg)}
+.map{position:relative;overflow:hidden;border:2px solid var(--ink);border-radius:20px}
+.map svg{width:100%;height:auto}
+.map-county{fill:#F8F1DC;stroke:var(--ink);stroke-width:3;stroke-linejoin:round}
+.map-county-in{fill:none;stroke:var(--moss);stroke-width:2.2;stroke-dasharray:2 7;stroke-linecap:round;transform-box:fill-box;transform-origin:50% 50%;transform:scale(.94)}
+.map-road{fill:none;stroke:#D9C59C;stroke-width:7;stroke-linecap:round}
+.map-road--2{stroke-width:5}
+.map-creek{fill:none;stroke:#6FA6D3;stroke-width:3;stroke-dasharray:1 6;stroke-linecap:round}
+.map-county-label{font:700 15px var(--fc);letter-spacing:4px;fill:var(--forest);opacity:.7}
+.mpin circle{fill:var(--cream);stroke:var(--ink);stroke-width:3;transform-box:fill-box;transform-origin:50% 50%;transition:transform .4s cubic-bezier(.3,1.5,.5,1),fill .3s}
+.mpin text{font:700 15px var(--fc);letter-spacing:.4px;fill:var(--ink);paint-order:stroke;stroke:#F8F1DC;stroke-width:5px;stroke-linejoin:round}
+.mpin.on circle{fill:var(--gold);transform:scale(1.4)}
+.map-compass text{font-family:var(--fc)}
+.map-dog{position:absolute;left:var(--x);top:var(--y);width:54px;transform:translate(-50%,-108%);transition:left .8s cubic-bezier(.3,1.25,.5,1),top .8s cubic-bezier(.3,1.25,.5,1);pointer-events:none}
+.map-dog img{width:100%;height:auto;filter:drop-shadow(2px 2px 0 var(--ink))}
+.map-dog.hop img{animation:hop .5s cubic-bezier(.3,1.5,.5,1)}
+@keyframes hop{40%{transform:translateY(-14px) rotate(-8deg)}}
+.map-note{margin:8px 6px 2px;font:600 .9rem var(--fc);letter-spacing:.04em;color:var(--ink-2)}
+.towns-q{margin:0 0 10px;font:700 1rem var(--fc);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.town-chips{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.town{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:54px;padding:6px 8px;border:var(--line);border-radius:16px;background:var(--cream);box-shadow:3px 3px 0 var(--ink);font:700 1.12rem/1.05 var(--fc);letter-spacing:.04em;text-transform:uppercase;cursor:pointer;transition:transform .15s,background .2s,box-shadow .15s;-webkit-tap-highlight-color:transparent}
+.town small{font:600 .78rem/1.1 var(--fc);letter-spacing:.04em;text-transform:none;color:var(--ink-2)}
+.town:hover{background:var(--gold-soft)}
+.town[aria-pressed=true]{background:var(--gold);transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.town--wide{grid-column:1/-1}
+.town-say{display:grid;gap:12px;justify-items:start;margin-top:18px;padding:16px;border:2.5px dashed var(--ink);border-radius:18px}
+.town-say p{margin:0;font-size:1.08rem}
+@media (min-width:900px){
+  .area-grid{grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+  .area-grid .sec-head{grid-column:1/-1;margin-bottom:0}
+  .towns{padding-top:10px}
+}
+
+/* ---------- FAQ ---------- */
+.faq-grid{display:grid;gap:10px}
+.qa{margin-bottom:12px;background:var(--cream);border:var(--line);border-radius:20px;box-shadow:4px 4px 0 var(--ink);overflow:hidden}
+.qa summary{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;padding:14px 16px 14px 18px;list-style:none;cursor:pointer;font:700 1.2rem/1.2 var(--fc);letter-spacing:.01em}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary i{position:relative;flex:none;width:34px;height:34px;border:2px solid var(--ink);border-radius:50%;background:var(--gold);transition:background .2s,transform .3s}
+.qa summary i::before,.qa summary i::after{content:"";position:absolute;left:50%;top:50%;width:13px;height:2.5px;background:var(--ink);transform:translate(-50%,-50%);transition:transform .3s}
+.qa summary i::after{transform:translate(-50%,-50%) rotate(90deg)}
+.qa[open] summary i{background:var(--cream);transform:rotate(180deg)}
+.qa[open] summary i::after{transform:translate(-50%,-50%) rotate(0)}
+.qa summary:hover{background:var(--gold-soft)}
+.qa-a{padding:0 18px 18px;color:var(--ink-2)}
+.qa-a p{margin:0;max-width:62ch}
+.qa-a a{font-weight:600;color:var(--forest)}
+@supports (interpolate-size:allow-keywords){
+  .faq-list{interpolate-size:allow-keywords}
+  .qa::details-content{height:0;overflow:clip;transition:height .35s cubic-bezier(.2,.8,.2,1),content-visibility .35s allow-discrete}
+  .qa[open]::details-content{height:auto}
+}
+@media (min-width:900px){
+  .faq-grid{grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+  .faq-head{position:sticky;top:calc(var(--header-h) + 28px)}
+}
+
+/* ---------- quote / final CTA ---------- */
+.quote{background:var(--gold);background-image:radial-gradient(rgba(30,33,27,.1) 1.3px,transparent 1.5px);background-size:20px 20px;border-top:var(--line)}
+.quote h2{color:var(--ink)}
+.quote .sec-lede{color:#2A2D25}
+.quote-grid{display:grid;gap:30px}
+.quote-alt{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.quote-mail{display:flex;gap:10px;align-items:flex-start;margin:18px 0 0;font-size:1rem;color:#2A2D25}
+.quote-mail .ic{margin-top:2px}
+.quote-mail a{font-weight:600;overflow-wrap:anywhere}
+.quote-media{display:none;margin:36px 0 0}
+.blob--quote{width:min(100%,340px);aspect-ratio:9/12;background-image:url(assets/video/hero-felling-poster.webp);box-shadow:10px 10px 0 var(--forest)}
+.form-shell{position:relative;padding-top:92px}
+.form-dawg{position:absolute;z-index:3;right:22px;top:118px;width:118px;transform:translateY(-100%)}
+.form-dawg .woof{left:-108px;bottom:46%;width:112px}
+.form-dawg .woof .woof-txt{font-size:1.3rem}
+.qform,.qdone{position:relative;z-index:2;padding:22px 16px;background:var(--cream);border:var(--line);border-radius:28px;box-shadow:8px 8px 0 var(--ink)}
+.qform-title{margin:0 0 14px;padding-right:110px;font:400 1.5rem/1.1 var(--fd);color:var(--forest)}
+.qprog{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 20px;padding:0}
+.qprog li{position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;font:700 .9rem/1 var(--fc);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.qprog li:not(:last-child)::after{content:"";position:absolute;top:20px;left:calc(50% + 26px);right:calc(-50% + 26px);border-top:3px dashed rgba(30,33,27,.35)}
+.qprog i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:2.5px solid var(--ink);background:var(--bone);color:#C4B89C;transition:background .3s,color .3s,transform .4s cubic-bezier(.3,1.6,.5,1)}
+.qprog i .ic{width:22px;height:22px}
+.qprog li.on{color:var(--ink)}
+.qprog li.on i{background:var(--gold);color:var(--ink);transform:scale(1.1) rotate(-8deg)}
+.qprog li.done i{background:var(--forest);color:var(--gold)}
+.qstep{min-width:0;margin:0;padding:0;border:0}
+.qstep+.qstep{margin-top:30px}
+.ready .qstep+.qstep{margin-top:0}
+.ready .qstep:not(.is-current){display:none}
+.qstep>legend{display:flex;align-items:center;gap:10px;margin:0 0 14px;padding:0;font:400 1.4rem/1.1 var(--fd);color:var(--ink)}
+.qstep>legend:focus{outline:none}
+.qstep>legend:focus-visible{outline:3px solid var(--focus)}
+.qnum{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:var(--forest);color:var(--gold);font:700 1.15rem/1 var(--fc)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile,.pill{position:relative;display:block;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.tile input,.pill input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.tile span{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:96px;padding:12px 8px;border:var(--line);border-radius:18px;background:#fff;box-shadow:3px 3px 0 var(--ink);text-align:center;font:700 1.12rem/1.1 var(--fc);letter-spacing:.02em;transition:transform .15s,background .15s,box-shadow .15s}
+.tile .ic{width:30px;height:30px;color:var(--forest)}
+.tile:hover span{background:var(--gold-soft)}
+.tile input:checked+span{background:var(--gold);transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.tile input:checked+span::after{content:"";position:absolute;top:-9px;right:-9px;width:28px;height:28px;border-radius:50%;border:2px solid var(--ink);background:var(--forest) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F2B32B' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5 10 17.5 19 7'/%3E%3C/svg%3E") center/16px no-repeat}
+.tile input:focus-visible+span,.pill input:focus-visible+span{outline:3px solid var(--focus);outline-offset:3px}
+.tile--sm span{min-height:56px;flex-direction:row;font-size:1.08rem}
+.tile--wide{grid-column:1/-1}
+.tiles.is-invalid .tile span{border-color:var(--rust)}
+.field{display:grid;gap:6px;margin-top:16px}
+.field label,.pref>legend{padding:0;font:700 1.05rem/1.1 var(--fc);letter-spacing:.05em;text-transform:uppercase}
+.opt{font-weight:600;text-transform:none;letter-spacing:0;color:var(--ink-2)}
+.qform input[type=text],.qform input[type=tel],.qform input[type=email],.qform textarea{width:100%;min-height:54px;padding:12px 14px;border:var(--line);border-radius:14px;background:#fff;color:var(--ink);font:400 1.1rem/1.3 var(--fb);box-shadow:inset 2px 2px 0 rgba(30,33,27,.07);-webkit-appearance:none;appearance:none}
+.qform textarea{min-height:100px;resize:vertical}
+.qform input::placeholder,.qform textarea::placeholder{color:#7A7566}
+.qform input:focus,.qform textarea:focus{outline:3px solid var(--focus);outline-offset:2px}
+.qform [aria-invalid=true]{border-color:var(--rust);background:#FFF4F1}
+.err{display:flex;align-items:center;gap:8px;margin:8px 0 0;font:700 1.02rem/1.25 var(--fc);letter-spacing:.01em;color:var(--rust)}
+.err::before{content:"!";display:grid;place-items:center;flex:none;width:22px;height:22px;border-radius:50%;background:var(--rust);color:#fff;font:700 .9rem/1 var(--fb)}
+.err[hidden]{display:none}
+.pref{margin:18px 0 0;padding:0;border:0;min-width:0}
+.pills{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.pill span{display:flex;align-items:center;justify-content:center;gap:6px;min-height:52px;border:var(--line);border-radius:999px;background:#fff;box-shadow:2px 2px 0 var(--ink);font:700 1.05rem/1 var(--fc);letter-spacing:.05em;text-transform:uppercase;transition:background .15s,transform .15s}
+.pill input:checked+span{background:var(--forest);color:#FFF8E8;transform:translate(1px,1px);box-shadow:1px 1px 0 var(--ink)}
+.qnav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:22px}
+.qnav .js-next,.qnav [type=submit]{margin-left:auto}
+.qnav [type=submit]{flex:1 1 auto;max-width:340px}
+.form-note{margin:18px 0 0;padding:10px 12px;border:2px dashed var(--ink);border-radius:12px;background:var(--bone);text-align:center;font:600 .98rem/1.3 var(--fb)}
+.qdone{text-align:center;display:grid;justify-items:center;gap:6px}
+.qdone[hidden]{display:none}
+.qdone:focus{outline:none}
+.qdone-stamp{margin:4px 0 6px;padding:4px 16px;border:5px double var(--rust);border-radius:12px;font:400 2.4rem/1 var(--fd);color:var(--rust);transform:rotate(-8deg)}
+.qdone h3{margin:0;font:400 1.7rem/1.1 var(--fd);color:var(--forest)}
+.qdone p{margin:4px 0;max-width:44ch}
+.qdone-btns{display:grid;gap:12px;width:100%;max-width:400px;margin-top:14px}
+@media (min-width:600px){
+  .qform,.qdone{padding:30px 28px}
+  .tiles--svc{grid-template-columns:repeat(3,1fr)}
+  .tiles--town{grid-template-columns:repeat(3,1fr)}
+  .tiles--town .tile--wide{grid-column:span 3}
+  .form-dawg{width:140px;right:34px}
+}
+@media (min-width:900px){
+  .quote-grid{grid-template-columns:.82fr 1.18fr;gap:56px;align-items:start}
+  .quote-media{display:block}
+}
+
+/* ---------- footer ---------- */
+.footer{position:relative;padding:64px 0 28px;background:var(--forest);color:#F1EBDD}
+.foot-grid{display:grid;gap:30px}
+.foot-brand img{width:210px;height:auto}
+.foot-h{margin:0 0 8px;font:400 1.7rem/1.1 var(--fd);color:var(--gold)}
+.foot-h--sm{font:700 1rem/1 var(--fc);letter-spacing:.14em;text-transform:uppercase}
+.footer p{margin:0 0 2px}
+.footer a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:#FFF8E8;text-underline-offset:4px}
+.footer .ic{color:var(--gold)}
+.muted{color:#C3D3C1;font-size:.92rem}
+.foot-links ul{list-style:none;margin:0;padding:0;display:grid}
+.foot-links li{line-height:1.35}
+.foot-links li:not(:has(a)){padding:3px 0}
+.foot-base{display:flex;flex-wrap:wrap;gap:6px 26px;margin-top:38px;padding-top:18px;border-top:1px solid rgba(255,248,232,.22);font-size:.92rem;color:#D3DFD1}
+.foot-base p{margin:0}
+.credit{opacity:.85}
+@media (min-width:900px){
+  .foot-grid{grid-template-columns:230px 1.3fr 1fr 1fr;gap:40px}
+  .credit{margin-left:auto}
+}
+
+/* ---------- reveal on scroll ---------- */
+@media (prefers-reduced-motion:no-preference){
+  @supports (animation-timeline:view()){
+    .reveal{animation:revealUp linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+  }
+  .js.no-sda .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
+  .js.no-sda .reveal.in{opacity:1;transform:none}
+}
+@keyframes revealUp{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+
+/* ---------- storm mode extras ---------- */
+[data-mode=storm] .storm-strip{background:var(--rust)}
+[data-mode=storm] .storm-strip::before{height:6px}
+[data-mode=storm] .storm-link b{color:#fff}
+[data-mode=storm] .storm-link .ic{color:#fff}
+[data-mode=storm] .hero{background:linear-gradient(180deg,#DCE2D6 0%,var(--bone) 70%)}
+[data-mode=storm] .hero .eyebrow{color:var(--rust)}
+[data-mode=storm] .h1-b::after{background:#C9D3E0}
+[data-mode=storm] .hero-leaves{display:none}
+.rain{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity .6s;background:repeating-linear-gradient(105deg,transparent 0 18px,rgba(60,80,110,.16) 18px 19.5px);background-size:200px 200px}
+[data-mode=storm] .rain{opacity:1}
+@media (prefers-reduced-motion:no-preference){[data-mode=storm] .rain{animation:rain .5s linear infinite}}
+@keyframes rain{to{background-position:-40px 200px}}
+
+/* ---------- small screens ---------- */
+@media (max-width:359px){
+  .storm-strip{font-size:.85rem}
+  .storm-toggle .st-l{display:none}
+  .brand-name span{display:none}
+  .btn--xl{font-size:1.12rem;padding-inline:1em}
+  .tiles--svc .tile span{min-height:84px;font-size:1rem}
+}
+
+/* Fix (Dec 7): falling hero leaves must never cross copy. Copy sits above them; on phones they stay in the side gutters. */
+.hero-in{position:relative;z-index:1}
+@media (max-width:760px){
+  .hero-leaves i:nth-child(1){left:1.5%}
+  .hero-leaves i:nth-child(2){left:96%}
+  .hero-leaves i:nth-child(3){left:3%}
+  .hero-leaves i:nth-child(4){left:97%}
+  .hero-leaves i:nth-child(5){left:2%}
+}
+@media (max-width:760px){ .hero-leaves{display:none !important} }
+
+/* perf: reserve video boxes before posters load (no layout shift) */
+.phone video,.deck video{aspect-ratio:9/16;width:100%;height:auto;object-fit:cover;display:block;background:#1E211B}
+
+.vid video,.hero video{aspect-ratio:9/16;width:100%;height:auto;object-fit:cover;background:#1E211B}
+
+/* QA fix (Dec 7, 10 PM): inline phone/text links get a 44px tap area */
+p a[href^="tel:"],p a[href^="sms:"],li a[href^="tel:"],li a[href^="sms:"],.qa-a a[href^="tel:"],.qa-a a[href^="sms:"],.foot-nap a[href^="tel:"],.foot-nap a[href^="sms:"],.lede a[href^="tel:"],.lede a[href^="sms:"]{display:inline-flex;align-items:center;min-height:44px;padding-block:10px;margin-block:-10px;vertical-align:middle}
+
+/* QA fix: optional photo field */
+.qphoto input[type=file]{display:block;width:100%;min-height:48px;padding:10px 12px;border:2px dashed var(--ink);border-radius:14px;background:#fff;font:600 .95rem/1.3 var(--fb);color:var(--ink)}
+.qphoto input[type=file]::file-selector-button{min-height:36px;margin-right:12px;padding:0 14px;border:2px solid var(--ink);border-radius:999px;background:var(--gold);font:700 .9rem var(--fc);color:var(--ink)}
+.qphoto-help{margin:6px 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- services statement + trust/coverage line (Dec 8: replace the two caution-tape banners) ---------- */
+.svc-stack{position:relative;padding:clamp(56px,9vw,110px) 0;background:var(--forest);color:#FFF8E8;border-block:var(--line);overflow:clip;background-image:radial-gradient(rgba(255,248,232,.07) 1.3px,transparent 1.5px);background-size:20px 20px}
+.svc-stack-kicker{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 clamp(18px,3vw,30px);font:700 1.05rem/1 var(--fc);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.svc-stack-kicker .ic{width:26px;height:26px}
+.svc-stack-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;align-items:center;gap:clamp(6px,1.2vw,12px)}
+.svc-stack-list li{font:400 clamp(2.6rem,12.5vw,7.2rem)/.98 var(--fd);letter-spacing:.005em;text-transform:uppercase;text-align:center;color:#FFF8E8;-webkit-text-stroke:0}
+.svc-stack-list li span{display:inline-block}
+.svc-stack-list li:nth-child(2n){color:var(--gold)}
+.svc-stack-list li:nth-child(odd) span{transform:rotate(-1.2deg)}
+.svc-stack-list li:nth-child(even) span{transform:rotate(1.2deg)}
+.svc-stack-list li:not(:last-child)::after{content:"✦";display:block;margin:.12em 0 0;font:400 clamp(1rem,2.6vw,1.6rem)/1 var(--fb);color:var(--gold);opacity:.9}
+.svc-stack-list li:nth-child(2n):not(:last-child)::after{color:#FFF8E8}
+.trust-line{position:relative;padding:clamp(40px,6vw,72px) 0;background:var(--bone)}
+.trust-line-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.trust-line-list li{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:118px;padding:16px 12px;text-align:center;background:var(--cream);border:var(--line);border-radius:26px;box-shadow:5px 5px 0 var(--ink);font:400 clamp(1.35rem,5.6vw,2.2rem)/1 var(--fd);color:var(--forest);text-transform:uppercase}
+.trust-line-list li .ic{width:30px;height:30px;color:var(--gold-2)}
+.trust-line-list li:nth-child(1){transform:rotate(-1.6deg)}
+.trust-line-list li:nth-child(2){transform:rotate(1.4deg);background:var(--gold);color:var(--ink)}
+.trust-line-list li:nth-child(2) .ic{color:var(--forest)}
+.trust-line-list li:nth-child(3){transform:rotate(1.2deg);background:var(--forest);color:#FFF8E8}
+.trust-line-list li:nth-child(3) .ic{color:var(--gold)}
+.trust-line-list li:nth-child(4){transform:rotate(-1.4deg)}
+@media (min-width:900px){
+  .trust-line-list{grid-template-columns:repeat(4,1fr);gap:20px}
+  .trust-line-list li{min-height:150px}
+}
+</style>
+<script>
+(function(){var v=[].slice.call(document.querySelectorAll('video[data-poster]'));function set(e){e.poster=e.getAttribute('data-poster');e.removeAttribute('data-poster')}
+if(!('IntersectionObserver' in window)){addEventListener('load',function(){v.forEach(set)});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){set(x.target);io.unobserve(x.target)}})},{rootMargin:'700px 0px'});
+addEventListener('load',function(){v.forEach(function(e){io.observe(e)})})})();
+</script>
+<script defer src="js/site.js"></script>
+<!-- REPLACE https://example.com/ with the real domain once Big Dawg has one -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
+  "@id": "https://example.com/#business",
+  "name": "Big Dawg Tree Service",
+  "description": "Tree removal and trimming in Senoia, Newnan and all of Coweta County, GA. Storm and emergency tree work 24/7, land and lot clearing, haul-off and clean-up. Free on-site estimates.",
+  "url": "https://example.com/",
+  "telephone": "+1-678-673-7839",
+  "email": "bigdawgtreecompany@gmail.com",
+  "logo": "https://example.com/assets/img/logo-full-800.png",
+  "image": [
+    "https://example.com/assets/img/logo-full-800.png",
+    "https://example.com/assets/img/tree-falling-1220.jpg",
+    "https://example.com/assets/img/climber-tall-pines-1284.jpg"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Senoia",
+    "addressRegion": "GA",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    {"@type": "City", "name": "Senoia, GA"},
+    {"@type": "City", "name": "Newnan, GA"},
+    {"@type": "City", "name": "Sharpsburg, GA"},
+    {"@type": "City", "name": "Peachtree City, GA"},
+    {"@type": "City", "name": "Grantville, GA"},
+    {"@type": "City", "name": "Hogansville, GA"},
+    {"@type": "AdministrativeArea", "name": "Coweta County, GA"}
+  ],
+  "sameAs": ["https://www.facebook.com/profile.php?id=61593377550447"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who does emergency tree removal in Newnan, GA?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Big Dawg Tree Service. We’re based in Senoia and take storm and emergency calls 24/7 in Newnan and across Coweta County. Call or text (678) 673-7839, and send a photo if you can do it safely."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are tree removal estimates free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Estimates are free. The owner comes out, looks at the job in person, and gives you the estimate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you trim or remove trees near power lines?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We don’t work on trees growing into power lines, like branches hanging over the lines. Please contact your power company for those. For everything else, call or text and we’ll take a look."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you haul away the wood and clean up after?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Haul-off and clean-up is one of our services. Ask about it when the owner comes out for your free estimate."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What areas do you serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Senoia, Newnan, Sharpsburg, Peachtree City, Grantville, Hogansville, and all of Coweta County, Georgia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are you licensed and insured?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Big Dawg Tree Service is licensed (business license) and insured (general liability)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How fast can you come out after a storm?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We take storm calls 24/7, and calling or texting is the fastest way to reach us. The owner answers ASAP. For an arrival time on your job, call or text and we’ll tell you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does tree removal cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every tree and yard is different, so we don’t post prices. The owner comes out and gives you a free estimate in person. Call or text (678) 673-7839 to set it up."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3.2l1.9 4.9-2.3 1.4a11.5 11.5 0 0 0 6.4 6.4l1.4-2.3 4.9 1.9v3.2a2 2 0 0 1-2.1 2A17 17 0 0 1 3 5.6a2 2 0 0 1 2-2.1z"/></symbol>
+  <symbol id="i-text" viewBox="0 0 24 24"><path d="M4.5 4.5h15a1.5 1.5 0 0 1 1.5 1.5v9.5a1.5 1.5 0 0 1-1.5 1.5H10l-5 4v-4h-.5A1.5 1.5 0 0 1 3 15.5V6a1.5 1.5 0 0 1 1.5-1.5z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.5 2 4.5 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-paw" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><ellipse cx="12" cy="16.2" rx="5.2" ry="4.3"/><ellipse cx="5.2" cy="10.2" rx="2.3" ry="2.9"/><ellipse cx="9.4" cy="6.4" rx="2.3" ry="3"/><ellipse cx="14.6" cy="6.4" rx="2.3" ry="3"/><ellipse cx="18.8" cy="10.2" rx="2.3" ry="2.9"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6"/></symbol>
+  <symbol id="i-saw" viewBox="0 0 24 24"><rect x="12" y="8" width="9" height="9" rx="2"/><path d="M12 10H4a2 2 0 0 0 0 5h8"/><path d="M15 8V5.5h4.5"/></symbol>
+  <symbol id="i-trim" viewBox="0 0 24 24"><circle cx="6" cy="7" r="3"/><circle cx="6" cy="17" r="3"/><path d="M8.5 8.6 20 18M8.5 15.4 20 6"/></symbol>
+  <symbol id="i-storm" viewBox="0 0 24 24"><path d="M7 16.5H6a4 4 0 0 1-.6-8A6 6 0 0 1 17 7.5a4.5 4.5 0 0 1 1.2 8.8"/><path d="m13 12-3 5h4l-2 4.5"/></symbol>
+  <symbol id="i-dozer" viewBox="0 0 24 24"><rect x="2.5" y="14.5" width="13" height="5" rx="2.5"/><path d="M5 14.5v-8h6l2.2 8M15.5 12.5l5.5 2v5h-5.5"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9.5h4.2L21 13.5V16h-8z"/><circle cx="6" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></symbol>
+  <symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6"/><path d="M12 17.3v.01"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s-7-6.4-7-12a7 7 0 0 1 14 0c0 5.6-7 12-7 12z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v6c0 4.4 3.2 8.1 7.5 9 4.3-.9 7.5-4.6 7.5-9V6z"/><path d="m8.6 12 2.4 2.4 4.4-4.8"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><rect x="4.5" y="3" width="15" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-replay" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5"/><path d="M4.5 4v4.5H9"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v6h4v-6h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3.2l1.8-3h6l1.8 3H20v11H4z"/><circle cx="12" cy="13.2" r="3.4"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4.5" width="14" height="16.5" rx="2"/><path d="M9 4.5V3h6v1.5M8.6 12.6l2.4 2.4 4.4-4.8"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 11 5 20 4c0 9-5 15-14 15z"/><path d="M5 19 13 11"/></symbol>
+  <symbol id="i-house" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h13V10"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 2.5 6.5 10h3L5 16.5h5V21.5h4v-5h5L14.5 10h3z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+</svg>
+
+<div class="storm-strip" role="region" aria-label="Storm emergency">
+  <a class="storm-link" href="sms:+16786737839?&amp;body=Hi%20Big%20Dawg%2C%20storm%20emergency%3A%20tree%20down%20at%20my%20place.%20Photo%20attached.%20My%20town%3A%20">
+    <svg class="ic" aria-hidden="true"><use href="#i-bolt"/></svg>
+    <span><b>Tree on your house?</b> <u>Text a photo now</u></span>
+  </a>
+  <button class="storm-toggle js-only" type="button" aria-pressed="false" id="stormToggle" aria-label="Storm mode">
+    <span class="sw" aria-hidden="true"></span><span class="st-l" aria-hidden="true">Storm<span class="st-m"> mode</span></span>
+  </button>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Big Dawg Tree Service — back to top">
+      <span class="brand-badge">
+        <picture><source type="image/webp" srcset="assets/img/logo-full-240.webp"><img src="assets/img/logo-full-240.png" width="240" height="256" alt=""></picture>
+      </span>
+      <span class="brand-name"><b>Big Dawg</b><span>Tree Service</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#timber">Timber!</a>
+      <a href="#videos">Videos</a>
+      <a href="#area">Area</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <details class="ringmenu" id="ringMenu">
+      <summary aria-label="Jump to a section. The tree grows a ring for every section you visit.">
+        <svg class="ring" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="21.5" fill="#8A5A2B" stroke="#1E211B" stroke-width="2.5"/>
+          <circle cx="24" cy="24" r="17.2" fill="#F3D79E" stroke="#5E3A1A" stroke-width="1"/>
+          <path class="rg" pathLength="1" d="M24 21 a3 3 0 1 1 0 6 a3 3 0 1 1 0 -6"/>
+          <path class="rg" pathLength="1" d="M24 19.5 a4.5 4.5 0 1 1 0 9 a4.5 4.5 0 1 1 0 -9" transform="rotate(40 24 24)"/>
+          <path class="rg" pathLength="1" d="M24 18 a6 6 0 1 1 0 12 a6 6 0 1 1 0 -12" transform="rotate(80 24 24)"/>
+          <path class="rg" pathLength="1" d="M24 16.5 a7.5 7.5 0 1 1 0 15 a7.5 7.5 0 1 1 0 -15" transform="rotate(120 24 24)"/>
+          <path class="rg" pathLength="1" d="M24 15 a9 9 0 1 1 0 18 a9 9 0 1 1 0 -18" transform="rotate(160 24 24)"/>
+          <path class="rg" pathLength="1" d="M24 13.5 a10.5 10.5 0 1 1 0 21 a10.5 10.5 0 1 1 0 -21" transform="rotate(200 24 24)"/>
+          <path class="rg" pathLength="1" d="M24 12 a12 12 0 1 1 0 24 a12 12 0 1 1 0 -24" transform="rotate(240 24 24)"/>
+          <path class="rg" pathLength="1" d="M24 10.5 a13.5 13.5 0 1 1 0 27 a13.5 13.5 0 1 1 0 -27" transform="rotate(280 24 24)"/>
+          <path class="rg" pathLength="1" d="M24 9 a15 15 0 1 1 0 30 a15 15 0 1 1 0 -30" transform="rotate(320 24 24)"/>
+          <circle cx="24" cy="24" r="1.6" fill="#7A4A22"/>
+          <path d="M25 23 L37 12.5" stroke="#5E3A1A" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+        <span class="ring-txt" id="ringTxt">Menu</span>
+      </summary>
+      <nav class="ringmenu-panel" aria-label="Page sections">
+        <p>Every section grows a ring</p>
+        <ol>
+          <li><a href="#services"><i>1</i>What we do</a></li>
+          <li><a href="#how"><i>2</i>How a free estimate works</a></li>
+          <li><a href="#timber"><i>3</i>TIMBER! (the woof)</a></li>
+          <li><a href="#videos"><i>4</i>Watch the dawg work</a></li>
+          <li><a href="#proof"><i>5</i>Job photos</a></li>
+          <li><a href="#why"><i>6</i>Why Big Dawg</a></li>
+          <li><a href="#area"><i>7</i>Where we work</a></li>
+          <li><a href="#faq"><i>8</i>Questions</a></li>
+          <li><a href="#quote"><i>9</i>Free estimate</a></li>
+        </ol>
+      </nav>
+    </details>
+    <a class="head-call" href="tel:+16786737839" aria-label="Call Big Dawg at (678) 673-7839">
+      <svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><span>(678) 673-7839</span>
+    </a>
+    <a class="btn btn--gold btn--sm head-quote burst" href="#quote">Free estimate</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" aria-labelledby="h1">
+  <div class="rain" aria-hidden="true"></div>
+  <div class="hero-leaves" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow">
+        <svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>
+        <span class="mode-normal">Senoia, GA · All of Coweta County</span>
+        <span class="mode-storm">Storm mode · Calls &amp; texts 24/7</span>
+      </p>
+      <h1 class="hero-h1" id="h1">
+        <span class="h1-a">Big tree?</span>
+        <span class="h1-b">Big Dawg.</span>
+        <span class="h1-c">Tree removal &amp; trimming in Senoia, Newnan &amp; all of Coweta County, GA</span>
+      </h1>
+      <p class="hero-lede mode-normal">Free on-site estimates from the owner, storm calls 24/7, and haul-off &amp; clean-up when the job’s done.</p>
+      <p class="hero-lede mode-storm"><strong>Tree on the house or across the drive?</strong> Stay clear of it and any downed wires, snap a photo, and text it to us. The owner answers ASAP.</p>
+
+      <div class="hero-cta">
+        <div class="hero-dawg">
+          <div class="dawg" data-dawg>
+            <div class="dawg-flip">
+              <img class="body" src="assets/img/dog_body.webp" width="400" height="440" alt="" fetchpriority="low">
+              <img class="head" src="assets/img/dog_head.webp" width="400" height="440" alt="" fetchpriority="low">
+            </div>
+            <button class="dawg-btn js-only" type="button" aria-label="Pet Big Dawg (he barks)"></button>
+          </div>
+          <div class="woof show" aria-hidden="true">
+            <svg viewBox="0 0 200 140"><path class="burst" d="M100.0 4.0 L119.1 18.0 L142.8 13.7 L151.1 31.2 L174.1 34.6 L173.9 51.2 L197.3 61.9 L170.5 75.8 L193.5 94.3 L156.8 96.7 L164.3 119.9 L137.2 117.5 L122.5 132.9 L100.0 120.0 L75.6 137.6 L67.5 112.1 L34.4 120.7 L44.0 96.4 L5.6 94.5 L24.6 76.2 L7.7 62.3 L27.1 51.4 L25.1 34.2 L50.3 32.1 L52.6 8.4 L82.8 22.6Z"/></svg>
+            <span class="woof-txt"><span class="woof-l">W</span><span class="woof-l">O</span><span class="woof-l">O</span><span class="woof-l">F</span><span class="woof-l">!</span></span>
+          </div>
+        </div>
+        <div class="cta-card">
+          <a class="btn btn--gold btn--xl burst mode-normal" href="#quote">Get my free estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--rust btn--xl burst mode-storm" href="sms:+16786737839?&amp;body=Hi%20Big%20Dawg%2C%20storm%20emergency%3A%20tree%20down%20at%20my%20place.%20Photo%20attached.%20My%20town%3A%20"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg> Text a photo now</a>
+          <a class="btn btn--forest btn--xl" href="tel:+16786737839"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg> Call (678) 673-7839</a>
+        </div>
+      </div>
+
+      <ul class="proof-chips" aria-label="Why folks call Big Dawg">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg>24/7 storm calls</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-clip"/></svg>Free on-site estimates</li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>Licensed &amp; insured (GL)</li>
+      </ul>
+    </div>
+
+    <figure class="hero-media">
+      <div class="blob hero-blob">
+        <video class="vid" data-auto muted playsinline loop preload="metadata" width="540" height="960" data-poster="assets/video/hero-montage-poster.webp" aria-label="Big Dawg's own job montage: cleared lots, tall trunks and a fresh stump in front of a brick house">
+          <source src="assets/video/hero-montage.webm" type="video/webm">
+          <source src="assets/video/hero-montage.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="spin" aria-hidden="true">
+        <svg class="spin-txt" viewBox="0 0 200 200">
+          <defs><path id="spinPath" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/></defs>
+          <circle cx="100" cy="100" r="97" fill="#F2B32B" stroke="#1E211B" stroke-width="5"/>
+          <text font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" fill="#1E211B" text-anchor="middle" font-size="23" letter-spacing="2"><textPath href="#spinPath" startOffset="25%">FREE ESTIMATES</textPath></text>
+          <text font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" fill="#1E211B" text-anchor="middle" font-size="23" letter-spacing="2"><textPath href="#spinPath" startOffset="75%">FREE ESTIMATES</textPath></text>
+          <text font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" fill="#1E211B" text-anchor="middle" font-size="26" dominant-baseline="central"><textPath href="#spinPath" startOffset="0%">✦</textPath></text>
+          <text font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" fill="#1E211B" text-anchor="middle" font-size="26" dominant-baseline="central"><textPath href="#spinPath" startOffset="50%">✦</textPath></text>
+        </svg>
+        <span class="spin-core"><svg class="ic"><use href="#i-paw"/></svg></span>
+      </div>
+      <figcaption class="media-cap">Real footage from Big Dawg’s own jobs. Not stock.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ FACT COUNTERS ============ -->
+<section class="facts" aria-label="Big Dawg facts">
+  <div class="wrap">
+    <ul class="fact-list">
+      <li class="fact"><b class="fact-num"><span data-count="24">24</span>/<span data-count="7">7</span></b><span class="fact-lbl">storm &amp; emergency calls</span></li>
+      <li class="fact fact--stamp"><b class="fact-num">FREE</b><span class="fact-lbl">on-site estimates. The owner comes out.</span></li>
+      <li class="fact"><b class="fact-num"><span data-count="6">6</span></b><span class="fact-lbl">towns, plus all of Coweta County</span></li>
+      <li class="fact"><b class="fact-num"><small>nearly</small> <span data-count="3">3</span></b><span class="fact-lbl">years in business</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="sec services" id="services" data-ring="1" data-quip="Removal or a trim? Either way, I fetch." aria-labelledby="services-h">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-tree"/></svg>What needs doing?</p>
+      <h2 id="services-h">The main event: <span class="hl">removal</span> &amp; <span class="hl">trimming</span>.</h2>
+      <p class="sec-lede">Big, dead, leaning, or just too close to the roof. Tap a job to start a free estimate with it already picked.</p>
+    </header>
+
+    <div class="svc-lead">
+      <article class="svc svc--lead reveal">
+        <div class="svc-img">
+          <picture><source type="image/avif" srcset="assets/img/tree-falling-480.avif 480w, assets/img/tree-falling-960.avif 960w, assets/img/tree-falling-1220.avif 1220w" sizes="(min-width: 900px) 580px, 92vw"><source type="image/webp" srcset="assets/img/tree-falling-480.webp 480w, assets/img/tree-falling-960.webp 960w, assets/img/tree-falling-1220.webp 1220w" sizes="(min-width: 900px) 580px, 92vw"><img src="assets/img/tree-falling-960.jpg" srcset="assets/img/tree-falling-480.jpg 480w, assets/img/tree-falling-960.jpg 960w, assets/img/tree-falling-1220.jpg 1220w" sizes="(min-width: 900px) 580px, 92vw" width="1220" height="1207" alt="A cut tree falling across an open yard" loading="lazy" decoding="async"></picture>
+          <span class="svc-tag">Main event</span>
+        </div>
+        <div class="svc-body">
+          <h3><svg class="ic" aria-hidden="true"><use href="#i-saw"/></svg>Tree removal</h3>
+          <p>That tall pine looming over the roof. The dead one you keep side-eyeing every storm. We take it down and haul it off.</p>
+          <a class="btn btn--gold burst" href="#quote" data-service="Tree removal">Free removal estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+      <article class="svc svc--lead reveal">
+        <div class="svc-img">
+          <picture><source type="image/avif" srcset="assets/img/canopy-climb-480.avif 480w, assets/img/canopy-climb-946.avif 946w" sizes="(min-width: 900px) 580px, 92vw"><source type="image/webp" srcset="assets/img/canopy-climb-480.webp 480w, assets/img/canopy-climb-946.webp 946w" sizes="(min-width: 900px) 580px, 92vw"><img src="assets/img/canopy-climb-946.jpg" srcset="assets/img/canopy-climb-480.jpg 480w, assets/img/canopy-climb-946.jpg 946w" sizes="(min-width: 900px) 580px, 92vw" width="946" height="1040" alt="Climber working high in a tree canopy against blue sky" loading="lazy" decoding="async"></picture>
+          <span class="svc-tag svc-tag--alt">Main event</span>
+        </div>
+        <div class="svc-body">
+          <h3><svg class="ic" aria-hidden="true"><use href="#i-trim"/></svg>Trimming &amp; pruning</h3>
+          <p>Limbs over the house, the driveway or the power-bill-sized shade? We climb up, trim it back, and clean up what comes down.</p>
+          <a class="btn btn--gold burst" href="#quote" data-service="Trimming &amp; pruning">Free trimming estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="svc-sub reveal">Also on the truck</h3>
+    <div class="svc-more">
+      <article class="svc svc--mini reveal">
+        <div class="svc-img"><picture><source type="image/avif" srcset="assets/img/storm-sky-480.avif 480w, assets/img/storm-sky-946.avif 946w" sizes="(min-width: 900px) 360px, 34vw"><source type="image/webp" srcset="assets/img/storm-sky-480.webp 480w, assets/img/storm-sky-946.webp 946w" sizes="(min-width: 900px) 360px, 34vw"><img src="assets/img/storm-sky-946.jpg" srcset="assets/img/storm-sky-480.jpg 480w, assets/img/storm-sky-946.jpg 946w" sizes="(min-width: 900px) 360px, 34vw" width="946" height="1642" alt="Tall trunks topped out under storm clouds" loading="lazy" decoding="async"></picture></div>
+        <div class="svc-body">
+          <h4><svg class="ic" aria-hidden="true"><use href="#i-storm"/></svg>Storm damage &amp; emergencies <em>24/7</em></h4>
+          <p>Tree on the house, across the drive, or hanging where it shouldn’t? Call or text any hour.</p>
+          <a class="mini-link" href="#quote" data-service="Storm / emergency">Get help <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></a>
+        </div>
+      </article>
+      <article class="svc svc--mini reveal">
+        <div class="svc-img"><picture><source type="image/avif" srcset="assets/img/skid-steer-480.avif 480w, assets/img/skid-steer-960.avif 960w, assets/img/skid-steer-1320.avif 1320w" sizes="(min-width: 900px) 360px, 34vw"><source type="image/webp" srcset="assets/img/skid-steer-480.webp 480w, assets/img/skid-steer-960.webp 960w, assets/img/skid-steer-1320.webp 1320w" sizes="(min-width: 900px) 360px, 34vw"><img src="assets/img/skid-steer-960.jpg" srcset="assets/img/skid-steer-480.jpg 480w, assets/img/skid-steer-960.jpg 960w, assets/img/skid-steer-1320.jpg 1320w" sizes="(min-width: 900px) 360px, 34vw" width="1320" height="1868" alt="Crew member at the skid steer watching a tall pine on a lot" loading="lazy" decoding="async"></picture></div>
+        <div class="svc-body">
+          <h4><svg class="ic" aria-hidden="true"><use href="#i-dozer"/></svg>Land &amp; lot clearing</h4>
+          <p>We run a tracked skid steer for clearing lots and overgrown land.</p>
+          <a class="mini-link" href="#quote" data-service="Lot clearing">Clear my lot <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></a>
+        </div>
+      </article>
+      <article class="svc svc--mini reveal">
+        <div class="svc-img"><picture><source type="image/avif" srcset="assets/img/yard-skid-steer-480.avif 480w, assets/img/yard-skid-steer-960.avif 960w, assets/img/yard-skid-steer-1448.avif 1448w" sizes="(min-width: 900px) 360px, 34vw"><source type="image/webp" srcset="assets/img/yard-skid-steer-480.webp 480w, assets/img/yard-skid-steer-960.webp 960w, assets/img/yard-skid-steer-1448.webp 1448w" sizes="(min-width: 900px) 360px, 34vw"><img src="assets/img/yard-skid-steer-960.jpg" srcset="assets/img/yard-skid-steer-480.jpg 480w, assets/img/yard-skid-steer-960.jpg 960w, assets/img/yard-skid-steer-1448.jpg 1448w" sizes="(min-width: 900px) 360px, 34vw" width="1448" height="1082" alt="Skid steer working in a wooded residential yard" loading="lazy" decoding="async"></picture></div>
+        <div class="svc-body">
+          <h4><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg>Haul-off &amp; clean-up</h4>
+          <p>Logs, limbs and brush hauled off, so the yard looks like a yard again.</p>
+          <a class="mini-link" href="#quote" data-service="Haul-off &amp; clean-up">Haul it off <svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></a>
+        </div>
+      </article>
+    </div>
+    <p class="svc-foot reveal"><span class="chip chip--paper"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg>Landscaping? Ask us.</span> <span class="chip chip--line"><svg class="ic" aria-hidden="true"><use href="#i-bolt"/></svg>Trees growing into power lines: call your power company. That one’s not ours.</span></p>
+  </div>
+</section>
+
+<!-- ============ SERVICES STATEMENT (replaces the green caution-tape banner) ============ -->
+<section class="svc-stack" aria-labelledby="svc-stack-h">
+  <div class="wrap">
+    <p class="svc-stack-kicker" id="svc-stack-h"><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg>On the truck</p>
+    <ul class="svc-stack-list">
+      <li class="reveal"><span>Tree removal</span></li>
+      <li class="reveal"><span>Trimming<br>&amp; pruning</span></li>
+      <li class="reveal"><span>Storm damage</span></li>
+      <li class="reveal"><span>Lot clearing</span></li>
+      <li class="reveal"><span>Haul-off</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="sec how" id="how" data-ring="2" data-quip="Step one’s easy. I’d do it myself, but… paws." aria-labelledby="how-h">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-clip"/></svg>How a free estimate works</p>
+      <h2 id="how-h">Four steps. No runaround.</h2>
+    </header>
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step-badge step-badge--icon" aria-hidden="true"><svg class="ic"><use href="#i-text"/></svg></span>
+        <span class="step-n">Step 1</span>
+        <h3>Call or text</h3>
+        <p><a href="tel:+16786737839">(678) 673-7839</a>. A photo of the tree helps. The owner answers ASAP.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step-badge step-badge--photo" aria-hidden="true"><picture><source type="image/avif" srcset="assets/img/truck-480.avif 480w, assets/img/truck-960.avif 960w, assets/img/truck-1152.avif 1152w" sizes="160px"><source type="image/webp" srcset="assets/img/truck-480.webp 480w, assets/img/truck-960.webp 960w, assets/img/truck-1152.webp 1152w" sizes="160px"><img src="assets/img/truck-960.jpg" srcset="assets/img/truck-480.jpg 480w, assets/img/truck-960.jpg 960w, assets/img/truck-1152.jpg 1152w" sizes="160px" width="1152" height="1003" alt="Big Dawg Tree Service pickup truck on a wooded job site" loading="lazy" decoding="async"></picture></span>
+        <span class="step-n">Step 2</span>
+        <h3>The owner comes out</h3>
+        <p>Not a call center. The owner shows up and looks at the job in person.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step-badge step-badge--free" aria-hidden="true">FREE</span>
+        <span class="step-n">Step 3</span>
+        <h3>Free estimate</h3>
+        <p>You get a straight answer on the job. Looking costs you nothing.</p>
+      </li>
+      <li class="step reveal">
+        <span class="step-badge step-badge--photo" aria-hidden="true"><picture><source type="image/avif" srcset="assets/img/stump-saw-480.avif 480w, assets/img/stump-saw-960.avif 960w, assets/img/stump-saw-1536.avif 1536w" sizes="160px"><source type="image/webp" srcset="assets/img/stump-saw-480.webp 480w, assets/img/stump-saw-960.webp 960w, assets/img/stump-saw-1536.webp 1536w" sizes="160px"><img src="assets/img/stump-saw-960.jpg" srcset="assets/img/stump-saw-480.jpg 480w, assets/img/stump-saw-960.jpg 960w, assets/img/stump-saw-1536.jpg 1536w" sizes="160px" width="1536" height="2044" alt="Fresh pine stump with a chainsaw resting on it" loading="lazy" decoding="async"></picture></span>
+        <span class="step-n">Step 4</span>
+        <h3>Job done + haul-off</h3>
+        <p>We do the work, then haul off the wood and brush.</p>
+      </li>
+    </ol>
+    <div class="sec-cta reveal">
+      <a class="btn btn--gold btn--xl burst" href="#quote">Start step 1 here <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--cream" href="sms:+16786737839?&amp;body=Hi%20Big%20Dawg%2C%20I%27d%20like%20a%20free%20estimate.%20Here%27s%20a%20photo%20of%20the%20tree.%20My%20town%3A%20"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg>Text a photo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIMBER SCENE ============ -->
+<section class="timber" id="timber" data-ring="3" data-quip="Scroll slow. This is my favorite part." aria-labelledby="timber-h">
+  <div class="timber-stage">
+    <div class="wrap timber-grid">
+      <div class="timber-copy">
+        <p class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg>The owner’s favorite part</p>
+        <h2 id="timber-h">TIMBER! <span>(then the woof)</span></h2>
+        <p class="timber-hint scrub-only">Keep scrolling to cut the pine. Watch where it lands.</p>
+        <p class="timber-hint no-scrub">Tap “Cut it again” to drop the pine.</p>
+        <div class="timber-ctrls">
+          <button class="btn btn--cream btn--sm js-only" type="button" id="timberReplay"><svg class="ic" aria-hidden="true"><use href="#i-replay"/></svg>Cut it again</button>
+          <a class="btn btn--gold btn--sm burst" href="#quote" data-service="Tree removal">Free removal estimate</a>
+        </div>
+      </div>
+      <div class="scene-col">
+        <div class="scene-card is-end" id="scene">
+          <div class="timber-word" aria-hidden="true"><span>T</span><span>I</span><span>M</span><span>B</span><span>E</span><span>R</span><span>!</span></div>
+          <svg class="scene-svg" viewBox="0 0 640 520" preserveAspectRatio="xMidYMax meet" role="img" aria-labelledby="t-title t-desc">
+            <title id="t-title">Cartoon tree removal: the pine lands on the X, then Big Dawg barks WOOF!</title>
+            <desc id="t-desc">Paw prints mark where the pine should land. A chainsaw cuts the notch, then the back cut. The tree creaks, two birds fly off, and the pine falls right onto the X.</desc>
+            <rect width="640" height="520" fill="#FBF1D9"/>
+            <g class="t-sun">
+              <path class="t-rays" d="M600.0 100.0 L616.0 100.0 M582.4 142.4 L593.7 153.7 M540.0 160.0 L540.0 176.0 M497.6 142.4 L486.3 153.7 M480.0 100.0 L464.0 100.0 M497.6 57.6 L486.3 46.3 M540.0 40.0 L540.0 24.0 M582.4 57.6 L593.7 46.3" stroke="#E09A12" stroke-width="6" stroke-linecap="round"/>
+              <circle cx="540" cy="100" r="46" fill="#F6C445" stroke="#1E211B" stroke-width="3"/>
+              <path d="M522 104 q6 7 12 0 M546 104 q6 7 12 0" stroke="#1E211B" stroke-width="3" fill="none" stroke-linecap="round"/>
+            </g>
+            <g class="t-cloud t-cloud1"><path d="M60 150 a22 22 0 0 1 28 -26 a30 30 0 0 1 56 4 a20 20 0 0 1 20 22 z" fill="#fff" stroke="#1E211B" stroke-width="3" stroke-linejoin="round"/></g>
+            <g class="t-cloud t-cloud2"><path d="M360 80 a18 18 0 0 1 24 -20 a24 24 0 0 1 44 4 a16 16 0 0 1 16 16 z" fill="#fff" stroke="#1E211B" stroke-width="3" stroke-linejoin="round"/></g>
+            <path d="M0 360 C100 318 200 326 310 350 S500 312 640 332 V520 H0Z" fill="#CFE0A6" stroke="#1E211B" stroke-width="3"/>
+            <g fill="#4E8A4A" stroke="#1E211B" stroke-width="2.5" stroke-linejoin="round">
+              <path d="M372 352 l9 -36 l9 36z"/><path d="M396 350 l7 -28 l7 28z"/><path d="M566 340 l9 -38 l9 38z"/><path d="M590 338 l7 -28 l7 28z"/><path d="M40 352 l8 -32 l8 32z"/>
+            </g>
+            <path d="M0 392 C110 360 210 372 320 388 S510 360 640 378 V520 H0Z" fill="#A8C981" stroke="#1E211B" stroke-width="3"/>
+            <path d="M0 428 Q320 418 640 430 V520 H0Z" fill="#7DAE55" stroke="#1E211B" stroke-width="3"/>
+            <path d="M0 458 Q320 448 640 460 M0 492 Q320 482 640 494" stroke="#8FBD64" stroke-width="12" fill="none"/>
+            <g class="t-paws" style="color:#FFF7E3">
+              <g transform="translate(336 442) rotate(90)"><g class="t-paw"><use href="#i-paw" x="-8" y="-8" width="16" height="16"/></g></g>
+              <g transform="translate(366 450) rotate(90)"><g class="t-paw"><use href="#i-paw" x="-8" y="-8" width="16" height="16"/></g></g>
+              <g transform="translate(396 442) rotate(90)"><g class="t-paw"><use href="#i-paw" x="-8" y="-8" width="16" height="16"/></g></g>
+              <g transform="translate(426 450) rotate(90)"><g class="t-paw"><use href="#i-paw" x="-8" y="-8" width="16" height="16"/></g></g>
+              <g transform="translate(456 442) rotate(90)"><g class="t-paw"><use href="#i-paw" x="-8" y="-8" width="16" height="16"/></g></g>
+              <g transform="translate(486 450) rotate(90)"><g class="t-paw"><use href="#i-paw" x="-8" y="-8" width="16" height="16"/></g></g>
+              <g transform="translate(516 442) rotate(90)"><g class="t-paw"><use href="#i-paw" x="-8" y="-8" width="16" height="16"/></g></g>
+              <g transform="translate(546 450) rotate(90)"><g class="t-paw"><use href="#i-paw" x="-8" y="-8" width="16" height="16"/></g></g>
+            </g>
+            <g class="t-x">
+              <path d="M566 436 L594 456 M594 436 L566 456" stroke="#1E211B" stroke-width="11" stroke-linecap="round"/>
+              <path d="M566 436 L594 456 M594 436 L566 456" stroke="#B23B22" stroke-width="6" stroke-linecap="round"/>
+              <text x="580" y="490" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="22" letter-spacing="1.5" fill="#1E211B">LANDS HERE</text>
+            </g>
+            <path class="t-dust" d="M288 427 Q302 410 318 418 Q330 413 340 427 Z" fill="#E7C48B" stroke="#1E211B" stroke-width="2" stroke-linejoin="round"/>
+            <g class="t-stump">
+              <path d="M286 419 L285 431 L315 431 L314 419 Z" fill="#8A5A2B" stroke="#1E211B" stroke-width="2.5" stroke-linejoin="round"/>
+              <g class="t-stumptop"><ellipse cx="300" cy="419.5" rx="14" ry="3.8" fill="#F3D79E" stroke="#1E211B" stroke-width="2"/><ellipse cx="300" cy="419.5" rx="7" ry="1.8" fill="none" stroke="#B57B3E" stroke-width="1.2"/></g>
+            </g>
+            <g class="t-tree">
+              <path d="M300 240 L260 226 M300 215 L340 200 M300 190 L270 172 M300 165 L328 150" stroke="#5E3A1A" stroke-width="5" stroke-linecap="round"/>
+              <path d="M286 420 C288 340 292 240 295 140 L303 140 C306 240 310 340 314 420 Z" fill="#8A5A2B" stroke="#1E211B" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M293 386 q3 -10 0 -20 M306 352 q-3 -9 0 -18 M297 296 q2 -8 0 -16 M304 256 q-2 -8 0 -15 M299 330 q2 -6 0 -12" stroke="#5E3A1A" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <g fill="#1E211B"><circle cx="253" cy="226" r="19"/><circle cx="270" cy="220" r="21"/><circle cx="238" cy="232" r="15"/><circle cx="262" cy="234" r="16"/><circle cx="340" cy="200" r="21"/><circle cx="358" cy="206" r="17"/><circle cx="324" cy="204" r="17"/><circle cx="348" cy="190" r="16"/><circle cx="268" cy="172" r="19"/><circle cx="254" cy="178" r="15"/><circle cx="282" cy="168" r="16"/><circle cx="330" cy="150" r="18"/><circle cx="344" cy="156" r="15"/><circle cx="318" cy="144" r="15"/><circle cx="300" cy="126" r="19"/><circle cx="292" cy="114" r="15"/><circle cx="310" cy="116" r="14"/><circle cx="300" cy="140" r="17"/></g>
+              <g fill="#2F7A3B"><circle cx="253" cy="226" r="16"/><circle cx="270" cy="220" r="18"/><circle cx="238" cy="232" r="12"/><circle cx="262" cy="234" r="13"/><circle cx="340" cy="200" r="18"/><circle cx="358" cy="206" r="14"/><circle cx="324" cy="204" r="14"/><circle cx="348" cy="190" r="13"/><circle cx="268" cy="172" r="16"/><circle cx="254" cy="178" r="12"/><circle cx="282" cy="168" r="13"/><circle cx="330" cy="150" r="15"/><circle cx="344" cy="156" r="12"/><circle cx="318" cy="144" r="12"/><circle cx="300" cy="126" r="16"/><circle cx="292" cy="114" r="12"/><circle cx="310" cy="116" r="11"/><circle cx="300" cy="140" r="14"/></g>
+              <g fill="#5FAE52" opacity=".75"><circle cx="249" cy="221" r="8.0"/><circle cx="266" cy="215" r="9.0"/><circle cx="234" cy="227" r="6.0"/><circle cx="336" cy="195" r="9.0"/><circle cx="354" cy="201" r="7.0"/><circle cx="344" cy="185" r="6.5"/><circle cx="264" cy="167" r="8.0"/><circle cx="278" cy="163" r="6.5"/><circle cx="326" cy="145" r="7.5"/><circle cx="340" cy="151" r="6.0"/><circle cx="296" cy="121" r="8.0"/><circle cx="306" cy="111" r="5.5"/></g>
+              <path d="M313.2 402 L301 418.5 L313.8 418.5 Z" fill="#C98F4E" stroke="#1E211B" stroke-width="1.5" stroke-linejoin="round"/>
+              <path class="t-backcut" d="M286.6 416 L299.5 416" stroke="#1E211B" stroke-width="2.2" pathLength="1"/>
+            </g>
+            <path class="t-wedge" d="M313.2 402 L301 418.5 L313.8 418.5 Z" fill="#A9733A" stroke="#1E211B" stroke-width="2" stroke-linejoin="round"/>
+            <g class="t-birds">
+              <g class="t-bird t-bird1">
+                <ellipse cx="352" cy="170" rx="8.5" ry="7" fill="#3E7CC0" stroke="#1E211B" stroke-width="2"/>
+                <path class="t-wing" d="M346 169 q5 -7 10 0 z" fill="#2C5F99" stroke="#1E211B" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M360 167 l7 2.4 l-7 2.4 z" fill="#F2B32B" stroke="#1E211B" stroke-width="1.2" stroke-linejoin="round"/>
+                <circle cx="356" cy="166.5" r="1.4" fill="#1E211B"/>
+              </g>
+              <g class="t-bird t-bird2">
+                <ellipse cx="266" cy="148" rx="8" ry="6.5" fill="#E0623A" stroke="#1E211B" stroke-width="2"/>
+                <path class="t-wing" d="M262 147 q5 -7 10 0 z" fill="#B94A28" stroke="#1E211B" stroke-width="1.5" stroke-linejoin="round"/>
+                <path d="M258 145 l-7 2.4 l7 2.4 z" fill="#F2B32B" stroke="#1E211B" stroke-width="1.2" stroke-linejoin="round"/>
+                <circle cx="262" cy="144.5" r="1.4" fill="#1E211B"/>
+              </g>
+            </g>
+            <text class="t-creak" x="326" y="380" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="22" letter-spacing="2" fill="#1E211B" transform="rotate(-8 326 380)">creeeak…</text>
+            <g class="t-saw t-sawR">
+              <rect x="-2" y="-6" width="62" height="12" rx="6" fill="#D5DADF" stroke="#1E211B" stroke-width="2.5"/>
+              <rect class="t-chain" x="1" y="-3.5" width="56" height="7" rx="3.5" fill="none" stroke="#1E211B" stroke-width="1.6" stroke-dasharray="3 3"/>
+              <rect x="54" y="-17" width="50" height="30" rx="8" fill="#F2B32B" stroke="#1E211B" stroke-width="3"/>
+              <path d="M64 -17 C64 -38 96 -38 98 -17" fill="none" stroke="#1E211B" stroke-width="5" stroke-linecap="round"/>
+              <path d="M104 -7 h12 a5.5 5.5 0 0 1 0 11 h-12" fill="#1E211B"/>
+              <text x="79" y="4" text-anchor="middle" font-family="Alfa Slab One, Georgia, serif" font-size="22" fill="#1E211B">BD</text>
+            </g>
+            <g class="t-saw t-sawL">
+              <g transform="scale(-1 1)">
+                <rect x="-2" y="-6" width="62" height="12" rx="6" fill="#D5DADF" stroke="#1E211B" stroke-width="2.5"/>
+                <rect class="t-chain" x="1" y="-3.5" width="56" height="7" rx="3.5" fill="none" stroke="#1E211B" stroke-width="1.6" stroke-dasharray="3 3"/>
+                <rect x="54" y="-17" width="50" height="30" rx="8" fill="#F2B32B" stroke="#1E211B" stroke-width="3"/>
+                <path d="M64 -17 C64 -38 96 -38 98 -17" fill="none" stroke="#1E211B" stroke-width="5" stroke-linecap="round"/>
+                <path d="M104 -7 h12 a5.5 5.5 0 0 1 0 11 h-12" fill="#1E211B"/>
+              </g>
+            </g>
+            <circle class="t-notchpt" cx="306" cy="410" r="1" fill="none"/>
+            <circle class="t-backpt" cx="288" cy="416" r="1" fill="none"/>
+            <circle class="t-landpt" cx="520" cy="430" r="1" fill="none"/>
+          </svg>
+          <p class="scene-end">X marks the spot!</p>
+        </div>
+        <div class="t-dawg-wrap">
+          <div class="dawg flip" id="tDawg">
+            <div class="dawg-flip">
+              <img class="body" src="assets/img/dog_body.webp" width="400" height="440" alt="" loading="lazy">
+              <img class="head" src="assets/img/dog_head.webp" width="400" height="440" alt="" loading="lazy">
+            </div>
+            <button class="dawg-btn js-only" type="button" aria-label="Make Big Dawg bark"></button>
+          </div>
+          <div class="woof woof--big show" aria-hidden="true">
+            <svg viewBox="0 0 200 140"><path class="burst" d="M100.0 4.0 L119.1 18.0 L142.8 13.7 L151.1 31.2 L174.1 34.6 L173.9 51.2 L197.3 61.9 L170.5 75.8 L193.5 94.3 L156.8 96.7 L164.3 119.9 L137.2 117.5 L122.5 132.9 L100.0 120.0 L75.6 137.6 L67.5 112.1 L34.4 120.7 L44.0 96.4 L5.6 94.5 L24.6 76.2 L7.7 62.3 L27.1 51.4 L25.1 34.2 L50.3 32.1 L52.6 8.4 L82.8 22.6Z"/></svg>
+            <span class="woof-txt"><span class="woof-l">W</span><span class="woof-l">O</span><span class="woof-l">O</span><span class="woof-l">F</span><span class="woof-l">!</span></span>
+          </div>
+          <div class="woof woof--echo" aria-hidden="true">
+            <svg viewBox="0 0 200 140"><path class="burst" d="M100.0 4.0 L119.1 18.0 L142.8 13.7 L151.1 31.2 L174.1 34.6 L173.9 51.2 L197.3 61.9 L170.5 75.8 L193.5 94.3 L156.8 96.7 L164.3 119.9 L137.2 117.5 L122.5 132.9 L100.0 120.0 L75.6 137.6 L67.5 112.1 L34.4 120.7 L44.0 96.4 L5.6 94.5 L24.6 76.2 L7.7 62.3 L27.1 51.4 L25.1 34.2 L50.3 32.1 L52.6 8.4 L82.8 22.6Z"/></svg>
+            <span class="woof-txt"><span class="woof-l">w</span><span class="woof-l">o</span><span class="woof-l">o</span><span class="woof-l">f</span></span>
+          </div>
+          <svg class="woof-waves" viewBox="0 0 60 80" aria-hidden="true"><path d="M10 20 q14 20 0 40" /><path d="M26 10 q22 30 0 60"/><path d="M42 2 q28 38 0 76"/></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VIDEO REEL ============ -->
+<section class="sec reel" id="videos" data-ring="4" data-quip="Tap a video. They’re silent. I do the barking." aria-labelledby="reel-h">
+  <svg class="edge edge--top" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 L0 34 C120 10 240 46 360 30 S600 4 720 26 S960 52 1080 28 S1320 6 1440 30 L1440 60Z"/></svg>
+  <div class="wrap reel-grid">
+    <header class="sec-head reveal">
+      <p class="eyebrow eyebrow--gold"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Watch the dawg work</p>
+      <h2 id="reel-h">Real jobs. Short clips. Zero stock footage.</h2>
+      <p class="sec-lede">Swipe the stack. Tap a clip to play or pause. Captions are right here, because the words in the videos are burned in.</p>
+      <div class="reel-now" aria-live="polite" id="reelNow">
+        <p class="reel-count"><span id="reelIdx">1</span> / 4</p>
+        <p class="reel-title" id="reelTitle">Big tree? Big Dawg.</p>
+        <p class="reel-lines" id="reelLines">“BIG TREE?” → “BIG DAWG.” → the pine comes down → “TIMBER!” → Free estimates, (678) 673-7839.</p>
+      </div>
+      <div class="reel-ctrls js-only">
+        <button class="round-btn" type="button" id="reelPrev" aria-label="Previous video"><svg class="ic" aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-chev"/></svg></button>
+        <div class="reel-dots" id="reelDots" role="group" aria-label="Choose a video">
+          <button type="button" aria-label="Video 1: Big tree? Big Dawg." aria-current="true"></button>
+          <button type="button" aria-label="Video 2: Rope on. Pull."></button>
+          <button type="button" aria-label="Video 3: Before and after"></button>
+          <button type="button" aria-label="Video 4: Tree on the house?"></button>
+        </div>
+        <button class="round-btn" type="button" id="reelNext" aria-label="Next video"><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></button>
+      </div>
+    </header>
+
+    <div class="deck-wrap">
+      <div class="deck" id="deck">
+        <article class="phone" data-title="Big tree? Big Dawg." data-lines="“BIG TREE?” → “BIG DAWG.” → the pine comes down → “TIMBER!” → Free estimates, (678) 673-7839." aria-label="Video 1 of 4: Big tree? Big Dawg.">
+          <div class="phone-screen">
+            <video muted playsinline loop preload="none" controls width="720" height="1280" data-poster="assets/video/ad-timber-poster.webp">
+              <source src="assets/video/ad-timber.webm" type="video/webm">
+              <source src="assets/video/ad-timber.mp4" type="video/mp4">
+            </video>
+            <span class="phone-play js-only" aria-hidden="true"><svg class="ic ic-play"><use href="#i-play"/></svg><svg class="ic ic-pause"><use href="#i-pause"/></svg></span>
+          </div>
+          <p class="phone-cap"><b>Big tree? Big Dawg.</b> “BIG TREE?” → “BIG DAWG.” → the pine comes down → “TIMBER!” → Free estimates, (678) 673-7839.</p>
+        </article>
+        <article class="phone" data-title="Rope on. Pull. Down it comes." data-lines="“ROPE ON.” → “PULL.” → the skid steer pulls a tall pine over → “DOWN IT COMES.” → Free estimates, (678) 673-7839." aria-label="Video 2 of 4: Rope on. Pull. Down it comes.">
+          <div class="phone-screen">
+            <video muted playsinline loop preload="none" controls width="720" height="1280" data-poster="assets/video/ad-pull-poster.webp">
+              <source src="assets/video/ad-pull.webm" type="video/webm">
+              <source src="assets/video/ad-pull.mp4" type="video/mp4">
+            </video>
+            <span class="phone-play js-only" aria-hidden="true"><svg class="ic ic-play"><use href="#i-play"/></svg><svg class="ic ic-pause"><use href="#i-pause"/></svg></span>
+          </div>
+          <p class="phone-cap"><b>Rope on. Pull. Down it comes.</b> “ROPE ON.” → “PULL.” → the skid steer pulls a tall pine over → “DOWN IT COMES.” → Free estimates, (678) 673-7839.</p>
+        </article>
+        <article class="phone" data-title="Before. After. Twice." data-lines="Two real before-and-after pairs from Big Dawg’s job montage, labeled “BEFORE” and “AFTER” → Free estimates, (678) 673-7839." aria-label="Video 3 of 4: Before and after">
+          <div class="phone-screen">
+            <video muted playsinline loop preload="none" controls width="720" height="1280" data-poster="assets/video/ad-before-after-poster.webp">
+              <source src="assets/video/ad-before-after.webm" type="video/webm">
+              <source src="assets/video/ad-before-after.mp4" type="video/mp4">
+            </video>
+            <span class="phone-play js-only" aria-hidden="true"><svg class="ic ic-play"><use href="#i-play"/></svg><svg class="ic ic-pause"><use href="#i-pause"/></svg></span>
+          </div>
+          <p class="phone-cap"><b>Before. After. Twice.</b> Two real before-and-after pairs from Big Dawg’s job montage, labeled “BEFORE” and “AFTER” → Free estimates, (678) 673-7839.</p>
+        </article>
+        <article class="phone" data-title="Tree on the house? We pick up. 24/7." data-lines="A climber up in the tree → “TREE ON THE HOUSE?” → “WE PICK UP. 24/7.” → Free estimates, (678) 673-7839." aria-label="Video 4 of 4: Tree on the house? We pick up 24/7.">
+          <div class="phone-screen">
+            <video muted playsinline loop preload="none" controls width="720" height="1280" data-poster="assets/video/ad-storm-247-poster.webp">
+              <source src="assets/video/ad-storm-247.webm" type="video/webm">
+              <source src="assets/video/ad-storm-247.mp4" type="video/mp4">
+            </video>
+            <span class="phone-play js-only" aria-hidden="true"><svg class="ic ic-play"><use href="#i-play"/></svg><svg class="ic ic-pause"><use href="#i-pause"/></svg></span>
+          </div>
+          <p class="phone-cap"><b>Tree on the house? We pick up. 24/7.</b> A climber up in the tree → “TREE ON THE HOUSE?” → “WE PICK UP. 24/7.” → Free estimates, (678) 673-7839.</p>
+        </article>
+      </div>
+      <p class="deck-hint js-only" aria-hidden="true">← swipe the stack →</p>
+    </div>
+  </div>
+  <div class="wrap sec-cta sec-cta--center reveal">
+    <a class="btn btn--gold btn--xl burst" href="#quote">Get my free estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+  <svg class="edge edge--bottom" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 L0 26 C140 52 260 14 400 30 S640 56 760 32 S1000 6 1120 30 S1340 50 1440 24 L1440 0Z"/></svg>
+</section>
+
+<!-- ============ PROOF: BEFORE/AFTER + PHOTO WALL ============ -->
+<section class="sec proof" id="proof" data-ring="5" data-quip="Real jobs. Real yards. No stock photos." aria-labelledby="proof-h">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg>Proof, not promises</p>
+      <h2 id="proof-h">Straight off the job site.</h2>
+      <p class="sec-lede">Every photo here came from Big Dawg’s own camera roll.</p>
+    </header>
+
+    <div class="ba-row">
+      <figure class="ba-fig reveal">
+        <div class="ba" id="ba" style="--pos:50%">
+          <div class="ba-layer ba-before"><picture><source type="image/avif" srcset="assets/img/slider-before-400.avif 400w, assets/img/slider-before-610.avif 610w" sizes="(min-width: 900px) 560px, 92vw"><source type="image/webp" srcset="assets/img/slider-before-400.webp 400w, assets/img/slider-before-610.webp 610w" sizes="(min-width: 900px) 560px, 92vw"><img src="assets/img/slider-before-610.jpg" srcset="assets/img/slider-before-400.jpg 400w, assets/img/slider-before-610.jpg 610w" sizes="(min-width: 900px) 560px, 92vw" width="610" height="813" alt="Before: the brick ranch house hidden behind a wall of tall trees, the red mini skid steer in the yard" loading="lazy" decoding="async" draggable="false"></picture></div>
+          <div class="ba-layer ba-after"><picture><source type="image/avif" srcset="assets/img/slider-after-400.avif 400w, assets/img/slider-after-610.avif 610w" sizes="(min-width: 900px) 560px, 92vw"><source type="image/webp" srcset="assets/img/slider-after-400.webp 400w, assets/img/slider-after-610.webp 610w" sizes="(min-width: 900px) 560px, 92vw"><img src="assets/img/slider-after-610.jpg" srcset="assets/img/slider-after-400.jpg 400w, assets/img/slider-after-610.jpg 610w" sizes="(min-width: 900px) 560px, 92vw" width="610" height="813" alt="After: the same brick ranch house with the front lot cleared and open to the street" loading="lazy" decoding="async" draggable="false"></picture></div>
+          <span class="ba-tag ba-tag--b" aria-hidden="true">Before</span>
+          <span class="ba-tag ba-tag--a" aria-hidden="true">After</span>
+          
+          <span class="ba-handle" role="slider" tabindex="0" aria-label="Before and after comparison: drag the paw, or use the arrow keys" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% before"><svg class="ic" aria-hidden="true"><use href="#i-paw"/></svg></span>
+        </div>
+        <figcaption><b>Drag the paw.</b> Same house, before and after: the brick ranch hidden behind tall trees, then the same lot cleared and open to the street.</figcaption>
+        <button class="btn btn--cream btn--sm js-only" type="button" data-show-video="2"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>Watch the real before &amp; afters</button>
+      </figure>
+
+      <div class="ba-side reveal">
+        <p class="big-note">Dead, leaning, or just too big for the yard?</p>
+        <p>Tell us what you’re looking at. The owner comes out and gives you a free estimate.</p>
+        <a class="btn btn--gold burst" href="#quote" data-service="Tree removal">Free estimate for my tree <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+
+    <ul class="wall">
+      <li class="pol"><picture><source type="image/avif" srcset="assets/img/climber-tall-pines-480.avif 480w, assets/img/climber-tall-pines-960.avif 960w, assets/img/climber-tall-pines-1284.avif 1284w" sizes="(min-width: 900px) 30vw, 46vw"><source type="image/webp" srcset="assets/img/climber-tall-pines-480.webp 480w, assets/img/climber-tall-pines-960.webp 960w, assets/img/climber-tall-pines-1284.webp 1284w" sizes="(min-width: 900px) 30vw, 46vw"><img src="assets/img/climber-tall-pines-960.jpg" srcset="assets/img/climber-tall-pines-480.jpg 480w, assets/img/climber-tall-pines-960.jpg 960w, assets/img/climber-tall-pines-1284.jpg 1284w" sizes="(min-width: 900px) 30vw, 46vw" width="1284" height="1732" alt="Big Dawg climber tied in near the top of a tall pine" loading="lazy" decoding="async"></picture><span>Tied in near the top of a tall pine</span></li>
+      <li class="pol"><picture><source type="image/avif" srcset="assets/img/felling-cut-480.avif 480w, assets/img/felling-cut-960.avif 960w, assets/img/felling-cut-1156.avif 1156w" sizes="(min-width: 900px) 30vw, 46vw"><source type="image/webp" srcset="assets/img/felling-cut-480.webp 480w, assets/img/felling-cut-960.webp 960w, assets/img/felling-cut-1156.webp 1156w" sizes="(min-width: 900px) 30vw, 46vw"><img src="assets/img/felling-cut-960.jpg" srcset="assets/img/felling-cut-480.jpg 480w, assets/img/felling-cut-960.jpg 960w, assets/img/felling-cut-1156.jpg 1156w" sizes="(min-width: 900px) 30vw, 46vw" width="1156" height="2042" alt="Crew member making a felling cut on a pine in a residential yard" loading="lazy" decoding="async"></picture><span>Felling cut in a residential yard</span></li>
+      <li class="pol"><picture><source type="image/avif" srcset="assets/img/limb-drop-480.avif 480w, assets/img/limb-drop-938.avif 938w" sizes="(min-width: 900px) 30vw, 46vw"><source type="image/webp" srcset="assets/img/limb-drop-480.webp 480w, assets/img/limb-drop-938.webp 938w" sizes="(min-width: 900px) 30vw, 46vw"><img src="assets/img/limb-drop-938.jpg" srcset="assets/img/limb-drop-480.jpg 480w, assets/img/limb-drop-938.jpg 938w" sizes="(min-width: 900px) 30vw, 46vw" width="938" height="1159" alt="Climber in a tree as a large limb drops" loading="lazy" decoding="async"></picture><span>A big limb on its way down</span></li>
+      <li class="pol"><picture><source type="image/avif" srcset="assets/img/climber-above-house-480.avif 480w, assets/img/climber-above-house-960.avif 960w, assets/img/climber-above-house-1212.avif 1212w" sizes="(min-width: 900px) 30vw, 46vw"><source type="image/webp" srcset="assets/img/climber-above-house-480.webp 480w, assets/img/climber-above-house-960.webp 960w, assets/img/climber-above-house-1212.webp 1212w" sizes="(min-width: 900px) 30vw, 46vw"><img src="assets/img/climber-above-house-960.jpg" srcset="assets/img/climber-above-house-480.jpg 480w, assets/img/climber-above-house-960.jpg 960w, assets/img/climber-above-house-1212.jpg 1212w" sizes="(min-width: 900px) 30vw, 46vw" width="1212" height="2043" alt="Climber working high in a tree above a house" loading="lazy" decoding="async"></picture><span>One step at a time!</span></li>
+      <li class="pol"><picture><source type="image/avif" srcset="assets/img/ground-rig-480.avif 480w, assets/img/ground-rig-960.avif 960w, assets/img/ground-rig-1152.avif 1152w" sizes="(min-width: 900px) 30vw, 46vw"><source type="image/webp" srcset="assets/img/ground-rig-480.webp 480w, assets/img/ground-rig-960.webp 960w, assets/img/ground-rig-1152.webp 1152w" sizes="(min-width: 900px) 30vw, 46vw"><img src="assets/img/ground-rig-960.jpg" srcset="assets/img/ground-rig-480.jpg 480w, assets/img/ground-rig-960.jpg 960w, assets/img/ground-rig-1152.jpg 1152w" sizes="(min-width: 900px) 30vw, 46vw" width="1152" height="2044" alt="Crew member rigging at the base of a tree with rope" loading="lazy" decoding="async"></picture><span>Rigging at the base</span></li>
+      <li class="pol"><picture><source type="image/avif" srcset="assets/img/crew-on-the-job-480.avif 480w, assets/img/crew-on-the-job-942.avif 942w" sizes="(min-width: 900px) 30vw, 46vw"><source type="image/webp" srcset="assets/img/crew-on-the-job-480.webp 480w, assets/img/crew-on-the-job-942.webp 942w" sizes="(min-width: 900px) 30vw, 46vw"><img src="assets/img/crew-on-the-job-942.jpg" srcset="assets/img/crew-on-the-job-480.jpg 480w, assets/img/crew-on-the-job-942.jpg 942w" sizes="(min-width: 900px) 30vw, 46vw" width="942" height="1252" alt="Big Dawg crew member on a job with climbing rope and saw" loading="lazy" decoding="async"></picture><span>Rope, saw, and a job to do</span></li>
+      <li class="pol"><picture><source type="image/avif" srcset="assets/img/climber-silhouette-480.avif 480w, assets/img/climber-silhouette-946.avif 946w" sizes="(min-width: 900px) 30vw, 46vw"><source type="image/webp" srcset="assets/img/climber-silhouette-480.webp 480w, assets/img/climber-silhouette-946.webp 946w" sizes="(min-width: 900px) 30vw, 46vw"><img src="assets/img/climber-silhouette-946.jpg" srcset="assets/img/climber-silhouette-480.jpg 480w, assets/img/climber-silhouette-946.jpg 946w" sizes="(min-width: 900px) 30vw, 46vw" width="946" height="1256" alt="Black and white silhouette of a climber at the top of a tree" loading="lazy" decoding="async"></picture><span>Top of the tree</span></li>
+      <li class="pol"><picture><source type="image/avif" srcset="assets/img/climbing-gear-480.avif 480w, assets/img/climbing-gear-960.avif 960w, assets/img/climbing-gear-1152.avif 1152w" sizes="(min-width: 900px) 30vw, 46vw"><source type="image/webp" srcset="assets/img/climbing-gear-480.webp 480w, assets/img/climbing-gear-960.webp 960w, assets/img/climbing-gear-1152.webp 1152w" sizes="(min-width: 900px) 30vw, 46vw"><img src="assets/img/climbing-gear-960.jpg" srcset="assets/img/climbing-gear-480.jpg 480w, assets/img/climbing-gear-960.jpg 960w, assets/img/climbing-gear-1152.jpg 1152w" sizes="(min-width: 900px) 30vw, 46vw" width="1152" height="2044" alt="Close-up of climbing rope and carabiners on a pine trunk" loading="lazy" decoding="async"></picture><span>Climbing gear on a pine</span></li>
+      <li class="pol"><picture><source type="image/avif" srcset="assets/img/climber-near-house-480.avif 480w, assets/img/climber-near-house-946.avif 946w" sizes="(min-width: 900px) 30vw, 46vw"><source type="image/webp" srcset="assets/img/climber-near-house-480.webp 480w, assets/img/climber-near-house-946.webp 946w" sizes="(min-width: 900px) 30vw, 46vw"><img src="assets/img/climber-near-house-946.jpg" srcset="assets/img/climber-near-house-480.jpg 480w, assets/img/climber-near-house-946.jpg 946w" sizes="(min-width: 900px) 30vw, 46vw" width="946" height="1688" alt="Climber in a tree beside a house" loading="lazy" decoding="async"></picture><span>The views are always nice for us before and after!</span></li>
+      <li class="pol"><picture><source type="image/avif" srcset="assets/img/climber-pine-480.avif 480w, assets/img/climber-pine-960.avif 960w, assets/img/climber-pine-1536.avif 1536w" sizes="(min-width: 900px) 30vw, 46vw"><source type="image/webp" srcset="assets/img/climber-pine-480.webp 480w, assets/img/climber-pine-960.webp 960w, assets/img/climber-pine-1536.webp 1536w" sizes="(min-width: 900px) 30vw, 46vw"><img src="assets/img/climber-pine-960.jpg" srcset="assets/img/climber-pine-480.jpg 480w, assets/img/climber-pine-960.jpg 960w, assets/img/climber-pine-1536.jpg 1536w" sizes="(min-width: 900px) 30vw, 46vw" width="1536" height="2044" alt="Climber roped into a tall pine" loading="lazy" decoding="async"></picture><span>Roped into a tall pine</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ WHY BIG DAWG ============ -->
+<section class="sec why" id="why" data-ring="6" data-quip="Out on a limb? That’s where we work." aria-labelledby="why-h">
+  <div class="wrap why-grid">
+    <div class="why-main">
+      <header class="sec-head reveal">
+        <p class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg>Why Big Dawg</p>
+        <h2 id="why-h">We’ll go out on a limb for you.</h2>
+      </header>
+      <div class="limb">
+        <svg class="limb-branch" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true">
+          <path class="limb-wood" d="M-10 40 C120 30 220 62 360 46 S520 30 610 44" />
+          <path class="limb-twig" d="M150 42 C170 18 190 12 214 8 M420 44 C440 66 466 76 490 78 M300 52 C310 30 330 20 352 16"/>
+          <g class="limb-leaves"><ellipse cx="216" cy="8" rx="14" ry="7" transform="rotate(-20 216 8)"/><ellipse cx="492" cy="78" rx="14" ry="7" transform="rotate(20 492 78)"/><ellipse cx="354" cy="16" rx="13" ry="6.5" transform="rotate(-25 354 16)"/><ellipse cx="560" cy="36" rx="12" ry="6" transform="rotate(10 560 36)"/><ellipse cx="60" cy="30" rx="12" ry="6" transform="rotate(-15 60 30)"/></g>
+        </svg>
+        <figure class="sign">
+          <blockquote>
+            <p>“We are a trusted team with many years of experience and will go out on a limb for customer satisfaction!”</p>
+          </blockquote>
+          <figcaption>The owner, Big Dawg Tree Service</figcaption>
+        </figure>
+        <p class="limb-note">(The owner’s words. We just hung them on a limb.)</p>
+      </div>
+      <ul class="badges">
+        <li class="badge reveal"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><b>Licensed</b><span>business license</span></li>
+        <li class="badge reveal"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><b>Insured</b><span>general liability</span></li>
+        <li class="badge reveal"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><b>24/7</b><span>storm &amp; emergency calls</span></li>
+        <li class="badge reveal"><svg class="ic" aria-hidden="true"><use href="#i-clip"/></svg><b>Free</b><span>on-site estimates</span></li>
+        <li class="badge reveal"><svg class="ic" aria-hidden="true"><use href="#i-tree"/></svg><b>Nearly 3 years</b><span>in business</span></li>
+        <li class="badge reveal"><svg class="ic" aria-hidden="true"><use href="#i-text"/></svg><b>Answered ASAP</b><span>call or text</span></li>
+      </ul>
+      <p class="traits reveal">Good-dawg traits: <span>loyal</span> <span>hard-working</span> <span>picks up the phone</span> <span>can cut up &amp; down</span></p>
+    </div>
+    <figure class="why-media reveal">
+      <div class="blob blob--why">
+        <video class="vid" data-auto data-lazy muted playsinline loop preload="none" width="540" height="960" data-poster="assets/video/loop-pine-pull-poster.webp" aria-label="A crew member at a red skid steer pulls a tall pine over with a rope, and it falls">
+          <source data-src="assets/video/loop-pine-pull.webm" type="video/webm">
+          <source data-src="assets/video/loop-pine-pull.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption class="media-cap">Rope on, skid steer pulling, pine coming down. Real Big Dawg footage.</figcaption>
+    </figure>
+  </div>
+  <div class="wrap sec-cta reveal">
+    <a class="btn btn--gold btn--xl burst" href="#quote">Get my free estimate <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a class="btn btn--forest" href="tel:+16786737839"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call (678) 673-7839</a>
+  </div>
+</section>
+
+<!-- ============ SERVICE AREA ============ -->
+<section class="sec area" id="area" data-ring="7" data-quip="All of Coweta County is my backyard." aria-labelledby="area-h">
+  <div class="wrap area-grid">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg>Where we work</p>
+      <h2 id="area-h">All of Coweta County is our backyard.</h2>
+      <p class="sec-lede">Based in Senoia. Out on jobs in Newnan, Sharpsburg, Peachtree City, Grantville, Hogansville, and everywhere in between.</p>
+    </header>
+    <div class="map-card reveal">
+      <div class="map" id="map">
+        <svg viewBox="0 0 400 320" role="img" aria-labelledby="map-title">
+          <title id="map-title">Illustrated map (not to scale) of Coweta County, Georgia, marking Senoia, Newnan, Sharpsburg, Peachtree City, Grantville and Hogansville</title>
+          <rect width="400" height="320" fill="#EAF0D6"/>
+          <path class="map-county" d="M24 30 C60 20 100 24 140 18 C180 14 220 26 266 14 C272 40 280 70 286 98 C290 116 300 128 322 144 C340 158 352 170 356 190 C360 214 352 236 358 252 C320 258 286 254 250 262 C210 268 170 256 130 260 C96 262 66 250 38 252 C30 220 36 190 28 160 C22 128 30 100 22 72 C18 56 24 44 24 30 Z"/>
+          <path class="map-county-in" d="M24 30 C60 20 100 24 140 18 C180 14 220 26 266 14 C272 40 280 70 286 98 C290 116 300 128 322 144 C340 158 352 170 356 190 C360 214 352 236 358 252 C320 258 286 254 250 262 C210 268 170 256 130 260 C96 262 66 250 38 252 C30 220 36 190 28 160 C22 128 30 100 22 72 C18 56 24 44 24 30 Z"/>
+          <path class="map-road" d="M14 312 C40 290 60 278 76 262 C100 240 122 232 136 214 C150 190 148 160 162 136 C182 102 214 60 236 8"/>
+          <path class="map-road map-road--2" d="M150 128 C200 140 240 150 262 152 C290 156 312 170 330 180"/>
+          <path class="map-creek" d="M266 14 C272 40 280 70 286 98 C290 116 300 128 322 144 C340 158 352 170 356 190"/>
+          <g class="map-trees" fill="#4E8A4A" stroke="#1E211B" stroke-width="1.6" stroke-linejoin="round">
+            <path d="M60 80 l7 -18 l7 18z"/><path d="M74 84 l6 -15 l6 15z"/><path d="M200 70 l7 -18 l7 18z"/><path d="M220 230 l7 -18 l7 18z"/><path d="M90 190 l7 -18 l7 18z"/><path d="M104 194 l6 -15 l6 15z"/><path d="M300 236 l7 -18 l7 18z"/><path d="M200 110 l6 -15 l6 15z"/><path d="M50 222 l6 -15 l6 15z"/><path d="M370 80 l7 -18 l7 18z"/><path d="M380 290 l7 -18 l7 18z"/>
+          </g>
+          <text class="map-county-label" x="110" y="58">COWETA COUNTY</text>
+          <g class="map-pins">
+            <g class="mpin" data-town="Newnan"><circle cx="154" cy="126" r="7"/><text x="144" y="112" text-anchor="end">Newnan</text></g>
+            <g class="mpin" data-town="Sharpsburg"><circle cx="259" cy="154" r="7"/><text x="248" y="176" text-anchor="end">Sharpsburg</text></g>
+            <g class="mpin" data-town="Peachtree City"><circle cx="304" cy="106" r="7"/><text x="304" y="90" text-anchor="middle">Peachtree City</text></g>
+            <g class="mpin" data-town="Senoia"><circle cx="329" cy="196" r="7"/><text x="329" y="220" text-anchor="middle">Senoia</text></g>
+            <g class="mpin" data-town="Grantville"><circle cx="133" cy="228" r="7"/><text x="145" y="233" text-anchor="start">Grantville</text></g>
+            <g class="mpin" data-town="Hogansville"><circle cx="72" cy="282" r="7"/><text x="84" y="287" text-anchor="start">Hogansville</text></g>
+          </g>
+          <g class="map-home" transform="translate(329 196)"><path d="M-14 -14 L0 -27 L14 -14" fill="none" stroke="#1E211B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+          <g class="map-compass" transform="translate(370 34)"><circle r="17" fill="#FBF7EE" stroke="#1E211B" stroke-width="2"/><path d="M0 -12 L5 2 L0 -1 L-5 2 Z" fill="#B23B22" stroke="#1E211B" stroke-width="1.2" stroke-linejoin="round"/><text y="13" text-anchor="middle" font-size="16" font-weight="700" fill="#1E211B">N</text></g>
+        </svg>
+        <span class="map-dog" id="mapDog" aria-hidden="true" style="--x:82.25%;--y:61.25%"><img src="assets/img/dog_face.webp" width="340" height="330" alt="" loading="lazy"></span>
+      </div>
+      <p class="map-note">Illustrated map, not to scale.</p>
+    </div>
+    <div class="towns reveal">
+      <p class="towns-q" id="towns-q">Tap your town:</p>
+      <div class="town-chips" role="group" aria-labelledby="towns-q">
+        <button type="button" class="town" data-town="Senoia" data-x="82.25" data-y="61.25" aria-pressed="true">Senoia <small>home base</small></button>
+        <button type="button" class="town" data-town="Newnan" data-x="38.5" data-y="39.4" aria-pressed="false">Newnan</button>
+        <button type="button" class="town" data-town="Sharpsburg" data-x="64.75" data-y="48.1" aria-pressed="false">Sharpsburg</button>
+        <button type="button" class="town" data-town="Peachtree City" data-x="76" data-y="33.1" aria-pressed="false">Peachtree City</button>
+        <button type="button" class="town" data-town="Grantville" data-x="33.25" data-y="71.25" aria-pressed="false">Grantville</button>
+        <button type="button" class="town" data-town="Hogansville" data-x="18" data-y="88.1" aria-pressed="false">Hogansville</button>
+        <button type="button" class="town town--wide" data-town="Elsewhere in Coweta County" data-x="47.5" data-y="50" aria-pressed="false">Elsewhere in Coweta County</button>
+      </div>
+      <div class="town-say" aria-live="polite">
+        <p id="townSay"><b>Senoia?</b> That’s home base. Free estimate?</p>
+        <a class="btn btn--gold burst" href="#quote" id="townCta" data-town="Senoia">Free estimate in <span id="townName">Senoia</span> <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS: fill with real Google/Facebook reviews once the client sends them -->
+<section class="sec reviews" id="reviews" hidden aria-labelledby="reviews-h">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow">Neighbors on Big Dawg</p>
+      <h2 id="reviews-h">What folks say</h2>
+    </header>
+    <ul class="review-list">
+      <!-- One <li class="review"> per real review: quote text, first name + town, source (Google/Facebook). Do not add stars or counts until they are real. -->
+    </ul>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec faq" id="faq" data-ring="8" data-quip="Ask away. Sit. Stay. Read." aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <header class="sec-head faq-head reveal">
+      <p class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-question"/></svg>Questions people ask</p>
+      <h2 id="faq-h">Good questions. Straight answers.</h2>
+      <p class="sec-lede">Don’t see yours? Call or text <a href="tel:+16786737839">(678) 673-7839</a> and we’ll tell you.</p>
+    </header>
+    <div class="faq-list">
+      <details class="qa reveal" open>
+        <summary><span>Who does emergency tree removal in Newnan, GA?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-a"><p>Big Dawg Tree Service. We’re based in Senoia and take storm and emergency calls 24/7 in Newnan and across Coweta County. Call or text <a href="tel:+16786737839">(678) 673-7839</a>, and send a photo if you can do it safely.</p></div>
+      </details>
+      <details class="qa reveal">
+        <summary><span>Are tree removal estimates free?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-a"><p>Yes. Estimates are free. The owner comes out, looks at the job in person, and gives you the estimate.</p></div>
+      </details>
+      <details class="qa reveal">
+        <summary><span>Do you trim or remove trees near power lines?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-a"><p>No. We don’t work on trees growing into power lines, like branches hanging over the lines. Please contact your power company for those. For everything else, call or text and we’ll take a look.</p></div>
+      </details>
+      <details class="qa reveal">
+        <summary><span>Do you haul away the wood and clean up after?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-a"><p>Yes. Haul-off and clean-up is one of our services. Ask about it when the owner comes out for your free estimate.</p></div>
+      </details>
+      <details class="qa reveal">
+        <summary><span>What areas do you serve?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-a"><p>Senoia, Newnan, Sharpsburg, Peachtree City, Grantville, Hogansville, and all of Coweta County, Georgia.</p></div>
+      </details>
+      <details class="qa reveal">
+        <summary><span>Are you licensed and insured?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-a"><p>Yes. Big Dawg Tree Service is licensed (business license) and insured (general liability).</p></div>
+      </details>
+      <details class="qa reveal">
+        <summary><span>How fast can you come out after a storm?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-a"><p>We take storm calls 24/7, and calling or texting is the fastest way to reach us. The owner answers ASAP. For an arrival time on your job, call or text and we’ll tell you.</p></div>
+      </details>
+      <details class="qa reveal">
+        <summary><span>How much does tree removal cost?</span><i aria-hidden="true"></i></summary>
+        <div class="qa-a"><p>Every tree and yard is different, so we don’t post prices. The owner comes out and gives you a free estimate in person. Call or text <a href="tel:+16786737839">(678) 673-7839</a> to set it up.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST + COVERAGE LINE (replaces the gold caution-tape banner) ============ -->
+<section class="trust-line" aria-label="Free estimates, 24/7 storm calls, licensed and insured (GL), all of Coweta County">
+  <div class="wrap">
+    <ul class="trust-line-list reveal">
+      <li><svg class="ic" aria-hidden="true"><use href="#i-clip"/></svg><span>Free estimates</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span>24/7 storm calls</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><span>Licensed &amp; insured (GL)</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-pin"/></svg><span>All of Coweta County</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ QUOTE / FINAL CTA ============ -->
+<section class="sec quote" id="quote" data-ring="9" data-quip="Three steps. Easier than “sit.”" aria-labelledby="quote-h">
+  <div class="wrap quote-grid">
+    <div class="quote-copy">
+      <p class="eyebrow eyebrow--ink"><svg class="ic" aria-hidden="true"><use href="#i-clip"/></svg>Free estimate</p>
+      <h2 id="quote-h">Sit. Stay. Get a free estimate.</h2>
+      <p class="sec-lede">Three quick steps. Or skip the form: call or text and the owner answers ASAP.</p>
+      <div class="quote-alt">
+        <a class="btn btn--forest" href="tel:+16786737839"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call (678) 673-7839</a>
+        <a class="btn btn--cream" href="sms:+16786737839?&amp;body=Hi%20Big%20Dawg%2C%20I%27d%20like%20a%20free%20estimate.%20"><svg class="ic" aria-hidden="true"><use href="#i-text"/></svg>Text us</a>
+      </div>
+      <p class="quote-mail"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span>Email works too, it just may take a day: <a href="mailto:bigdawgtreecompany@gmail.com">bigdawgtreecompany@gmail.com</a></span></p>
+      <figure class="quote-media">
+        <div class="blob blob--quote">
+          <video class="vid" data-auto data-lazy muted playsinline loop preload="none" width="540" height="960" data-poster="assets/video/hero-felling-poster.webp" aria-label="A Big Dawg crew member walks up to a pine in a residential yard and starts the cut">
+            <source data-src="assets/video/hero-felling.webm" type="video/webm">
+            <source data-src="assets/video/hero-felling.mp4" type="video/mp4">
+          </video>
+        </div>
+      </figure>
+    </div>
+
+    <div class="form-shell">
+      <div class="form-dawg" aria-hidden="true">
+        <div class="dawg" id="formDawg">
+          <div class="dawg-flip">
+            <img class="body" src="assets/img/dog_body.webp" width="400" height="440" alt="" loading="lazy">
+            <img class="head" src="assets/img/dog_head.webp" width="400" height="440" alt="" loading="lazy">
+          </div>
+        </div>
+        <div class="woof" aria-hidden="true">
+          <svg viewBox="0 0 200 140"><path class="burst" d="M100.0 4.0 L119.1 18.0 L142.8 13.7 L151.1 31.2 L174.1 34.6 L173.9 51.2 L197.3 61.9 L170.5 75.8 L193.5 94.3 L156.8 96.7 L164.3 119.9 L137.2 117.5 L122.5 132.9 L100.0 120.0 L75.6 137.6 L67.5 112.1 L34.4 120.7 L44.0 96.4 L5.6 94.5 L24.6 76.2 L7.7 62.3 L27.1 51.4 L25.1 34.2 L50.3 32.1 L52.6 8.4 L82.8 22.6Z"/></svg>
+          <span class="woof-txt"><span class="woof-l">W</span><span class="woof-l">O</span><span class="woof-l">O</span><span class="woof-l">F</span><span class="woof-l">!</span></span>
+        </div>
+      </div>
+
+      <form class="qform" id="qform" action="#quote" method="dialog" novalidate aria-labelledby="qform-title" aria-describedby="formNote">
+        <h3 class="qform-title" id="qform-title">Request a free estimate</h3>
+        <ol class="qprog js-only" aria-hidden="true">
+          <li class="on"><i><svg class="ic"><use href="#i-paw"/></svg></i>What</li>
+          <li><i><svg class="ic"><use href="#i-paw"/></svg></i>Where</li>
+          <li><i><svg class="ic"><use href="#i-paw"/></svg></i>Reach you</li>
+        </ol>
+        <p class="sr-only" aria-live="polite" id="qStatus"></p>
+
+        <fieldset class="qstep" data-step="1">
+          <legend tabindex="-1"><span class="qnum">1</span>What needs doing?</legend>
+          <div class="tiles tiles--svc">
+            <label class="tile"><input type="radio" name="service" value="Tree removal" required><span><svg class="ic" aria-hidden="true"><use href="#i-saw"/></svg>Tree removal</span></label>
+            <label class="tile"><input type="radio" name="service" value="Trimming &amp; pruning"><span><svg class="ic" aria-hidden="true"><use href="#i-trim"/></svg>Trimming &amp; pruning</span></label>
+            <label class="tile"><input type="radio" name="service" value="Storm / emergency"><span><svg class="ic" aria-hidden="true"><use href="#i-storm"/></svg>Storm / emergency</span></label>
+            <label class="tile"><input type="radio" name="service" value="Lot clearing"><span><svg class="ic" aria-hidden="true"><use href="#i-dozer"/></svg>Lot clearing</span></label>
+            <label class="tile"><input type="radio" name="service" value="Haul-off &amp; clean-up"><span><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg>Haul-off &amp; clean-up</span></label>
+            <label class="tile"><input type="radio" name="service" value="Not sure"><span><svg class="ic" aria-hidden="true"><use href="#i-question"/></svg>Not sure</span></label>
+          </div>
+          <p class="err" id="err-service" hidden>Pick one, or choose “Not sure.” That’s what the free estimate is for.</p>
+          <div class="qnav js-only"><button class="btn btn--gold js-next" type="button">Next: where? <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+        </fieldset>
+
+        <fieldset class="qstep" data-step="2">
+          <legend tabindex="-1"><span class="qnum">2</span>Where’s the tree?</legend>
+          <div class="tiles tiles--town">
+            <label class="tile tile--sm"><input type="radio" name="town" value="Senoia" required><span>Senoia</span></label>
+            <label class="tile tile--sm"><input type="radio" name="town" value="Newnan"><span>Newnan</span></label>
+            <label class="tile tile--sm"><input type="radio" name="town" value="Sharpsburg"><span>Sharpsburg</span></label>
+            <label class="tile tile--sm"><input type="radio" name="town" value="Peachtree City"><span>Peachtree City</span></label>
+            <label class="tile tile--sm"><input type="radio" name="town" value="Grantville"><span>Grantville</span></label>
+            <label class="tile tile--sm"><input type="radio" name="town" value="Hogansville"><span>Hogansville</span></label>
+            <label class="tile tile--sm tile--wide"><input type="radio" name="town" value="Elsewhere in Coweta County"><span>Elsewhere in Coweta County</span></label>
+            <label class="tile tile--sm tile--wide"><input type="radio" name="town" value="Somewhere else"><span>Somewhere else</span></label>
+          </div>
+          <p class="err" id="err-town" hidden>Pick your town, or “Somewhere else.”</p>
+          <div class="field">
+            <label for="q-notes">Anything we should know? <span class="opt">(optional)</span></label>
+            <textarea id="q-notes" name="notes" rows="3" autocomplete="off" placeholder="e.g. Tall pine leaning toward the garage. Limbs over the driveway."></textarea>
+          </div>
+          <div class="field qphoto">
+            <label for="q-photos">Add a photo of the tree <span class="opt">(optional)</span></label>
+            <input id="q-photos" name="photos" type="file" accept="image/*" multiple aria-describedby="q-photos-help">
+            <p class="qphoto-help" id="q-photos-help">Or text photos to <a href="sms:+16786737839">(678) 673-7839</a>. That&rsquo;s the fastest way to reach us.</p>
+          </div>
+          <div class="qnav js-only">
+            <button class="btn btn--cream btn--sm js-back" type="button">Back</button>
+            <button class="btn btn--gold js-next" type="button">Next: reach you <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </fieldset>
+
+        <fieldset class="qstep" data-step="3">
+          <legend tabindex="-1"><span class="qnum">3</span>How do we reach you?</legend>
+          <div class="field">
+            <label for="q-name">Your name</label>
+            <input id="q-name" name="name" type="text" autocomplete="name" autocapitalize="words" required aria-describedby="err-name">
+            <p class="err" id="err-name" hidden>What should we call you?</p>
+          </div>
+          <div class="field">
+            <label for="q-phone">Mobile phone</label>
+            <input id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="(678) 555-0123" aria-describedby="err-phone">
+            <p class="err" id="err-phone" hidden>Add a 10-digit phone number so the owner can call or text you back.</p>
+          </div>
+          <fieldset class="pref">
+            <legend>Best way to reach you</legend>
+            <div class="pills">
+              <label class="pill"><input type="radio" name="contact" value="Text" checked><span><svg class="ic" aria-hidden="true"><use href="#i-text"/></svg>Text</span></label>
+              <label class="pill"><input type="radio" name="contact" value="Call"><span><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call</span></label>
+              <label class="pill"><input type="radio" name="contact" value="Email"><span><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>Email</span></label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="q-email">Email <span class="opt" id="emailOpt">(optional)</span></label>
+            <input id="q-email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="err-email">
+            <p class="err" id="err-email" hidden>Add your email, or pick Text or Call above.</p>
+          </div>
+          <div class="qnav">
+            <button class="btn btn--cream btn--sm js-back js-only" type="button">Back</button>
+            <button class="btn btn--gold btn--xl burst" type="submit">Send my request <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </fieldset>
+        <p class="form-note" id="formNote">Preview: this form doesn't send yet.</p>
+      </form>
+
+      <div class="qdone" id="qdone" hidden tabindex="-1" role="status">
+        <p class="qdone-stamp" aria-hidden="true">WOOF!</p>
+        <h3>Good request. Good human.</h3>
+        <p><strong>This is a preview, so nothing was sent.</strong> Nothing left your phone.</p>
+        <p>Want the real thing right now? Call or text the owner. Texting your details takes one tap:</p>
+        <div class="qdone-btns">
+          <a class="btn btn--gold btn--xl" id="qdoneText" href="sms:+16786737839"><svg class="ic" aria-hidden="true"><use href="#i-text"/></svg>Text these details</a>
+          <a class="btn btn--forest btn--xl" href="tel:+16786737839"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call (678) 673-7839</a>
+          <button class="btn btn--cream btn--sm" type="button" id="qReset"><svg class="ic" aria-hidden="true"><use href="#i-replay"/></svg>Start over</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <svg class="edge edge--top" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 L0 30 C160 6 280 44 420 26 S700 2 840 24 S1120 52 1260 30 S1400 12 1440 20 L1440 60Z"/></svg>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <picture>
+        <source type="image/webp" srcset="assets/img/logo-full-480.webp 480w, assets/img/logo-full-800.webp 800w" sizes="220px">
+        <img src="assets/img/logo-full-480.png" srcset="assets/img/logo-full-480.png 480w, assets/img/logo-full-800.png 800w" sizes="220px" width="480" height="512" alt="Big Dawg Tree Service bulldog logo" loading="lazy">
+      </picture>
+    </div>
+    <div class="foot-nap">
+      <h2 class="foot-h">Big Dawg Tree Service</h2>
+      <p>Senoia, GA · Serving all of Coweta County</p>
+      <p><a href="tel:+16786737839"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>(678) 673-7839</a> <span class="muted">call or text, fastest</span></p>
+      <p><a href="mailto:bigdawgtreecompany@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>bigdawgtreecompany@gmail.com</a> <span class="muted">may take a day</span></p>
+      <p><a href="https://www.facebook.com/profile.php?id=61593377550447" rel="noopener" target="_blank"><svg class="ic" aria-hidden="true"><use href="#i-fb"/></svg>Big Dawg on Facebook</a></p>
+    </div>
+    <div class="foot-links">
+      <h2 class="foot-h foot-h--sm">Services</h2>
+      <ul>
+        <li><a href="#services">Tree removal</a></li>
+        <li><a href="#services">Trimming &amp; pruning</a></li>
+        <li><a href="#services">Storm damage, 24/7</a></li>
+        <li><a href="#services">Land &amp; lot clearing</a></li>
+        <li><a href="#services">Haul-off &amp; clean-up</a></li>
+      </ul>
+    </div>
+    <div class="foot-links">
+      <h2 class="foot-h foot-h--sm">Service area</h2>
+      <ul>
+        <li>Senoia</li><li>Newnan</li><li>Sharpsburg</li><li>Peachtree City</li><li>Grantville</li><li>Hogansville</li><li>All of Coweta County, GA</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <p>© 2026 Big Dawg Tree Service · Senoia, GA</p>
+    <p>Licensed (business license) · Insured (general liability)</p>
+    <p class="credit">Site preview by Palace &amp; Facet</p>
+  </div>
+</footer>
+
+<nav class="actionbar" id="actionbar" aria-label="Quick actions">
+  <a class="ab-call" href="tel:+16786737839"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+  <a class="ab-text" href="sms:+16786737839?&amp;body=Hi%20Big%20Dawg%2C%20I%27d%20like%20a%20free%20estimate.%20"><svg class="ic" aria-hidden="true"><use href="#i-text"/></svg><span class="mode-normal">Text</span><span class="mode-storm">Text photo</span></a>
+  <a class="ab-quote" href="#quote"><svg class="ic" aria-hidden="true"><use href="#i-clip"/></svg>Free estimate</a>
+</nav>
+
+<div class="guide" id="guide" aria-hidden="true">
+  <div class="guide-bubble"><span id="guideText"></span></div>
+  <button class="guide-dog" type="button" tabindex="-1"><img src="assets/img/dog_face.webp" width="340" height="330" alt="" loading="lazy"></button>
+</div>
+<div id="fx" aria-hidden="true"></div>
+</body>
+</html>

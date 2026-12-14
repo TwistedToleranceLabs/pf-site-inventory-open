@@ -1,0 +1,1512 @@
+/* ==========================================================================
+   Comet Trail Cycles — Round 2 Design System & Stylesheet
+   Art Direction: Sunlit Trailhead Editorial (Real Silver Comet Photography,
+   Georgia Pine, Warm Parchment Cream, Comet Ember Accent)
+   Typography: Fraunces (Display) + DM Sans (Body)
+   ========================================================================== */
+
+:root {
+  /* Color Palette — 1 Primary (Pine), 1 Accent (Ember), Warm Neutrals */
+  --surface-cream: #fbf8f1;
+  --surface-stone: #f2ece0;
+  --surface-white: #ffffff;
+
+  --pine: #1e4d3b;
+  --pine-deep: #10261e;
+  --pine-elev: #17352a;
+  --pine-soft: #e3efe9;
+
+  --ember: #c74316;
+  --ember-text: #b5380f; /* WCAG AA >= 5:1 text links on cream, stone & white */
+  --ember-hover: #a7350e;
+  --ember-active: #8d2b0a;
+  --starlight: #f2b84b; /* Graphic & dark-surface focus/accent only */
+
+  --ink: #15251e;
+  --ink-muted: #445950;
+  --ink-on-dark: #f7f4ec;
+  --ink-on-dark-muted: #c6d6ce;
+
+  --border-subtle: rgba(21, 37, 30, 0.13);
+  --border-strong: rgba(21, 37, 30, 0.24);
+  --border-dark: rgba(251, 248, 241, 0.16);
+
+  /* Typography — 2 Typefaces Max, 1.25 Modular Scale */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --step--1: 0.875rem;   /* 14px */
+  --step-0: 1.0625rem;   /* 17px */
+  --step-1: 1.328rem;    /* 21.25px */
+  --step-2: 1.66rem;     /* 26.5px */
+  --step-3: 2.075rem;    /* 33.2px */
+  --step-4: clamp(2.15rem, 3.8vw, 3.05rem);
+  --step-5: clamp(3rem, 6.4vw, 5.15rem);
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: clamp(4.25rem, 7vw, 6.25rem);
+
+  /* Radii & Elevation */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --shadow-card: 0 8px 28px rgba(16, 38, 30, 0.07);
+  --shadow-card-hover: 0 16px 38px rgba(16, 38, 30, 0.12);
+
+  /* Layout */
+  --container-max: 1200px;
+  --gutter: clamp(1.125rem, 4vw, 2.25rem);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Base Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--step-0);
+  line-height: 1.58;
+  color: var(--ink);
+  background-color: var(--surface-cream);
+  overflow-x: hidden;
+  text-rendering: optimizeLegibility;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+p,
+figure,
+dl,
+dd,
+ul {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+a[href^='tel:'] {
+  white-space: nowrap;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+/* Accessible Focus States */
+:focus-visible {
+  outline: 3px solid var(--ember);
+  outline-offset: 3px;
+  border-radius: 5px;
+}
+
+.preview-banner :focus-visible,
+.hero :focus-visible,
+.section--pine :focus-visible,
+.site-footer :focus-visible {
+  outline-color: var(--starlight);
+}
+
+/* Skip Link */
+.skip-link {
+  position: absolute;
+  top: -120px;
+  left: var(--space-4);
+  z-index: 1000;
+  padding: 0.7rem 1.2rem;
+  background: var(--pine-deep);
+  color: var(--surface-cream);
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: top 0.2s var(--ease-out);
+}
+
+.skip-link:focus {
+  top: var(--space-3);
+}
+
+/* Container & Section Rhythm */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.section {
+  padding-block: var(--space-9);
+  scroll-margin-top: 84px;
+}
+
+#visit {
+  scroll-margin-top: 96px;
+}
+
+.section--cream {
+  background-color: var(--surface-cream);
+}
+
+.section--stone {
+  background-color: var(--surface-stone);
+}
+
+.section--pine {
+  background-color: var(--pine-deep);
+  color: var(--ink-on-dark);
+}
+
+/* Typography Helpers */
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--step--1);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pine);
+  margin-bottom: 0.625rem;
+}
+
+.eyebrow--light {
+  color: var(--starlight);
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: var(--step-4);
+  font-weight: 700;
+  line-height: 1.07;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  font-variation-settings: 'SOFT' 60, 'WONK' 1;
+}
+
+.section-title--light {
+  color: var(--ink-on-dark);
+}
+
+.section-lead {
+  color: var(--ink-muted);
+  max-width: 62ch;
+}
+
+.text-link {
+  color: var(--ember-text);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.18s ease;
+}
+
+.text-link:hover {
+  color: var(--ember-active);
+}
+
+/* ==========================================================================
+   Buttons (Clear Visual Hierarchy: Primary Ember > Secondary Outline/Ghost)
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 46px;
+  padding: 0.72rem 1.4rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid transparent;
+  font-weight: 700;
+  font-size: 0.98rem;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease,
+    transform 0.18s var(--ease-out),
+    box-shadow 0.18s var(--ease-out);
+}
+
+.btn:active {
+  transform: translateY(0) scale(0.985);
+}
+
+.btn-sm {
+  min-height: 40px;
+  padding: 0.55rem 1.05rem;
+  font-size: 0.92rem;
+}
+
+.btn-lg {
+  min-height: 52px;
+  padding: 0.88rem 1.75rem;
+  font-size: 1.02rem;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-primary {
+  background-color: var(--ember);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(199, 67, 22, 0.25);
+}
+
+.btn-primary:hover {
+  background-color: var(--ember-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(167, 53, 14, 0.3);
+}
+
+.btn-primary:active {
+  background-color: var(--ember-active);
+}
+
+.btn-outline {
+  background-color: transparent;
+  border-color: var(--border-strong);
+  color: var(--ink);
+}
+
+.btn-outline:hover {
+  border-color: var(--ink);
+  background-color: rgba(21, 37, 30, 0.05);
+  transform: translateY(-1px);
+}
+
+.btn-ghost-light {
+  background-color: rgba(16, 38, 30, 0.52);
+  border-color: rgba(251, 248, 241, 0.72);
+  color: #ffffff;
+  backdrop-filter: blur(4px);
+}
+
+.btn-ghost-light:hover {
+  background-color: rgba(251, 248, 241, 0.18);
+  border-color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   Slim Concept Preview Banner
+   ========================================================================== */
+.preview-banner {
+  background-color: var(--pine-deep);
+  color: var(--ink-on-dark-muted);
+  border-bottom: 1px solid var(--border-dark);
+  font-size: 0.84rem;
+  line-height: 1.4;
+}
+
+.preview-banner__inner {
+  padding-block: 0.5rem;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.preview-banner__link {
+  color: var(--starlight);
+  font-weight: 600;
+  margin-left: 0.35rem;
+}
+
+.preview-banner__link:hover {
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   Sticky Header & Mobile Drawer
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(251, 248, 241, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.site-header__inner {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand__mark {
+  flex-shrink: 0;
+}
+
+.brand__wordmark {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  font-variation-settings: 'SOFT' 50;
+}
+
+.nav-desktop {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.nav-desktop a {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  text-decoration: none;
+  padding-block: 0.35rem;
+  position: relative;
+  transition: color 0.18s ease;
+}
+
+.nav-desktop a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background-color: var(--ember);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.22s var(--ease-out);
+}
+
+.nav-desktop a:hover,
+.nav-desktop a:focus-visible {
+  color: var(--ink);
+}
+
+.nav-desktop a:hover::after {
+  transform: scaleX(1);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.nav-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.16s var(--ease-out);
+}
+
+.nav-toggle:hover {
+  border-color: var(--ink);
+  background-color: rgba(21, 37, 30, 0.05);
+}
+
+.nav-toggle:active {
+  transform: scale(0.96);
+}
+
+.nav-toggle__bars {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 20px;
+}
+
+.nav-toggle__bars span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background-color: var(--ink);
+  border-radius: 2px;
+  transition: transform 0.2s var(--ease-out), opacity 0.2s ease;
+}
+
+.nav-toggle[aria-expanded='true'] .nav-toggle__bars span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle[aria-expanded='true'] .nav-toggle__bars span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle[aria-expanded='true'] .nav-toggle__bars span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.nav-drawer {
+  border-top: 1px solid var(--border-subtle);
+  background-color: var(--surface-cream);
+}
+
+.nav-drawer__inner {
+  padding-block: var(--space-5) var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.nav-drawer__links {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-drawer__links a {
+  padding-block: 0.78rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav-drawer__ctas {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.nav-drawer__secondary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+/* ==========================================================================
+   BAND 1: HERO — Full-Bleed Silver Comet Trail + Clean Hierarchy + Cyclist
+   ========================================================================== */
+.hero {
+  position: relative;
+  min-height: clamp(580px, calc(100svh - 108px), 780px);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: var(--pine-deep);
+  color: #ffffff;
+}
+
+.hero__media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero__photo {
+  width: 100%;
+  height: 108%;
+  object-fit: cover;
+  object-position: 56% 58%;
+  will-change: transform;
+}
+
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      98deg,
+      rgba(14, 34, 27, 0.88) 0%,
+      rgba(14, 34, 27, 0.72) 44%,
+      rgba(14, 34, 27, 0.28) 76%,
+      rgba(14, 34, 27, 0.14) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(14, 34, 27, 0.22) 0%,
+      rgba(14, 34, 27, 0) 40%,
+      rgba(14, 34, 27, 0.55) 100%
+    );
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  padding-block: clamp(3.5rem, 8vh, 5.5rem) clamp(6.5rem, 12vh, 8.5rem);
+}
+
+.hero__eyebrow {
+  font-size: var(--step--1);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--starlight);
+  margin-bottom: var(--space-4);
+}
+
+.hero__title {
+  font-family: var(--font-display);
+  font-size: var(--step-5);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  max-width: 11ch;
+  color: #ffffff;
+  font-variation-settings: 'SOFT' 70, 'WONK' 1;
+  text-shadow: 0 2px 24px rgba(10, 24, 19, 0.35);
+}
+
+.hero__lead {
+  margin-top: var(--space-5);
+  font-size: clamp(1.0625rem, 1.5vw, 1.24rem);
+  line-height: 1.55;
+  color: rgba(251, 248, 241, 0.94);
+  max-width: 48ch;
+}
+
+.hero__actions {
+  margin-top: var(--space-6);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.hero__horizon {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  z-index: 1;
+  pointer-events: none;
+  line-height: 0;
+}
+
+.hero__horizon-svg {
+  width: 100%;
+  height: clamp(72px, 9vw, 126px);
+}
+
+/* ==========================================================================
+   TRAILHEAD QUICK VISIT STRIP (Within the First Two Screens)
+   ========================================================================== */
+.visit-strip {
+  background-color: var(--surface-stone);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.visit-strip__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.visit-strip__item {
+  padding-block: var(--space-5);
+  padding-inline: var(--space-5);
+}
+
+.visit-strip__item:first-child {
+  padding-left: 0;
+}
+
+.visit-strip__item:last-child {
+  padding-right: 0;
+}
+
+.visit-strip__item + .visit-strip__item {
+  border-left: 1px solid var(--border-subtle);
+}
+
+.visit-strip__label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pine);
+  margin-bottom: 0.25rem;
+}
+
+.visit-strip__value {
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+.visit-strip__phone {
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.visit-strip__phone:hover {
+  color: var(--ember);
+  text-decoration: underline;
+}
+
+.visit-strip__note {
+  margin-top: 0.25rem;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+/* ==========================================================================
+   BAND 2: RENTALS — Crisp Scannable Rates (Walk-In vs. Call Ahead)
+   ========================================================================== */
+.section-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
+  gap: var(--space-6);
+  align-items: end;
+  margin-bottom: var(--space-7);
+}
+
+.rental-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+
+.rental-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.28s var(--ease-out), box-shadow 0.28s var(--ease-out);
+}
+
+.rental-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.rental-card__media {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background-color: var(--surface-stone);
+}
+
+.rental-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s var(--ease-out);
+}
+
+.rental-card:hover .rental-card__media img {
+  transform: scale(1.03);
+}
+
+.rental-card__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-6);
+}
+
+.rental-card__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-2);
+}
+
+.rental-card__title {
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  font-variation-settings: 'SOFT' 50;
+}
+
+.rental-card__subtitle {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+.rental-card__desc {
+  color: var(--ink-muted);
+  margin-bottom: var(--space-5);
+  max-width: 48ch;
+}
+
+.rate-block {
+  margin-bottom: var(--space-5);
+}
+
+.rate-block__label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pine);
+  margin-bottom: var(--space-2);
+}
+
+.rate-list {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.rate-list__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block: 0.72rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.rate-list__row dt {
+  color: var(--ink);
+  font-size: 0.98rem;
+  font-weight: 500;
+}
+
+.rate-list__row dd {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.rental-card__bottom {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.rate-multiday {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: 0.85rem var(--space-4);
+  background-color: var(--surface-stone);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.rate-multiday__title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.rate-multiday__note {
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  line-height: 1.35;
+}
+
+.rate-multiday__phone {
+  flex-shrink: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--ember-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+  transition: color 0.16s ease;
+}
+
+.rate-multiday__phone:hover {
+  color: var(--ember-active);
+}
+
+.rental-card__foot {
+  display: flex;
+}
+
+/* ==========================================================================
+   BAND 3: THE TRAIL — Silver Comet Photo + Tight Animated Route Map
+   ========================================================================== */
+.trail-editorial {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: var(--space-7);
+  align-items: center;
+  margin-bottom: var(--space-7);
+}
+
+.trail-editorial__lead {
+  margin-top: var(--space-4);
+  color: var(--ink-on-dark-muted);
+  max-width: 56ch;
+}
+
+.trail-facts {
+  margin-top: var(--space-6);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--border-dark);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.trail-fact__value {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  font-weight: 700;
+  color: var(--starlight);
+  line-height: 1.1;
+}
+
+.trail-fact__label {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+  color: var(--ink-on-dark-muted);
+  line-height: 1.45;
+}
+
+.trail-editorial__figure {
+  margin: 0;
+}
+
+.trail-editorial__figure img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-dark);
+}
+
+.trail-editorial__figure figcaption {
+  margin-top: var(--space-3);
+  font-size: 0.86rem;
+  color: var(--ink-on-dark-muted);
+}
+
+/* Compact Interactive Winding Trail Map (Zero Dead Dark Band Below) */
+.trail-map {
+  background-color: var(--pine-elev);
+  border: 1px solid var(--border-dark);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5) var(--space-6);
+}
+
+.trail-map__bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.trail-map__title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink-on-dark);
+}
+
+.trail-map__controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.waypoint-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.waypoint-btn {
+  min-height: 38px;
+  padding: 0.38rem 0.85rem;
+  border-radius: 6px;
+  border: 1px solid rgba(251, 248, 241, 0.24);
+  background: transparent;
+  color: var(--ink-on-dark-muted);
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease, transform 0.14s var(--ease-out);
+}
+
+.waypoint-btn:hover {
+  border-color: var(--starlight);
+  color: #ffffff;
+}
+
+.waypoint-btn:active {
+  transform: scale(0.97);
+}
+
+.waypoint-btn[aria-pressed='true'] {
+  background-color: var(--ember);
+  border-color: var(--ember);
+  color: #ffffff;
+}
+
+.replay-btn {
+  min-height: 38px;
+  padding: 0.38rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid rgba(242, 184, 75, 0.55);
+  background: transparent;
+  color: var(--starlight);
+  font-size: 0.86rem;
+  font-weight: 700;
+  transition: background-color 0.16s ease, color 0.16s ease, transform 0.14s var(--ease-out);
+}
+
+.replay-btn:hover {
+  background-color: rgba(242, 184, 75, 0.14);
+}
+
+.replay-btn:active {
+  transform: scale(0.97);
+}
+
+.trail-map__stage {
+  border-radius: var(--radius-md);
+  background-color: rgba(16, 38, 30, 0.65);
+  border: 1px solid rgba(251, 248, 241, 0.08);
+  overflow: hidden;
+}
+
+.trail-map__svg {
+  width: 100%;
+  height: auto;
+}
+
+.beacon-pulse {
+  transform-origin: 372px 122px;
+  animation: beaconPulse 2.8s ease-out infinite;
+}
+
+@keyframes beaconPulse {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.45;
+  }
+  70% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+.trail-map__caption {
+  margin-top: var(--space-4);
+  font-size: 0.94rem;
+  color: var(--ink-on-dark-muted);
+  max-width: 78ch;
+}
+
+.trail-map__caption strong {
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   BAND 4: SHOP, SERVICES & BRANDS — Authentic Storefront + Plain Facts
+   ========================================================================== */
+.shop-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: var(--space-7);
+  align-items: center;
+}
+
+.shop-photos {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.shop-photo {
+  margin: 0;
+}
+
+.shop-photo img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+}
+
+.shop-photo figcaption {
+  margin-top: var(--space-2);
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
+.shop-photos__pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.services-block {
+  margin-top: var(--space-6);
+  padding-block: var(--space-5);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.shop-sublabel {
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pine);
+  margin-bottom: var(--space-3);
+}
+
+.service-plain-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem var(--space-5);
+}
+
+.service-plain-list li {
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+  font-weight: 700;
+  color: var(--pine);
+  font-variation-settings: 'SOFT' 50;
+}
+
+.brands-block {
+  padding-block: var(--space-5);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.brands-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem var(--space-5);
+}
+
+.brands-list li {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.015em;
+  font-variation-settings: 'SOFT' 50;
+}
+
+.shop-contact-note {
+  margin-top: var(--space-5);
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+  max-width: 52ch;
+}
+
+/* ==========================================================================
+   BAND 5: ABOUT & PLAN YOUR VISIT
+   ========================================================================== */
+.about-visit-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: var(--space-7);
+  align-items: center;
+}
+
+.about-block {
+  padding-top: var(--space-2);
+}
+
+.about-block__text {
+  margin-top: var(--space-4);
+  color: var(--ink-muted);
+  max-width: 56ch;
+}
+
+.team-note {
+  margin-top: var(--space-6);
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--border-strong);
+}
+
+.team-note__label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pine);
+  margin-bottom: 0.3rem;
+}
+
+.team-note__names {
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.visit-card {
+  background-color: var(--surface-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6) clamp(1.5rem, 3.2vw, 2.5rem);
+  box-shadow: var(--shadow-card);
+}
+
+.visit-card__title {
+  font-family: var(--font-display);
+  font-size: var(--step-3);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--ink);
+  margin-bottom: var(--space-5);
+  font-variation-settings: 'SOFT' 55;
+}
+
+.visit-details {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.visit-details__row {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: var(--space-4);
+  padding-block: 0.9rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.visit-details__row dt {
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--pine);
+  padding-top: 0.15rem;
+}
+
+.visit-details__row dd {
+  color: var(--ink);
+  font-size: 0.98rem;
+}
+
+.visit-details__sub {
+  display: inline-block;
+  margin-top: 0.2rem;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.visit-card__actions {
+  margin-top: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.visit-card__secondary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.site-footer {
+  background-color: var(--pine-deep);
+  color: var(--ink-on-dark);
+  padding-block: var(--space-8) var(--space-6);
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 0.9fr 0.7fr;
+  gap: var(--space-6);
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.footer-brand__name {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.footer-brand__tagline {
+  margin-top: var(--space-2);
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--starlight);
+  font-size: 1.05rem;
+}
+
+.footer-brand__services {
+  margin-top: var(--space-3);
+  font-size: 0.9rem;
+  color: var(--ink-on-dark-muted);
+}
+
+.footer-col__heading {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--starlight);
+  margin-bottom: var(--space-3);
+}
+
+.footer-col p {
+  font-size: 0.92rem;
+  color: var(--ink-on-dark-muted);
+  margin-bottom: 0.65rem;
+}
+
+.footer-col a {
+  color: var(--ink-on-dark);
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: var(--starlight);
+  text-decoration: underline;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  font-size: 0.92rem;
+}
+
+.footer-bottom {
+  padding-top: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.82rem;
+  color: var(--ink-on-dark-muted);
+}
+
+.footer-credits {
+  line-height: 1.5;
+}
+
+.footer-disclaimer a {
+  color: var(--starlight);
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints (1024px, 768px, 390px)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .nav-desktop {
+    gap: var(--space-4);
+  }
+
+  .trail-editorial,
+  .shop-layout,
+  .about-visit-grid {
+    gap: var(--space-6);
+  }
+
+  .footer-top {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .nav-desktop,
+  .header-waiver {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .section-intro,
+  .trail-editorial,
+  .shop-layout,
+  .about-visit-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .visit-strip__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .visit-strip__item {
+    padding-inline: 0;
+    padding-block: var(--space-4);
+  }
+
+  .visit-strip__item + .visit-strip__item {
+    border-left: none;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .rental-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  #hero-comet-arc,
+  .hero-cyclist-pos {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 540px;
+    align-items: flex-end;
+  }
+
+  .hero__photo {
+    object-position: 62% 50%;
+  }
+
+  .hero__scrim {
+    background:
+      linear-gradient(
+        180deg,
+        rgba(14, 34, 27, 0.42) 0%,
+        rgba(14, 34, 27, 0.72) 48%,
+        rgba(14, 34, 27, 0.92) 100%
+      );
+  }
+
+  .hero__content {
+    padding-block: 3.5rem 5.25rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+  }
+
+  .rental-card__body {
+    padding: var(--space-5);
+  }
+
+  .rate-multiday {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2);
+  }
+
+  .trail-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .trail-map {
+    padding: var(--space-4);
+  }
+
+  .trail-map__controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .visit-details__row {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+
+  .visit-card__secondary,
+  .nav-drawer__secondary,
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   Reduced Motion Support
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .beacon-pulse {
+    animation: none;
+    opacity: 0.28;
+  }
+}

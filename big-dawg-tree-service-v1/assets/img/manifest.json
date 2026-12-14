@@ -1,0 +1,220 @@
+{
+ "climber-tall-pines": {
+  "src": "a02.jpg",
+  "w": 1284,
+  "h": 1732,
+  "sizes": [
+   480,
+   960,
+   1284
+  ],
+  "alt": "Big Dawg climber tied in near the top of a tall pine"
+ },
+ "crew-on-the-job": {
+  "src": "a04.jpg",
+  "w": 942,
+  "h": 1252,
+  "sizes": [
+   480,
+   942
+  ],
+  "alt": "Big Dawg crew member on a job with climbing rope and saw"
+ },
+ "climbing-gear": {
+  "src": "a06.jpg",
+  "w": 1152,
+  "h": 2044,
+  "sizes": [
+   480,
+   960,
+   1152
+  ],
+  "alt": "Close-up of climbing rope and carabiners on a pine trunk"
+ },
+ "truck": {
+  "src": "a07.jpg",
+  "w": 1152,
+  "h": 1003,
+  "sizes": [
+   480,
+   960,
+   1152
+  ],
+  "alt": "Big Dawg Tree Service pickup truck on a wooded job site"
+ },
+ "felling-cut": {
+  "src": "a08.jpg",
+  "w": 1156,
+  "h": 2042,
+  "sizes": [
+   480,
+   960,
+   1156
+  ],
+  "alt": "Crew member making a felling cut on a pine in a residential yard"
+ },
+ "canopy-climb": {
+  "src": "a09.jpg",
+  "w": 946,
+  "h": 1040,
+  "sizes": [
+   480,
+   946
+  ],
+  "alt": "Climber working high in a tree canopy against blue sky"
+ },
+ "dead-tree-house": {
+  "src": "a10.jpg",
+  "w": 1536,
+  "h": 2044,
+  "sizes": [
+   480,
+   960,
+   1536
+  ],
+  "alt": "Tall dead tree standing next to a house before removal"
+ },
+ "skid-steer": {
+  "src": "a11.jpg",
+  "w": 1320,
+  "h": 1868,
+  "sizes": [
+   480,
+   960,
+   1320
+  ],
+  "alt": "Crew member at the skid steer watching a tall pine on a lot"
+ },
+ "climber-pine": {
+  "src": "a12.jpg",
+  "w": 1536,
+  "h": 2044,
+  "sizes": [
+   480,
+   960,
+   1536
+  ],
+  "alt": "Climber roped into a tall pine"
+ },
+ "storm-sky": {
+  "src": "a13.jpg",
+  "w": 946,
+  "h": 1642,
+  "sizes": [
+   480,
+   946
+  ],
+  "alt": "Tall trunks topped out under storm clouds"
+ },
+ "climber-silhouette": {
+  "src": "a14.jpg",
+  "w": 946,
+  "h": 1256,
+  "sizes": [
+   480,
+   946
+  ],
+  "alt": "Black and white silhouette of a climber at the top of a tree"
+ },
+ "tree-falling": {
+  "src": "a15.jpg",
+  "w": 1220,
+  "h": 1207,
+  "sizes": [
+   480,
+   960,
+   1220
+  ],
+  "alt": "A cut tree falling across an open yard"
+ },
+ "climber-above-house": {
+  "src": "a17.jpg",
+  "w": 1212,
+  "h": 2043,
+  "sizes": [
+   480,
+   960,
+   1212
+  ],
+  "alt": "Climber working high in a tree above a house"
+ },
+ "ground-rig": {
+  "src": "a19.jpg",
+  "w": 1152,
+  "h": 2044,
+  "sizes": [
+   480,
+   960,
+   1152
+  ],
+  "alt": "Crew member rigging at the base of a tree with rope"
+ },
+ "stump-saw": {
+  "src": "a20.jpg",
+  "w": 1536,
+  "h": 2044,
+  "sizes": [
+   480,
+   960,
+   1536
+  ],
+  "alt": "Fresh pine stump with a chainsaw resting on it"
+ },
+ "climber-near-house": {
+  "src": "a21.jpg",
+  "w": 946,
+  "h": 1688,
+  "sizes": [
+   480,
+   946
+  ],
+  "alt": "Climber in a tree beside a house"
+ },
+ "limb-drop": {
+  "src": "a01.jpg",
+  "w": 938,
+  "h": 1159,
+  "sizes": [
+   480,
+   938
+  ],
+  "alt": "Climber in a tree as a large limb drops"
+ },
+ "yard-cleared": {
+  "src": "p_5073ce12.jpg",
+  "w": 2048,
+  "h": 1532,
+  "sizes": [
+   480,
+   960,
+   1600
+  ],
+  "alt": "Cleared front yard of a brick home after tree work"
+ },
+ "yard-skid-steer": {
+  "src": "p_73645bf7.jpg",
+  "w": 1448,
+  "h": 1082,
+  "sizes": [
+   480,
+   960,
+   1448
+  ],
+  "alt": "Skid steer working in a wooded residential yard"
+ },
+ "logo-full": {
+  "src": "a18.jpg",
+  "w": 918,
+  "h": 979,
+  "sizes": [
+   240,
+   480,
+   800
+  ],
+  "alt": "Big Dawg Tree Service bulldog logo",
+  "formats": [
+   "webp",
+   "png"
+  ]
+ }
+}
